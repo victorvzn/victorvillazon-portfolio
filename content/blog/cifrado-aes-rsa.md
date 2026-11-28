@@ -1,10 +1,10 @@
 ---
 title: 'Cifrado AES y RSA: la diferencia explicada sin matemáticas'
 description: 'Qué es cifrar, la diferencia entre cifrado simétrico (AES) y asimétrico (RSA), por qué HTTPS usa los dos a la vez, firmas digitales, en qué se diferencia de un hash y ejemplos reales con la Web Crypto API del navegador.'
-date: 2026-11-27
+date: 2026-11-28
 series: seguridad
 tags: [Seguridad, Criptografía, AES, RSA, Fundamentos]
-draft: true
+draft: false
 ---
 
 Cada vez que ves el candado 🔒 en la barra del navegador, tu ordenador y el servidor están usando **AES** y **RSA** (o sus parientes) a la vez. Son los dos nombres que más vas a oír cuando se habla de cifrado, y en entrevistas es habitual la pregunta: "¿qué diferencia hay entre AES y RSA?".

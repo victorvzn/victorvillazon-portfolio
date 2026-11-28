@@ -1,10 +1,10 @@
 ---
 title: 'Python desde cero: instala y escribe tu primer programa'
 description: 'Qué es Python y por qué es tan popular, cómo instalarlo en Windows, macOS o Linux, la consola interactiva, variables, tipos de datos, f-strings, input y las diferencias clave con JavaScript.'
-date: 2026-11-27
+date: 2026-11-28
 series: python
 tags: [Python, Fundamentos]
-draft: true
+draft: false
 ---
 
 Si ya sabes algo de JavaScript, Python te va a parecer **sorprendentemente fácil de leer**. Y si es tu primer lenguaje, has elegido bien: Python es el lenguaje más usado para aprender a programar, y uno de los más pedidos en el trabajo.

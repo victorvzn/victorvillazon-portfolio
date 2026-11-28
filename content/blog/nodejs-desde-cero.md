@@ -1,10 +1,10 @@
 ---
 title: 'Node.js desde cero: JavaScript fuera del navegador'
 description: 'Qué es Node.js, cómo instalarlo y ejecutar tu primer script, leer y escribir archivos y montar un servidor web que responde JSON, sin librerías.'
-date: 2026-11-26
+date: 2026-11-28
 series: backend
 tags: [Node.js, Backend, JavaScript, Fundamentos]
-draft: true
+draft: false
 ---
 
 Hasta ahora todo tu JavaScript se ejecutaba **en el navegador**: botones, formularios, `fetch` a una API. Pero ¿quién programa esa API que responde con JSON? Muchas veces, alguien con **JavaScript también**, gracias a **Node.js**.

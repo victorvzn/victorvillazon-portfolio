@@ -1,10 +1,10 @@
 ---
 title: 'TypeScript desde cero: JavaScript que avisa antes de fallar'
 description: 'Qué es TypeScript, por qué casi todas las ofertas de trabajo lo piden, cómo instalarlo y tus primeros tipos: string, number, boolean, arrays, objetos y funciones.'
-date: 2026-11-27
+date: 2026-11-28
 series: typescript
 tags: [TypeScript, JavaScript, Fundamentos]
-draft: true
+draft: false
 ---
 
 Seguro que te ha pasado: escribes `usuario.nombre`, recargas la página y aparece `Cannot read properties of undefined`. O sumas `"5" + 3` y te sale `"53"`. JavaScript te deja escribir casi cualquier cosa y **solo te avisa del error cuando el código ya se está ejecutando**, a veces delante del usuario.

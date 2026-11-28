@@ -1,10 +1,10 @@
 ---
 title: 'Tailwind CSS desde cero: estilos sin salir del HTML'
 description: 'Qué es Tailwind, cómo se lee una clase como px-4 o md:flex, cómo hacer diseños responsive, estados hover y modo oscuro, y cómo instalarlo en un proyecto con Vite.'
-date: 2026-11-26
+date: 2026-11-28
 series: frameworks
 tags: [CSS, Tailwind, Frameworks]
-draft: true
+draft: false
 ---
 
 **Tailwind CSS** es una de las herramientas más usadas hoy para dar estilo a webs y aplicaciones. Si buscas trabajo como frontend, la vas a ver en muchísimas ofertas, sobre todo junto a React.

@@ -1,10 +1,10 @@
 ---
 title: 'VS Code para frontend: configuración, extensiones y atajos imprescindibles'
 description: 'Configura VS Code para programar más rápido: formatear al guardar, las extensiones que de verdad necesitas, Emmet, multicursor y los atajos de teclado que usarás cada día.'
-date: 2026-11-26
+date: 2026-11-28
 series: carrera
 tags: [VS Code, Herramientas]
-draft: true
+draft: false
 ---
 
 **VS Code** (Visual Studio Code) es el editor de código más usado del mundo, y es gratis. Recién instalado ya funciona bien, pero con **diez minutos de configuración** y unos pocos atajos, programarás muchísimo más rápido. Y te ahorrarás errores tontos.

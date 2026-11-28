@@ -1,10 +1,10 @@
 ---
 title: 'Docker desde cero: adiós al "en mi máquina funciona"'
 description: 'Qué es un contenedor y en qué se diferencia de una máquina virtual, imágenes y contenedores, cómo instalar Docker Desktop y los comandos básicos: run, ps, stop, logs, exec, puertos y volúmenes.'
-date: 2026-11-27
+date: 2026-11-28
 series: devops
 tags: [Docker, DevOps, Contenedores, Fundamentos]
-draft: true
+draft: false
 ---
 
 Tu API funciona perfectamente en tu portátil. Se la pasas a un compañero y... no arranca. Él tiene otra versión de Node, le falta una variable de entorno, usa Windows y tú Mac. O peor: la subes al servidor y falla por algo que nadie entiende. **"En mi máquina funciona"** es probablemente la frase más repetida del mundo del software.

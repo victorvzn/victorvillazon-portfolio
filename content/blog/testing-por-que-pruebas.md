@@ -1,10 +1,10 @@
 ---
 title: '¿Por qué escribir tests? Tu primera prueba sin librerías'
 description: 'Qué es un test automático, por qué los equipos no trabajan sin ellos, los tipos de pruebas (unitarias, de integración y end-to-end) y cómo escribir tu primer test con JavaScript puro.'
-date: 2026-11-27
+date: 2026-11-28
 series: testing
 tags: [Testing, JavaScript, Fundamentos]
-draft: true
+draft: false
 ---
 
 Cambias una función para arreglar un bug... y sin darte cuenta rompes otra parte de la app que la usaba. Lo descubres una semana después, cuando un usuario se queja. ¿Te suena?
