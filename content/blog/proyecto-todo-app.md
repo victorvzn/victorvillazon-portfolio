@@ -1,10 +1,10 @@
 ---
 title: 'Mini proyecto: una lista de tareas que recuerda todo (con localStorage)'
 description: 'El proyecto clásico para practicar JavaScript: añadir, completar, borrar y filtrar tareas, y que sigan ahí al recargar. Enunciado, pistas y solución oculta.'
-date: 2026-11-26
+date: 2026-11-29
 series: ejercicios
 tags: [JavaScript, DOM, Proyectos]
-draft: true
+draft: false
 ---
 
 La lista de tareas (*to-do app*) es el proyecto que todo el mundo hace al aprender JavaScript, y no es casualidad: obliga a usar **todo** lo importante. Arrays de objetos, el DOM, eventos, formularios y `localStorage` para guardar los datos.

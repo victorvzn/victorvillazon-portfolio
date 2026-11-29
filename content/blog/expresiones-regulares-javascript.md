@@ -1,10 +1,10 @@
 ---
 title: 'Expresiones regulares en JavaScript sin miedo'
 description: 'Qué es una expresión regular y para qué sirve, cómo se escribe, los símbolos que más vas a usar (clases, cuantificadores, anclas, grupos), los métodos test, match, matchAll y replace, y ejemplos reales para validar y limpiar textos.'
-date: 2026-11-27
+date: 2026-11-29
 series: javascript
 tags: [JavaScript, Regex, Textos, Fundamentos]
-draft: true
+draft: false
 ---
 
 ¿Este texto es un email? ¿Este teléfono tiene 9 dígitos? ¿Cómo saco todos los hashtags de un tuit? ¿Cómo quito los espacios repetidos de un nombre? Con los métodos de texto (`includes`, `split`, `replace`...) puedes hacerlo, pero con muchas líneas de código.

@@ -1,10 +1,10 @@
 ---
 title: 'Python: condicionales, bucles y la importancia de la sangría'
 description: 'Cómo funcionan if, elif y else en Python, los operadores and, or y not, el operador ternario, match, los bucles for con range y while, break y continue, y por qué la sangría es parte del lenguaje.'
-date: 2026-11-27
+date: 2026-11-29
 series: python
 tags: [Python, Condicionales, Bucles, Fundamentos]
-draft: true
+draft: false
 ---
 
 Un programa que hace siempre lo mismo no sirve de mucho. Necesitas que **decida** (si el usuario es mayor de edad, si hay stock) y que **repita** (para cada producto del carrito, mientras la contraseña sea incorrecta). Eso son los condicionales y los bucles.

@@ -1,10 +1,10 @@
 ---
 title: 'El <head> de tu HTML: las etiquetas que sí importan'
 description: 'charset, viewport, title, description y Open Graph: qué hace cada etiqueta del head y por qué tu web se ve rara en el móvil sin ellas.'
-date: 2026-11-26
+date: 2026-11-29
 series: html
 tags: [HTML, SEO, Fundamentos]
-draft: true
+draft: false
 ---
 
 El `<head>` es la parte del HTML que **no se ve**, pero decide cómo se ve todo lo demás: si las tildes salen bien, si la web se adapta al móvil, qué título aparece en Google y qué imagen sale cuando compartes el enlace por WhatsApp.

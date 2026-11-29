@@ -1,10 +1,10 @@
 ---
 title: 'Métodos de texto en JavaScript: los que usarás todos los días'
 description: 'Mayúsculas, recortar espacios, buscar, cortar, reemplazar y rellenar textos. Los métodos de string más útiles con ejemplos reales de formularios.'
-date: 2026-11-26
+date: 2026-11-29
 series: javascript
 tags: [JavaScript, Fundamentos, Strings]
-draft: true
+draft: false
 ---
 
 Los textos (*strings*) están en todas partes: nombres de usuario, emails, búsquedas, mensajes. Y casi nunca llegan como los necesitas: con espacios de más, en mayúsculas, con el formato equivocado. JavaScript trae **métodos** para arreglarlos.

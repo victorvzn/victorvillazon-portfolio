@@ -1,10 +1,10 @@
 ---
 title: 'Vitest desde cero: instala, escribe y ejecuta tus primeros tests'
 description: 'Cómo instalar Vitest en cualquier proyecto, escribir tests con describe, it y expect, los matchers que más vas a usar (toBe, toEqual, toThrow...), el modo watch y test.each.'
-date: 2026-11-27
+date: 2026-11-29
 series: testing
 tags: [Vitest, Testing, Fundamentos]
-draft: true
+draft: false
 ---
 
 En el post anterior construiste tu propio mini *framework* de testing con `test` y `esperarQue`. Ahora vas a usar uno de verdad: **Vitest**. Es el *test runner* que más se usa hoy en proyectos con Vite, React o Vue, y su forma de escribir tests es casi idéntica a la de **Jest**, así que aprendes los dos a la vez.

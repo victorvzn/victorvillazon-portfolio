@@ -1,10 +1,10 @@
 ---
 title: 'Express desde cero: tu primer servidor sin sufrir'
 description: 'Qué es Express y qué te ahorra frente a node:http, cómo instalarlo, crear rutas, leer parámetros de la URL y query strings, responder JSON y servir archivos estáticos.'
-date: 2026-11-27
+date: 2026-11-29
 series: backend
 tags: [Express, Node.js, Backend, Fundamentos]
-draft: true
+draft: false
 ---
 
 En el post de Node.js desde cero creaste un servidor con `node:http`. Funcionaba, pero para cada ruta tenías que comparar `peticion.url` a mano, escribir las cabeceras, convertir a JSON... Con diez rutas, ese archivo se vuelve un laberinto de `if`.

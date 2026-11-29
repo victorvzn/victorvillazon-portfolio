@@ -1,10 +1,10 @@
 ---
 title: 'Fondos, bordes y sombras en CSS: background, border-radius y box-shadow'
 description: 'Colores e imágenes de fondo, degradados, esquinas redondeadas y sombras suaves. Las propiedades que hacen que una caja deje de parecer un rectángulo gris.'
-date: 2026-11-26
+date: 2026-11-29
 series: css
 tags: [CSS, Fundamentos, Diseño]
-draft: true
+draft: false
 ---
 
 Ya sabes cómo funciona el modelo de caja: contenido, `padding`, `border` y `margin`. Hoy vamos a **decorar** esas cajas. Con tres propiedades (`background`, `border-radius` y `box-shadow`) se hace el 90 % del aspecto de una interfaz moderna: tarjetas, botones, avatares, banners.
