@@ -1,10 +1,10 @@
 ---
 title: 'Python: listas, tuplas, diccionarios y sets'
 description: 'Las cuatro colecciones de Python y cuándo usar cada una: listas y sus métodos, slicing, tuplas inmutables y desempaquetado, diccionarios con get, items y anidados, y sets para quitar duplicados.'
-date: 2026-11-27
+date: 2026-11-30
 series: python
 tags: [Python, Listas, Diccionarios, Fundamentos]
-draft: true
+draft: false
 ---
 
 Una variable guarda un dato. Pero un carrito tiene muchos productos, un usuario tiene nombre, email y edad, y una lista de etiquetas no debe tener repetidas. Python tiene **cuatro colecciones** para esto, y elegir bien cuál usar hace tu código mucho más claro.

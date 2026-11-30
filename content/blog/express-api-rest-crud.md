@@ -1,10 +1,10 @@
 ---
 title: 'Express: crea una API REST completa (CRUD)'
 description: 'Qué es una API REST, cómo diseñar las rutas de un recurso, crear, leer, actualizar y borrar con GET, POST, PUT, PATCH y DELETE, leer el body con express.json, los códigos de estado correctos y organizar las rutas con Router.'
-date: 2026-11-27
+date: 2026-11-30
 series: backend
 tags: [Express, API REST, Backend, Node.js]
-draft: true
+draft: false
 ---
 
 En el post anterior tu API solo **leía** datos. Una app real también necesita **crear**, **modificar** y **borrar**: publicar un comentario, editar tu perfil, eliminar una tarea. Esas cuatro operaciones se conocen como **CRUD** (*Create, Read, Update, Delete*), y hoy construyes una API que las hace todas, siguiendo las convenciones **REST**.

@@ -1,10 +1,10 @@
 ---
 title: 'Mini proyecto: un cronómetro con vueltas'
 description: 'Un cronómetro con iniciar, pausar, reiniciar y guardar vueltas. Practica setInterval, Date.now y formatear tiempo, y aprende por qué contar segundos con un contador falla.'
-date: 2026-11-26
+date: 2026-11-30
 series: ejercicios
 tags: [HTML, CSS, JavaScript, Proyectos]
-draft: true
+draft: false
 ---
 
 Un cronómetro parece fácil: un número que sube cada segundo. Pero esconde una trampa que les pasa a casi todos los principiantes, y descubrirla te enseña cómo funcionan de verdad los temporizadores de JavaScript.

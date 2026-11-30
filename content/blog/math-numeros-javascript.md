@@ -1,10 +1,10 @@
 ---
 title: 'Números en JavaScript: redondear, aleatorios y formatear dinero'
 description: 'Math.round, floor y ceil, cómo generar un número aleatorio entre dos valores, por qué 0.1 + 0.2 no da 0.3 y cómo mostrar precios en soles con Intl.'
-date: 2026-11-26
+date: 2026-11-30
 series: javascript
 tags: [JavaScript, Fundamentos]
-draft: true
+draft: false
 ---
 
 Calcular el total de un carrito, sortear un ganador, mostrar una nota con un decimal, enseñar un precio como `S/ 1,250.00`... Los números están en casi cualquier proyecto. JavaScript trae el objeto **`Math`** y algunas funciones que te van a resolver la vida.

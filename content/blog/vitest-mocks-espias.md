@@ -1,10 +1,10 @@
 ---
 title: 'Vitest: mocks, espías y cómo probar código que depende de otros'
 description: 'Qué es un mock y cuándo usarlo, vi.fn para funciones falsas, vi.spyOn para espiar métodos reales, vi.mock para reemplazar módulos enteros y cómo probar código que llama a fetch.'
-date: 2026-11-27
+date: 2026-11-30
 series: testing
 tags: [Vitest, Testing, Mocks, Intermedio]
-draft: true
+draft: false
 ---
 
 Probar `calcularSubtotal(productos)` es fácil: le das datos, te devuelve un número. Pero ¿cómo pruebas una función que **envía un email**, **llama a una API** o **guarda en una base de datos**? No quieres enviar un email real cada vez que ejecutas los tests, ni depender de que una API externa esté funcionando.

@@ -1,10 +1,10 @@
 ---
 title: 'TypeScript: type, interface, uniones y literales'
 description: 'Cómo ponerle nombre a la forma de tus datos con type e interface, propiedades opcionales y de solo lectura, uniones como string | number y tipos literales para estados.'
-date: 2026-11-27
+date: 2026-11-30
 series: typescript
 tags: [TypeScript, Tipos, Fundamentos]
-draft: true
+draft: false
 ---
 
 En el post anterior escribimos el tipo de un objeto así:

@@ -1,10 +1,10 @@
 ---
 title: 'Listas en HTML: ul, ol y dl (y por qué los menús son listas)'
 description: 'Cuándo usar una lista con viñetas, una numerada o una de definiciones, cómo anidarlas y por qué casi todos los menús de navegación son un ul.'
-date: 2026-11-26
+date: 2026-11-30
 series: html
 tags: [HTML, Fundamentos, Accesibilidad]
-draft: true
+draft: false
 ---
 
 Las listas son de las etiquetas más usadas de HTML, y muchas veces sin que se note: los menús de navegación, las migas de pan, los pasos de una receta, las características de un producto o los comentarios de un post suelen ser listas por dentro.

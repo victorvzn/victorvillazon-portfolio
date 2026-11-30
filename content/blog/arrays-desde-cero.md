@@ -1,10 +1,10 @@
 ---
 title: 'Arrays desde cero: listas que puedes leer, cambiar y recorrer'
 description: 'Qué es un array, cómo leer y modificar sus elementos, y los métodos básicos: push, pop, unshift, shift, splice, slice, includes e indexOf.'
-date: 2026-11-26
+date: 2026-11-30
 series: javascript
 tags: [JavaScript, Fundamentos, Arrays]
-draft: true
+draft: false
 ---
 
 Si tienes que guardar el nombre de un alumno, usas una variable. ¿Y si son 30 alumnos? No vas a crear 30 variables. Para eso existen los **arrays** (o arreglos): una sola variable que guarda **una lista ordenada** de valores.
