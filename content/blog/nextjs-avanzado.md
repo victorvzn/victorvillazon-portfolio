@@ -1,10 +1,10 @@
 ---
 title: 'Next.js avanzado: caché, streaming, Server Actions y rutas de API'
 description: 'El siguiente paso tras lo básico de Next.js: el static shell, streaming con Suspense, use cache con cacheLife y cacheTag, generateStaticParams, formularios con Server Actions, Route Handlers, proxy.js y variables de entorno.'
-date: 2026-11-29
+date: 2026-11-30
 series: frameworks
 tags: [Next.js, React, Frameworks]
-draft: true
+draft: false
 ---
 
 En el post de **Next.js desde cero** creaste páginas con carpetas, usaste layouts, pediste datos en el servidor y publicaste en Vercel. Con eso ya tienes una web que funciona. Pero en cuanto el proyecto crece aparecen preguntas nuevas:
