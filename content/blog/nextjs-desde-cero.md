@@ -195,6 +195,8 @@ export default async function Productos() {
 
 Para mostrar algo mientras carga, crea un archivo **`loading.js`** en la misma carpeta. Y para los errores, un **`error.js`** (que tiene que ser un componente de cliente). Next.js los usa automáticamente.
 
+> **¿Te sale un aviso de "blocking route" en `npm run dev`?** Es normal en los proyectos nuevos: Next.js 16 quiere que decidas si esos datos se pueden **guardar** o si se piden **en cada visita**. El `loading.js` de arriba ya lo soluciona, porque muestra algo mientras llegan los datos. En el post **Next.js avanzado** verás las dos opciones a fondo: `'use cache'` y `<Suspense>`.
+
 ## Paso 7: rutas dinámicas
 
 ¿Una página para cada producto? No vas a crear mil carpetas. Una carpeta con el nombre **entre corchetes** crea una **ruta dinámica**: `app/productos/[id]/page.js` responde a `/productos/1`, `/productos/2`, `/productos/lo-que-sea`...
