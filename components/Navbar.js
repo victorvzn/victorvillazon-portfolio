@@ -51,8 +51,12 @@ const Navbar = () => {
               <Link
                 href="/blog"
                 aria-current={router.pathname.startsWith('/blog') ? 'page' : undefined}
-                className={`transition-colors hover:text-accent ${router.pathname.startsWith('/blog') ? 'text-accent' : 'text-zinc-400'}`}>
+                className={`group inline-flex items-center gap-1.5 transition-colors hover:text-accent ${router.pathname.startsWith('/blog') ? 'text-accent' : 'text-zinc-200'}`}>
                 {t.nav.blog}
+                {/* Punto ámbar (como el del logo) para resaltar el blog sutilmente */}
+                <span
+                  aria-hidden="true"
+                  className='h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_6px_rgba(251,191,36,0.7)] transition-shadow group-hover:shadow-[0_0_10px_rgba(251,191,36,0.9)]' />
               </Link>
             </li>
             <li>
