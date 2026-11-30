@@ -1,10 +1,10 @@
 ---
 title: 'Next.js desde cero: páginas, rutas, componentes de servidor y deploy'
 description: 'Qué añade Next.js a React, cómo crear un proyecto, el sistema de rutas con carpetas, layouts, enlaces, rutas dinámicas, pedir datos en el servidor y publicarlo en Vercel.'
-date: 2026-11-26
+date: 2026-11-30
 series: frameworks
 tags: [Next.js, React, Frameworks]
-draft: true
+draft: false
 ---
 
 React te da los componentes, el estado y los eventos. Pero no te dice cómo tener **varias páginas**, cómo hacer que Google lea tu contenido o dónde pedir los datos. **Next.js** es un framework construido **encima de React** que resuelve todo eso, y es una de las formas más habituales de usar React en empresas.
