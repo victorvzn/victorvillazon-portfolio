@@ -1,10 +1,10 @@
 ---
 title: 'Spread y rest: los tres puntitos mágicos de JavaScript'
 description: 'El operador ... sirve para copiar, unir y agregar datos a arrays y objetos, y también para recibir argumentos. Te explico los dos usos.'
-date: 2026-11-25
+date: 2026-12-01
 series: javascript
 tags: [JavaScript, ES6]
-draft: true
+draft: false
 order: 23
 ---
 

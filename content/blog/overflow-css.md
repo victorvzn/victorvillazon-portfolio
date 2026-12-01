@@ -1,10 +1,10 @@
 ---
 title: 'Overflow en CSS: qué pasa cuando el contenido no cabe'
 description: 'overflow hidden, auto y scroll, cortar textos largos con puntos suspensivos, limitar un párrafo a varias líneas y encontrar qué elemento provoca el scroll horizontal.'
-date: 2026-11-26
+date: 2026-12-01
 series: css
 tags: [CSS, Fundamentos]
-draft: true
+draft: false
 ---
 
 Un nombre de producto larguísimo que se sale de la tarjeta. Una tabla que rompe el diseño en el móvil. Una página que, de repente, se mueve hacia los lados. Todos son problemas de **overflow** (desbordamiento): el contenido no cabe en su caja.

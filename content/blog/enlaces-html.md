@@ -1,10 +1,10 @@
 ---
 title: 'Enlaces en HTML: lo que casi todos hacemos mal'
 description: 'target="_blank", anclas a secciones, mailto, tel y descargas. Todo lo que puede hacer la etiqueta a.'
-date: 2026-11-25
+date: 2026-12-01
 series: html
 tags: [HTML, Fundamentos]
-draft: true
+draft: false
 order: 8
 ---
 

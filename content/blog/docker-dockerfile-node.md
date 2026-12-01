@@ -1,10 +1,10 @@
 ---
 title: 'Dockerfile: empaqueta tu API de Node en una imagen'
 description: 'Cómo escribir un Dockerfile paso a paso para una API de Express: FROM, WORKDIR, COPY, RUN, EXPOSE y CMD, el .dockerignore, la caché de capas, variables de entorno, un usuario sin privilegios y una build multi-etapa para un frontend con Vite.'
-date: 2026-11-27
+date: 2026-12-01
 series: devops
 tags: [Docker, Dockerfile, Node.js, DevOps]
-draft: true
+draft: false
 ---
 
 En el post anterior usaste imágenes que había hecho otra gente: `nginx`, `node`, `postgres`. Ahora vas a crear **la tuya**, con tu API dentro, para que cualquiera pueda ejecutarla con un solo comando sin instalar Node ni nada más.

@@ -1,10 +1,10 @@
 ---
 title: 'Objetos en JavaScript: agrupa datos con clave y valor'
 description: 'Un objeto guarda en un solo lugar todo lo que describe a algo: un alumno, un producto, un pedido. Cómo crearlos, leerlos, cambiarlos y recorrerlos.'
-date: 2026-11-26
+date: 2026-12-01
 series: javascript
 tags: [JavaScript, Fundamentos]
-draft: true
+draft: false
 ---
 
 Un array es una lista. Pero ¿cómo guardas **todo lo que describe a una persona**: su nombre, su edad, su ciudad y si está inscrita? Podrías usar cuatro variables sueltas... o un **objeto**, que las agrupa en un solo lugar.

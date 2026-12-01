@@ -1,10 +1,10 @@
 ---
 title: 'display en CSS: block, inline, inline-block y none'
 description: '¿Por qué no funciona el width en mi span? La propiedad display explica cómo se comporta cada elemento. Block, inline, inline-block, none y cuándo usar cada uno.'
-date: 2026-11-26
+date: 2026-12-01
 series: css
 tags: [CSS, Fundamentos, Layout]
-draft: true
+draft: false
 ---
 
 Le pones `width: 200px` a un `<span>` y no pasa nada. Le pones `margin-top` a un enlace y tampoco. No es un bug: es la propiedad **`display`**, que decide **cómo se comporta** cada elemento en la página.

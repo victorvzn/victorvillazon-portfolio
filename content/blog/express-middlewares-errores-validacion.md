@@ -1,10 +1,10 @@
 ---
 title: 'Express avanzado: middlewares, manejo de errores y validación con Zod'
 description: 'Qué es un middleware y cómo funciona next(), escribir un logger, activar CORS, un middleware de validación reutilizable con Zod, el manejador de errores central, el 404 y una estructura de proyecto en capas.'
-date: 2026-11-27
+date: 2026-12-01
 series: backend
 tags: [Express, Zod, Middlewares, Backend, Avanzado]
-draft: true
+draft: false
 ---
 
 Tu API CRUD funciona, pero tiene tres problemas que verás en cuanto crezca:

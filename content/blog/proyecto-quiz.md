@@ -1,10 +1,10 @@
 ---
 title: 'Mini proyecto: un quiz de preguntas con puntuación'
 description: 'Un juego de preguntas con varias opciones, una pregunta cada vez, respuesta correcta o incorrecta al instante y una pantalla final con la puntuación. Estado, render y accesibilidad.'
-date: 2026-11-26
+date: 2026-12-01
 series: ejercicios
 tags: [HTML, CSS, JavaScript, Proyectos]
-draft: true
+draft: false
 ---
 
 Un quiz es el proyecto perfecto para practicar la idea más importante del frontend: **guardar el estado y pintar la interfaz a partir de él** (lo vimos en el post de pintar listas desde un array). Aquí la pantalla cambia entera según en qué pregunta estés, y si no tienes el estado claro, el código se vuelve un lío enseguida.
