@@ -1,10 +1,10 @@
 ---
 title: 'find, some, every e includes: buscar en arrays sin un for'
 description: 'Los cuatro métodos para responder preguntas sobre un array: ¿está?, ¿cuál es?, ¿alguno cumple?, ¿todos cumplen?'
-date: 2026-11-25
+date: 2026-12-03
 series: javascript
 tags: [JavaScript, ES6, Arrays]
-draft: true
+draft: false
 order: 26
 ---
 

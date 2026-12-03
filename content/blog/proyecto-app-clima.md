@@ -1,10 +1,10 @@
 ---
 title: 'Mini proyecto: una app del clima con una API real'
 description: 'Busca una ciudad y muestra su temperatura y el pronóstico de los próximos días con la API gratuita de Open-Meteo. fetch encadenados, estados de carga y error y localStorage.'
-date: 2026-11-26
+date: 2026-12-03
 series: ejercicios
 tags: [HTML, CSS, JavaScript, Proyectos, Fetch, APIs]
-draft: true
+draft: false
 ---
 
 Hasta ahora, los datos de tus proyectos estaban escritos en el código. En este, vienen de **internet**: vas a construir una app del clima que consulta una **API real**. Es uno de los proyectos más pedidos en pruebas técnicas para junior, porque obliga a manejar todo lo que sale mal en el mundo real: la red falla, la ciudad no existe, los datos tardan.

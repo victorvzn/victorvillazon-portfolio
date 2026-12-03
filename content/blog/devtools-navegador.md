@@ -1,10 +1,10 @@
 ---
 title: 'Las DevTools del navegador: la herramienta que más vas a usar'
 description: 'Inspecciona y cambia el HTML y el CSS en vivo, lee los errores de la consola, revisa las peticiones de red y pausa tu JavaScript con breakpoints.'
-date: 2026-11-26
+date: 2026-12-03
 series: carrera
 tags: [Herramientas, Debugging, Fundamentos]
-draft: true
+draft: false
 ---
 
 Todos los navegadores traen escondida una caja de herramientas para programadores: las **DevTools** (herramientas de desarrollo). Con ellas puedes ver el código de cualquier web, cambiar su diseño en vivo, encontrar por qué falla tu JavaScript y ver qué datos pide a un servidor.

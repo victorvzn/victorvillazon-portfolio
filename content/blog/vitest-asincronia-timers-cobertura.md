@@ -1,10 +1,10 @@
 ---
 title: 'Vitest avanzado: código asíncrono, temporizadores falsos y cobertura'
 description: 'Cómo probar promesas y async/await, controlar el tiempo con vi.useFakeTimers para probar un debounce o un setTimeout, fijar la fecha con vi.setSystemTime, medir la cobertura y ejecutar los tests en GitHub Actions.'
-date: 2026-11-27
+date: 2026-12-03
 series: testing
 tags: [Vitest, Testing, Asincronía, Avanzado]
-draft: true
+draft: false
 ---
 
 Hay código que no devuelve su resultado al momento: una promesa que tarda, un `setTimeout` de 3 segundos, un *debounce* que espera a que dejes de escribir, una oferta que caduca a medianoche. Si tus tests esperan de verdad, serán **lentos**; si no esperan bien, darán **falsos positivos**. Hoy aprendes a controlarlo.

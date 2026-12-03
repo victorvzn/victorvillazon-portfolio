@@ -1,10 +1,10 @@
 ---
 title: 'px, rem, em, %, vh: qué unidad CSS usar y cuándo'
 description: 'Una guía rápida de las unidades de CSS con una regla simple para cada caso.'
-date: 2026-11-25
+date: 2026-12-03
 series: css
 tags: [CSS, Fundamentos, Responsive]
-draft: true
+draft: false
 order: 13
 ---
 

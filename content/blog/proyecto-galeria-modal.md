@@ -1,10 +1,10 @@
 ---
 title: 'Mini proyecto: una galería de fotos con visor (lightbox)'
 description: 'Una galería responsive que, al hacer clic en una foto, la abre en grande en un dialog con botones anterior y siguiente, flechas del teclado y cierre con Escape.'
-date: 2026-11-26
+date: 2026-12-03
 series: ejercicios
 tags: [HTML, CSS, JavaScript, Proyectos, Accesibilidad]
-draft: true
+draft: false
 ---
 
 Casi todas las webs de portafolios, tiendas o viajes tienen una: una **galería** de miniaturas que, al hacer clic, abre la foto en grande sobre la página, con flechas para pasar a la siguiente. A ese visor se le llama ***lightbox***.

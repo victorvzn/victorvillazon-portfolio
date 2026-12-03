@@ -1,10 +1,10 @@
 ---
 title: 'Python: funciones, parámetros, *args, **kwargs y lambda'
 description: 'Cómo definir funciones con def, return, parámetros con valor por defecto y con nombre, *args y **kwargs, el alcance de las variables, docstrings, funciones lambda y funciones como valores (map, filter, sorted).'
-date: 2026-11-27
+date: 2026-12-03
 series: python
 tags: [Python, Funciones, Fundamentos]
-draft: true
+draft: false
 ---
 
 Si copias el mismo código en tres sitios, cuando haya que cambiarlo tendrás que acordarte de los tres. Las **funciones** dan un nombre a un trozo de código para reutilizarlo, y son la base de cualquier programa bien organizado.

@@ -1,10 +1,10 @@
 ---
 title: '?. y ??: adiós al "Cannot read properties of undefined"'
 description: 'El optional chaining (?.) lee datos que podrían no existir sin romper tu app, y el operador ?? pone valores por defecto mejor que ||. Con datos reales de una API.'
-date: 2026-11-26
+date: 2026-12-03
 series: javascript
 tags: [JavaScript, ES6, Fundamentos]
-draft: true
+draft: false
 ---
 
 Si has trabajado con datos de una API, seguro que te has encontrado con este error:
