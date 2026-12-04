@@ -1,10 +1,10 @@
 ---
 title: 'Copiar objetos y arrays: referencias, copia superficial y structuredClone'
 description: 'Por qué cambiar una "copia" cambia también el original, la diferencia entre copia superficial y profunda y cuándo usar spread o structuredClone.'
-date: 2026-11-26
+date: 2026-12-04
 series: javascript
 tags: [JavaScript, Objetos, Arrays]
-draft: true
+draft: false
 ---
 
 Este bug le pasa a todo el mundo:

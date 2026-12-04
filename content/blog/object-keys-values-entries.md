@@ -1,10 +1,10 @@
 ---
 title: 'Recorrer objetos: Object.keys, values, entries y fromEntries'
 description: 'Cómo recorrer las propiedades de un objeto, convertirlo en array para usar map y filter y volver a convertirlo en objeto. Con ejemplos de carritos, formularios y traducciones.'
-date: 2026-11-26
+date: 2026-12-04
 series: javascript
 tags: [JavaScript, Objetos, Arrays]
-draft: true
+draft: false
 ---
 
 Los arrays tienen `map`, `filter`, `forEach`... pero ¿cómo recorres un **objeto**? Si tienes `{ teclado: 2, mouse: 1, monitor: 1 }` y quieres saber cuántos productos hay en total, no puedes hacer `objeto.map(...)`: los objetos no tienen esos métodos.

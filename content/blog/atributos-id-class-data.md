@@ -1,10 +1,10 @@
 ---
 title: 'id, class y data-*: tres atributos de HTML y cuándo usar cada uno'
 description: 'id es único, class se repite y data-* guarda datos para JavaScript. Qué hace cada atributo, cómo se usan desde CSS y JavaScript y los errores más típicos.'
-date: 2026-11-26
+date: 2026-12-04
 series: html
 tags: [HTML, CSS, JavaScript, Fundamentos]
-draft: true
+draft: false
 ---
 
 Tres atributos que vas a escribir constantemente y que se confunden muchísimo al empezar: **`id`**, **`class`** y **`data-*`**. Los tres sirven para "marcar" elementos, pero cada uno tiene su trabajo.

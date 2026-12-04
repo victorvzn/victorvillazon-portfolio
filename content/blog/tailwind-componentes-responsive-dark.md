@@ -1,10 +1,10 @@
 ---
 title: 'Tailwind en proyectos reales: componentes, group, peer y modo oscuro con botón'
 description: 'El siguiente paso tras lo básico: no repetir clases, estilos que dependen del padre (group) o de un hermano (peer), variantes con has- y data-, y un interruptor de modo oscuro.'
-date: 2026-11-26
+date: 2026-12-04
 series: frameworks
 tags: [Tailwind, CSS, Frameworks]
-draft: true
+draft: false
 ---
 
 En el post de Tailwind desde cero vimos las clases básicas, los prefijos `md:` y `hover:` y el modo oscuro automático. Cuando empiezas a usarlo en un proyecto de verdad, aparecen preguntas nuevas:

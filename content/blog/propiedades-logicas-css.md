@@ -1,10 +1,10 @@
 ---
 title: 'Propiedades lógicas en CSS: margin-inline, padding-block e inset'
 description: 'Qué son las propiedades lógicas de CSS, la diferencia entre inline y block, margin-inline, padding-block, inset, inline-size y block-size, por qué hacen tu CSS más corto y cómo funcionan en idiomas que se escriben de derecha a izquierda.'
-date: 2026-11-27
+date: 2026-12-04
 series: css
 tags: [CSS, Propiedades lógicas, Fundamentos]
-draft: true
+draft: false
 ---
 
 ¿Cuántas veces has escrito esto?

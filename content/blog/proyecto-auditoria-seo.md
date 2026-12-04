@@ -1,10 +1,10 @@
 ---
 title: 'Mini proyecto: haz una auditoría SEO de tu portafolio'
 description: 'Un ejercicio práctico para repasar toda la serie de SEO: una checklist de 25 puntos para revisar tu propia web, las herramientas para comprobar cada uno y una plantilla para apuntar lo que arreglas.'
-date: 2026-11-26
+date: 2026-12-04
 series: ejercicios
 tags: [SEO, HTML, Proyectos, Herramientas]
-draft: true
+draft: false
 ---
 
 Leer sobre SEO está bien. Aplicarlo a **tu propia web** es lo que de verdad enseña. En este mini proyecto vas a hacer una **auditoría**: revisar tu portafolio punto por punto, como lo haría un profesional, apuntar lo que falla y arreglarlo.

@@ -1,10 +1,10 @@
 ---
 title: 'SQL desde cero con SQLite: tu primera base de datos'
 description: 'Qué es una base de datos relacional, por qué SQLite es perfecto para empezar, y las sentencias de SQL que más vas a usar: CREATE TABLE, INSERT, SELECT, WHERE, ORDER BY, UPDATE, DELETE y JOIN.'
-date: 2026-11-27
+date: 2026-12-04
 series: backend
 tags: [SQL, SQLite, Bases de datos, Backend, Fundamentos]
-draft: true
+draft: false
 ---
 
 Tu API de Express guarda las tareas en una variable. Reinicias el servidor y... todo desaparece. Guardarlas en un archivo JSON funciona un rato, pero ¿qué pasa cuando tienes 100.000 tareas, dos usuarios guardando a la vez o quieres "las tareas pendientes de Ana ordenadas por fecha"?

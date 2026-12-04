@@ -1,10 +1,10 @@
 ---
 title: 'Ordenar arrays con sort: números, textos con tildes y objetos'
 description: 'Por qué [10, 9, 1].sort() da [1, 10, 9], cómo funciona la función de comparación, ordenar textos en español con localeCompare y ordenar objetos por varias propiedades.'
-date: 2026-11-26
+date: 2026-12-04
 series: javascript
 tags: [JavaScript, Arrays]
-draft: true
+draft: false
 ---
 
 Ordenar productos por precio, una lista de alumnos por apellido, las tareas por fecha... `sort` es uno de los métodos más usados. Y también uno de los que más sorprenden la primera vez:
