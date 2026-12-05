@@ -1,10 +1,10 @@
 ---
 title: 'Tipografía en CSS: fuentes, tamaños y textos que se leen bien'
 description: 'Cómo elegir y cargar una fuente (también de Google Fonts), qué tamaño usar, por qué line-height importa tanto y el truco del ancho de línea.'
-date: 2026-11-26
+date: 2026-12-05
 series: css
 tags: [CSS, Fundamentos, Diseño]
-draft: true
+draft: false
 ---
 
 La mayor parte de una web es **texto**. Una buena tipografía no se nota: simplemente lees sin esfuerzo. Una mala hace que la gente abandone la página sin saber por qué. Con cinco propiedades de CSS se nota muchísimo la diferencia.

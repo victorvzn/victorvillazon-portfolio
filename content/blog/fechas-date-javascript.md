@@ -1,10 +1,10 @@
 ---
 title: 'Fechas en JavaScript sin sufrir: Date e Intl.DateTimeFormat'
 description: 'Crear fechas, leer el día y la hora, sumar días, calcular cuánto falta para algo y mostrar fechas bonitas en español con Intl.DateTimeFormat.'
-date: 2026-11-26
+date: 2026-12-05
 series: javascript
 tags: [JavaScript, Fechas, Fundamentos]
-draft: true
+draft: false
 ---
 
 "Publicado hace 3 días". "Tu pedido llega el viernes 28 de noviembre". "Quedan 5 días para el fin de la oferta". Las fechas están en todas partes, y en JavaScript tienen fama de dar dolores de cabeza. Con unas pocas reglas claras, no tiene por qué ser así.

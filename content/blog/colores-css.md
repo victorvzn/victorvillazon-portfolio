@@ -1,10 +1,10 @@
 ---
 title: 'Colores en CSS: hex, rgb, hsl y transparencias'
 description: 'Las formas de escribir un color en CSS, cuándo usar cada una, cómo hacer transparencias y cómo comprobar que tu texto se lee bien (contraste).'
-date: 2026-11-26
+date: 2026-12-05
 series: css
 tags: [CSS, Fundamentos, Diseño]
-draft: true
+draft: false
 ---
 
 En CSS puedes escribir el mismo color de varias formas: `red`, `#ff0000`, `rgb(255 0 0)` o `hsl(0 100% 50%)` son exactamente el mismo rojo. ¿Por qué tantas? Porque cada una es cómoda para una cosa distinta.

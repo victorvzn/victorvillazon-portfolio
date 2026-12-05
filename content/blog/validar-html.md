@@ -1,10 +1,10 @@
 ---
 title: 'Valida tu HTML: encuentra los errores que el navegador esconde'
 description: 'El navegador perdona casi todo, y eso esconde errores. Cómo usar el validador del W3C, entender sus mensajes y corregir los fallos más típicos de un junior.'
-date: 2026-11-26
+date: 2026-12-05
 series: html
 tags: [HTML, Fundamentos, Herramientas]
-draft: true
+draft: false
 ---
 
 Escribe un HTML con una etiqueta sin cerrar, un `id` repetido o un `<li>` fuera de su lista. Ábrelo en el navegador. ¿Qué pasa? **Nada**: se ve bien.

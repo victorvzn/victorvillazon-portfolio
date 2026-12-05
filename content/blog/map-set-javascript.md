@@ -1,10 +1,10 @@
 ---
 title: 'Map y Set desde cero: las colecciones que no son arrays ni objetos'
 description: 'Set para listas sin repetidos y Map para diccionarios con cualquier tipo de clave. Cuándo usarlos en vez de un array o un objeto, con ejemplos prácticos.'
-date: 2026-11-26
+date: 2026-12-05
 series: javascript
 tags: [JavaScript, ES6, Map, Set]
-draft: true
+draft: false
 ---
 
 Arrays y objetos te sirven para casi todo. Pero hay dos problemas que resuelven mal:

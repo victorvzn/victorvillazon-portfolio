@@ -1,10 +1,10 @@
 ---
 title: 'TypeScript: genéricos y utility types (Partial, Pick, Omit, Record)'
 description: 'Qué son los genéricos y por qué los ves en useState<T> o Promise<T>, cómo escribir funciones genéricas y cómo crear tipos nuevos a partir de otros con Partial, Pick, Omit y Record.'
-date: 2026-11-27
+date: 2026-12-05
 series: typescript
 tags: [TypeScript, Genéricos, Intermedio]
-draft: true
+draft: false
 ---
 
 Tarde o temprano verás código como `useState<string>()`, `Promise<Usuario>` o `Array<number>`. Esos `<...>` son **genéricos**, y entenderlos es el salto de "uso TypeScript" a "lo aprovecho de verdad".

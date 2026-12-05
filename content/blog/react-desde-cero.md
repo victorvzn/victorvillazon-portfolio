@@ -1,10 +1,10 @@
 ---
 title: 'React desde cero: tu primer proyecto, JSX, componentes y props'
 description: 'Crea un proyecto de React con Vite, entiende qué es JSX y construye tus primeros componentes reutilizables pasándoles datos con props.'
-date: 2026-11-26
+date: 2026-12-05
 series: frameworks
 tags: [React, Frameworks, JavaScript]
-draft: true
+draft: false
 ---
 
 En el post "¿Por qué un framework?" vimos qué problema resuelve React: mantener la interfaz sincronizada con los datos sin hacerlo a mano. Hoy toca ponerse manos a la obra. Vas a crear tu primer proyecto y tus primeros **componentes**.

@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: FizzBuzz, el clásico de las entrevistas'
 description: 'El ejercicio más famoso de las entrevistas de programación. Parece trivial, pero el orden de las condiciones lo complica. Enunciado, casos de prueba y soluciones ocultas.'
-date: 2026-11-26
+date: 2026-12-05
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Lógica]
-draft: true
+draft: false
 ---
 
 **FizzBuzz** es probablemente el ejercicio de programación más famoso del mundo. Se usa como "filtro" en muchas entrevistas: es corto y sencillo, pero un sorprendente número de candidatos se equivoca en el detalle clave. Si es tu primera prueba técnica, empieza por aquí.
