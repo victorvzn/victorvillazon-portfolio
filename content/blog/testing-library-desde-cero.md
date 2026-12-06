@@ -1,10 +1,10 @@
 ---
 title: 'Testing Library desde cero: prueba tus componentes como un usuario'
 description: 'Cómo configurar Vitest con jsdom y React Testing Library, renderizar un componente, buscar elementos con getByRole, getByText y getByLabelText, y cuándo usar getBy, queryBy o findBy.'
-date: 2026-11-27
+date: 2026-12-06
 series: testing
 tags: [Testing Library, React, Vitest, Testing]
-draft: true
+draft: false
 ---
 
 Con Vitest ya sabes probar funciones. Pero en el frontend, lo que el usuario ve son **componentes**: botones, formularios, listas. ¿Cómo compruebas que un botón aparece, que muestra el texto correcto o que un mensaje de error se ve?

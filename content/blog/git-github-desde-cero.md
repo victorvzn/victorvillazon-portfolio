@@ -1,10 +1,10 @@
 ---
 title: 'Git y GitHub desde cero: guarda tu código y súbelo a internet'
 description: 'Qué es Git, qué es GitHub y en qué se diferencian. Los comandos para empezar: init, add, commit, push, status y log, con tu primer repositorio paso a paso.'
-date: 2026-11-26
+date: 2026-12-06
 series: carrera
 tags: [Git, Herramientas, Fundamentos]
-draft: true
+draft: false
 ---
 
 ¿Alguna vez has tenido carpetas como `proyecto-final`, `proyecto-final-v2` y `proyecto-final-AHORA-SI`? **Git** resuelve exactamente eso: guarda la **historia** de tu código, te deja volver atrás si rompes algo y es la forma en la que trabajan todos los equipos de desarrollo del mundo.

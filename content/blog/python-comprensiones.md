@@ -1,10 +1,10 @@
 ---
 title: 'Python: comprensiones de listas, diccionarios y sets'
 description: 'La forma "pythónica" de transformar y filtrar colecciones en una línea: list comprehensions, condiciones, diccionarios y sets por comprensión, expresiones generadoras, zip, any y all, y cuándo no usarlas.'
-date: 2026-11-27
+date: 2026-12-06
 series: python
 tags: [Python, Comprensiones, Intermedio]
-draft: true
+draft: false
 ---
 
 En JavaScript transformas arrays con `map` y `filter`. Python también los tiene, pero casi nadie los usa. En su lugar, verás por todas partes algo así:

@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: ¿es un palíndromo?'
 description: 'Comprueba si una palabra o frase se lee igual al derecho y al revés, ignorando mayúsculas, espacios, tildes y signos. Enunciado, casos de prueba y dos soluciones ocultas.'
-date: 2026-11-26
+date: 2026-12-06
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Lógica, Strings]
-draft: true
+draft: false
 ---
 
 Un **palíndromo** es una palabra o frase que se lee igual de izquierda a derecha que de derecha a izquierda: `oso`, `reconocer`, `Anita lava la tina`. Es un ejercicio de entrevista muy típico porque combina **manipular textos** con **pensar en los casos raros**.

@@ -1,10 +1,10 @@
 ---
 title: 'Cómo escribir un buen alt (con ejemplos buenos y malos)'
 description: 'El texto alternativo de las imágenes explicado como un juego: ¿qué alt le pondrías a cada imagen?'
-date: 2026-11-25
+date: 2026-12-06
 series: html
 tags: [HTML, Accesibilidad]
-draft: true
+draft: false
 order: 9
 ---
 

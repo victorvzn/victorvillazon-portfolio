@@ -1,10 +1,10 @@
 ---
 title: 'Formatear precios, porcentajes y números con Intl.NumberFormat'
 description: 'Muestra S/ 1,250.50, 15 %, 1,2 mil o 3 kg sin escribir ni una línea de lógica: Intl.NumberFormat formatea números en cualquier idioma y moneda.'
-date: 2026-11-26
+date: 2026-12-06
 series: javascript
 tags: [JavaScript, Intl, Fundamentos]
-draft: true
+draft: false
 ---
 
 Tienes un precio guardado como `1250.5` y quieres mostrar **S/ 1,250.50**. La tentación es montarlo a mano: `toFixed(2)`, añadir el símbolo, poner las comas de los miles con una expresión regular... Y entonces la tienda empieza a vender en México, o en España, donde los miles van con punto y los decimales con coma.

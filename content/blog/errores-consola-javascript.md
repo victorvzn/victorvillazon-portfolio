@@ -1,10 +1,10 @@
 ---
 title: 'Los 5 errores de consola más comunes (y qué significan)'
 description: 'is not defined, cannot read properties of undefined, is not a function... Aprende a leer los errores de JavaScript en vez de entrar en pánico.'
-date: 2026-11-25
+date: 2026-12-06
 series: javascript
 tags: [JavaScript, Debugging, Fundamentos]
-draft: true
+draft: false
 order: 30
 ---
 

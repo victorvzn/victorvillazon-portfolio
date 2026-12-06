@@ -1,10 +1,10 @@
 ---
 title: 'Variables CSS: un modo oscuro en 10 líneas'
 description: 'Guarda tus colores en variables y cambia el tema de toda la página de golpe, incluso con un interruptor sin JavaScript.'
-date: 2026-11-25
+date: 2026-12-06
 series: css
 tags: [CSS, Fundamentos]
-draft: true
+draft: false
 order: 5
 ---
 
