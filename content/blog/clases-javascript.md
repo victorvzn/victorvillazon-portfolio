@@ -1,10 +1,10 @@
 ---
 title: 'Clases en JavaScript: una introducción a la programación orientada a objetos'
 description: 'Qué es una clase, cómo crear objetos con new y constructor, qué es this, cómo heredar con extends y para qué sirven las propiedades privadas con #.'
-date: 2026-11-26
+date: 2026-12-07
 series: javascript
 tags: [JavaScript, ES6, POO]
-draft: true
+draft: false
 ---
 
 Imagina que tu app maneja muchos productos. Cada uno tiene nombre, precio y stock, y con todos haces lo mismo: aplicar un descuento, comprobar si queda stock, mostrar el precio con formato. Podrías crear cada objeto a mano y repetir esas funciones... o crear **una plantilla** que fabrique productos con todo eso incluido.
