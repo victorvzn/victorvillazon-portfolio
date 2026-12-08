@@ -1,10 +1,10 @@
 ---
 title: 'position en CSS sin miedo: relative, absolute, fixed y sticky'
 description: 'Un badge en la esquina de una tarjeta, un botón flotante y un menú que se queda pegado. Los 4 valores de position con ejemplos.'
-date: 2026-11-25
+date: 2026-12-08
 series: css
 tags: [CSS, Fundamentos]
-draft: true
+draft: false
 order: 14
 ---
 

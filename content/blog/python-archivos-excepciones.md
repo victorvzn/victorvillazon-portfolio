@@ -1,10 +1,10 @@
 ---
 title: 'Python: archivos, JSON, CSV y manejo de errores con try/except'
 description: 'Cómo leer y escribir archivos con with open, trabajar con rutas usando pathlib, guardar y cargar JSON, leer un CSV, manejar errores con try, except, else y finally, y crear tus propias excepciones.'
-date: 2026-11-27
+date: 2026-12-08
 series: python
 tags: [Python, Archivos, JSON, Errores, Intermedio]
-draft: true
+draft: false
 ---
 
 Los datos de tus programas desaparecen al cerrarlos. Para guardarlos necesitas **archivos**. Y en cuanto trabajas con archivos (o con el usuario, o con internet), las cosas pueden fallar: el archivo no existe, el JSON está roto, el usuario escribe "abc" donde esperabas un número. Hoy aprendes las dos cosas juntas, porque siempre van de la mano.

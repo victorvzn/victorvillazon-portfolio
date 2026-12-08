@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: comprimir un texto ("aaabcc" → "a3b1c2")'
 description: 'Un clásico de entrevistas para practicar recorridos de textos: comprimir las letras repetidas seguidas con su cantidad, y la función inversa para descomprimir. Paso a paso y con solución oculta.'
-date: 2026-11-27
+date: 2026-12-08
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Lógica, Textos]
-draft: true
+draft: false
 ---
 
 Los formatos de compresión más sencillos usan una idea muy intuitiva: en vez de escribir `aaaa`, escribe `a4`. Se llama **codificación por longitud de secuencia** (*run-length encoding*, RLE), y la usaban formatos de imagen antiguos para guardar zonas de un mismo color.

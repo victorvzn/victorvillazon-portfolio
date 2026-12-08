@@ -1,10 +1,10 @@
 ---
 title: 'Testing Library: simula clics y escritura con user-event'
 description: 'Cómo probar interacciones con user-event: clics, escribir en inputs, el teclado y los formularios. Un contador, un formulario de login con validación y cómo comprobar lo que se envía.'
-date: 2026-11-27
+date: 2026-12-08
 series: testing
 tags: [Testing Library, React, Formularios, Testing]
-draft: true
+draft: false
 ---
 
 En el post anterior comprobaste que un componente **se pinta bien**. Pero las apps no son estáticas: el usuario hace clic, escribe, marca casillas, envía formularios. Esos son los tests que de verdad te dan confianza: **"cuando el usuario hace X, pasa Y"**.

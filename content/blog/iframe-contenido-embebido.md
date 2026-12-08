@@ -1,10 +1,10 @@
 ---
 title: 'Iframes: inserta vídeos de YouTube, mapas y otras webs en tu página'
 description: 'Cómo embeber un vídeo de YouTube o un mapa de Google Maps, hacerlo responsive con aspect-ratio, cargarlo solo cuando se ve y protegerte con sandbox.'
-date: 2026-11-26
+date: 2026-12-08
 series: html
 tags: [HTML, Multimedia, Rendimiento]
-draft: true
+draft: false
 ---
 
 El vídeo de presentación de tu proyecto en YouTube. Un mapa con la dirección de un negocio. Un formulario de Google Forms. Una presentación de Canva. Todos se insertan en tu página de la misma forma: con un **`<iframe>`**.

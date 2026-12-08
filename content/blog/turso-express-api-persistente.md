@@ -1,10 +1,10 @@
 ---
 title: 'Turso + Express: una API que guarda los datos de verdad'
 description: 'Conecta tu API de Express a Turso con un repositorio, migraciones sencillas para crear y cambiar tablas, convertir filas de SQLite a JSON, transacciones, paginación y relaciones entre usuarios y tareas.'
-date: 2026-11-27
+date: 2026-12-08
 series: backend
 tags: [Turso, Express, SQL, Backend, Avanzado]
-draft: true
+draft: false
 ---
 
 Ya tienes las piezas: una API REST con Express, validación con Zod y una base de datos en Turso. Hoy las juntas en una API que **guarda los datos de verdad**: reinicias el servidor y las tareas siguen ahí.

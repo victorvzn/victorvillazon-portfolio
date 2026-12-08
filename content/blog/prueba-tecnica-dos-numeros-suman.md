@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: encuentra los dos números que suman X'
 description: 'El ejercicio más famoso de las entrevistas (Two Sum). Primero la solución con dos bucles, luego la rápida con un Map. Enunciado, pistas y solución oculta.'
-date: 2026-11-26
+date: 2026-12-08
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Lógica]
-draft: true
+draft: false
 ---
 
 Si buscas "pruebas técnicas de programación", este ejercicio aparece el primero. En inglés se llama **Two Sum** y es famoso por una razón: tiene una solución **sencilla** y una solución **rápida**, y el entrevistador quiere ver si llegas de una a la otra.

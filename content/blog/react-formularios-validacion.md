@@ -1,10 +1,10 @@
 ---
 title: 'Formularios en React: varios campos, validación y useActionState'
 description: 'Cómo manejar un formulario con muchos campos usando un solo estado, checkboxes, selects y radios, validar y mostrar errores por campo, la alternativa no controlada con FormData y las acciones de formulario de React 19 con useActionState.'
-date: 2026-11-27
+date: 2026-12-08
 series: frameworks
 tags: [React, Formularios, Validación, Intermedio]
-draft: true
+draft: false
 ---
 
 En el post de estado y eventos aprendiste los **inputs controlados**: un `useState` por campo y un `onChange` que lo actualiza. Perfecto para un buscador. Pero un formulario de registro tiene nombre, email, contraseña, país, intereses, aceptar términos... ¿Diez `useState` y diez `onChange`? Hay formas mucho mejores.
