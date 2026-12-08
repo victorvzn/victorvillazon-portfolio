@@ -1,10 +1,10 @@
 ---
 title: 'Docker Compose: levanta frontend, API y base de datos con un comando'
 description: 'Qué es Docker Compose y cuándo lo necesitas, cómo escribir un compose.yaml con varios servicios, la red interna entre contenedores, volúmenes, variables de entorno, depends_on con healthcheck y un entorno de desarrollo con recarga automática.'
-date: 2026-11-27
+date: 2026-12-07
 series: devops
 tags: [Docker, Docker Compose, DevOps, Avanzado]
-draft: true
+draft: false
 ---
 
 Una app real casi nunca es un solo contenedor. Tienes un **frontend**, una **API**, una **base de datos** y quizá una caché. Arrancar cada uno con su `docker run`, con sus puertos, variables y volúmenes, es un comando larguísimo por servicio que nadie recuerda.

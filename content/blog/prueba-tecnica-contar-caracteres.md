@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: la letra que más se repite'
 description: 'Cuenta cuántas veces aparece cada carácter de un texto y encuentra el más repetido. El patrón de "contar con un objeto" que sirve para medio centenar de ejercicios.'
-date: 2026-11-26
+date: 2026-12-07
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Lógica, Strings]
-draft: true
+draft: false
 ---
 
 Este ejercicio te enseña un **patrón** que vas a usar en un montón de pruebas técnicas: **contar con un objeto** (o con un `Map`). Contar letras, palabras repetidas, votos, productos vendidos... todos se resuelven igual. Si lo dominas, tienes media prueba técnica ganada.

@@ -1,10 +1,10 @@
 ---
 title: ':root y custom properties a fondo: alcance, herencia y componentes'
 description: 'Qué es :root de verdad, cómo se heredan las variables CSS, cómo crear variables por componente, combinarlas con calc(), cambiarlas desde JavaScript y tiparlas con @property.'
-date: 2026-11-26
+date: 2026-12-07
 series: css
 tags: [CSS, Variables, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 En el post **Variables CSS: un modo oscuro en 10 líneas** vimos lo básico: declarar una variable con `--`, usarla con `var()` y redefinirla para cambiar el tema. Este post va un paso más allá: **por qué** funcionan como funcionan, y los trucos que usan los sistemas de diseño profesionales.

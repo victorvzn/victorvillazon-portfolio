@@ -1,10 +1,10 @@
 ---
 title: 'React: estado con useState, eventos y listas con key'
 description: 'Dale vida a tus componentes: guarda datos que cambian con useState, reacciona a clics y formularios y pinta listas desde un array con map y key.'
-date: 2026-11-26
+date: 2026-12-07
 series: frameworks
 tags: [React, Frameworks, JavaScript]
-draft: true
+draft: false
 ---
 
 En el post anterior hiciste componentes que reciben **props** y muestran datos. Pero eran estáticos: no cambiaban nunca. Hoy vamos a hacer que **reaccionen** a lo que hace el usuario: contar clics, escribir en un formulario y añadir o borrar elementos de una lista.

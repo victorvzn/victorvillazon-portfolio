@@ -1,10 +1,10 @@
 ---
 title: 'try/catch: maneja los errores sin que tu app se rompa'
 description: 'Qué pasa cuando JavaScript encuentra un error, cómo atraparlo con try/catch, cómo lanzar tus propios errores con throw y para qué sirve finally.'
-date: 2026-11-26
+date: 2026-12-07
 series: javascript
 tags: [JavaScript, Fundamentos, Debugging]
-draft: true
+draft: false
 ---
 
 Cuando JavaScript encuentra un error, **se detiene**: el resto del código ya no se ejecuta. Si eso pasa en medio de tu app, un botón deja de funcionar o una lista se queda sin cargar, y el usuario no sabe por qué.

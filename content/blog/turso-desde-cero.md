@@ -1,10 +1,10 @@
 ---
 title: 'Turso desde cero: SQLite en la nube para tus proyectos'
 description: 'Qué es Turso y por qué encaja con proyectos personales, cómo crear una base de datos desde la web o la CLI, conectarte desde Node.js con @libsql/client, guardar el token en .env y escribir consultas seguras con parámetros.'
-date: 2026-11-27
+date: 2026-12-07
 series: backend
 tags: [Turso, SQLite, Bases de datos, Node.js]
-draft: true
+draft: false
 ---
 
 En el post anterior aprendiste SQL con un archivo SQLite en tu ordenador. Pero cuando publiques tu API en internet, ese archivo se queda en tu máquina. Necesitas una base de datos **en la nube**, accesible desde tu servidor esté donde esté.

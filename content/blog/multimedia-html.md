@@ -1,10 +1,10 @@
 ---
 title: 'Imágenes, video y audio en HTML: img, figure, video, audio e iframe'
 description: 'Cómo poner imágenes con su pie de foto, videos con controles y subtítulos, audio y un video de YouTube, sin que tu página se vuelva lenta.'
-date: 2026-11-26
+date: 2026-12-07
 series: html
 tags: [HTML, Multimedia, Accesibilidad]
-draft: true
+draft: false
 ---
 
 Una web sin imágenes ni videos se queda muy plana. HTML tiene etiquetas para todo tipo de contenido multimedia, y cada una tiene un par de atributos que marcan la diferencia entre una página que vuela y una que tarda una eternidad en cargar.

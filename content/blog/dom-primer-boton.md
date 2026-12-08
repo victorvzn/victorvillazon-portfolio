@@ -1,10 +1,10 @@
 ---
 title: 'El DOM: tu primer botón que hace algo'
 description: 'Qué es el DOM, cómo seleccionar elementos con querySelector y cómo reaccionar a un clic con addEventListener.'
-date: 2026-11-25
+date: 2026-12-07
 series: javascript
 tags: [JavaScript, DOM, Fundamentos]
-draft: true
+draft: false
 order: 24
 ---
 
