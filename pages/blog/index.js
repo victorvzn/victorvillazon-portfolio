@@ -7,6 +7,7 @@ import Seo from '../../components/Seo'
 import { getAllPosts } from '../../lib/posts'
 import { buildIndex, searchPosts } from '../../lib/search'
 import { buildSections } from '../../lib/blogStructure'
+import { useIsNew } from '../../lib/useIsNew'
 import { AUTHOR, SITE_URL, localeUrl, ogImageUrl } from '../../lib/site'
 import { useLocale, useT } from '../../locales'
 
@@ -62,6 +63,7 @@ export default function Blog({ posts }) {
   const router = useRouter()
   const t = useT()
   const locale = useLocale()
+  const isNew = useIsNew()
 
   // El índice normalizado se arma una sola vez; filtrar con la consulta "diferida" mantiene el input fluido
   const index = useMemo(() => buildIndex(posts, t.blog.series), [posts, t.blog.series])
@@ -285,6 +287,7 @@ export default function Blog({ posts }) {
                               <Link href={`/blog/${post.slug}`} className='group flex min-h-[52px] items-center gap-4 py-2.5'>
                                 <span className={`w-7 flex-none font-mono text-[13px] ${colors.text}`}>{post.number}</span>
                                 <span className='min-w-0 flex-1 text-[15px] leading-snug text-zinc-200 transition-colors group-hover:text-accent'>{post.title}</span>
+                                {!post.draft && isNew(post.date) && <span className='flex-none rounded-full bg-accent px-2 py-0.5 font-mono text-xs font-semibold text-ink'>{t.blog.new}</span>}
                                 {post.draft && <span className='flex-none rounded-full border border-zinc-600 px-2 py-0.5 font-mono text-xs text-zinc-300'>{t.blog.draft}</span>}
                                 <span className='hidden flex-none font-mono text-xs text-zinc-400 sm:block'>{post.readingTime} {t.blog.minRead}</span>
                               </Link>

@@ -4,6 +4,7 @@ import BackToTop from '../../components/BackToTop'
 import Seo from '../../components/Seo'
 import { getAllPosts, getPostBySlug } from '../../lib/posts'
 import { formatDate } from '../../lib/formatDate'
+import { useIsNew } from '../../lib/useIsNew'
 import { AUTHOR, SITE_URL, localeUrl, ogImageUrl } from '../../lib/site'
 import { useLocale, useT } from '../../locales'
 
@@ -25,6 +26,7 @@ export default function Post({ post }) {
   const { meta, html } = post
   const locale = useLocale()
   const t = useT()
+  const isNew = useIsNew()
 
   // Los posts solo están en español: /en/blog/... apunta su canónica a la versión en español
   const path = `/blog/${meta.slug}`
@@ -89,6 +91,7 @@ export default function Post({ post }) {
               {meta.series && <span className='text-accent'>{t.blog.series[meta.series] ?? meta.series}</span>}
               <time dateTime={meta.date}>{formatDate(meta.date, t.blog.dateLocale)}</time>
               <span>· {meta.readingTime} {t.blog.minRead}</span>
+              {!meta.draft && isNew(meta.date) && <span className='rounded-full bg-accent px-2 py-0.5 font-semibold text-ink'>{t.blog.new}</span>}
               {meta.draft && <span className='rounded-full border border-zinc-600 px-2 py-0.5 text-zinc-300'>{t.blog.draft}</span>}
             </div>
             <h1 className='text-3xl font-bold leading-tight tracking-tight md:text-5xl'>{meta.title}</h1>

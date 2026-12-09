@@ -117,6 +117,7 @@ const en = {
     spanishOnly: 'Articles are written in Spanish for now.',
     minRead: 'min read',
     draft: 'Draft',
+    new: 'New',
     back: 'Back to the blog',
     backToTop: 'Back to top',
     video: 'Watch the video version',

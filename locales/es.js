@@ -117,6 +117,7 @@ const es = {
     spanishOnly: null,
     minRead: 'min de lectura',
     draft: 'Borrador',
+    new: 'Nuevo',
     back: 'Volver al blog',
     backToTop: 'Volver arriba',
     video: 'Mira la versión en video',
