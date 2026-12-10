@@ -4,7 +4,7 @@ description: 'Una tarjeta navideña en el centro de la pantalla, con un gorro de
 date: 2026-12-10
 series: ejercicios
 tags: [HTML, CSS, JavaScript, Proyectos, Animaciones]
-draft: true
+draft: false
 ---
 
 Diciembre es la excusa perfecta para un proyecto bonito y rápido: una **tarjeta de Navidad** grande en el centro de la pantalla, con un **gorro de Papá Noel** apoyado en la esquina y **nieve cayendo** por encima. Sin librerías: HTML, CSS y JavaScript puro.
