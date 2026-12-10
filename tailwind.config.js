@@ -14,7 +14,12 @@ module.exports = {
         surface: '#111113',  // fondo de las cards
         raised: '#18181b',   // chips y controles
         line: '#27272a',     // bordes
-        accent: '#fbbf24',   // acento ámbar
+        // Acento (ámbar por defecto) y acento secundario: variables CSS para que el tema
+        // navideño pueda cambiarlos (ver [data-navidad] en styles/globals.css)
+        accent: {
+          DEFAULT: 'rgb(var(--accent) / <alpha-value>)',
+          2: 'rgb(var(--accent-2) / <alpha-value>)',
+        },
         react: '#61DAFB',
         vue: '#42D392',
         next: '#fafafa',

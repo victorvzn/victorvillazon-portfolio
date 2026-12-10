@@ -30,9 +30,10 @@ const shootingStars = [
 const StarField = () => {
   return (
     <div aria-hidden="true" className='pointer-events-none fixed inset-0 z-0 overflow-hidden bg-space'>
-      <div className='nebula-a absolute -left-[10%] -top-[20%] h-[90%] w-[70%] rounded-full bg-[radial-gradient(closest-side,rgba(109,40,217,0.28),transparent)] blur-[40px]' />
-      <div className='nebula-b absolute -right-[15%] top-[10%] h-[85%] w-[65%] rounded-full bg-[radial-gradient(closest-side,rgba(29,78,216,0.24),transparent)] blur-[50px]' />
-      <div className='nebula-a absolute -bottom-[30%] left-[35%] h-[60%] w-[45%] rounded-full bg-[radial-gradient(closest-side,rgba(251,191,36,0.10),transparent)] blur-[60px]' />
+      {/* Los colores de las nebulosas son variables CSS: el tema navideño los cambia */}
+      <div className='nebula-a absolute -left-[10%] -top-[20%] h-[90%] w-[70%] rounded-full bg-[radial-gradient(closest-side,var(--nebula-1),transparent)] blur-[40px]' />
+      <div className='nebula-b absolute -right-[15%] top-[10%] h-[85%] w-[65%] rounded-full bg-[radial-gradient(closest-side,var(--nebula-2),transparent)] blur-[50px]' />
+      <div className='nebula-a absolute -bottom-[30%] left-[35%] h-[60%] w-[45%] rounded-full bg-[radial-gradient(closest-side,var(--nebula-3),transparent)] blur-[60px]' />
 
       <div className='sky'>
         <div className='star twinkle-a' style={smallStars} />
