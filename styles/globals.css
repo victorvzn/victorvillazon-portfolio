@@ -8,8 +8,7 @@ html {
 
 /* ---------- Colores del tema (tailwind.config.js usa --accent y --accent-2) ---------- */
 
-:root,
-[data-navidad='off'] {
+:root {
   --accent: 251 191 36;            /* ámbar */
   --accent-2: 251 191 36;
   --nebula-1: rgba(109, 40, 217, 0.28);
@@ -17,27 +16,8 @@ html {
   --nebula-3: rgba(251, 191, 36, 0.10);
 }
 
-/* Navidad 1 · Clásica: rojo de acento, verde de apoyo */
-[data-navidad='1'] {
-  --accent: 239 68 68;             /* rojo */
-  --accent-2: 34 197 94;           /* verde */
-  --nebula-1: rgba(185, 28, 28, 0.26);
-  --nebula-2: rgba(21, 128, 61, 0.24);
-  --nebula-3: rgba(239, 68, 68, 0.10);
-}
-
-/* Navidad 2 · Bosque: verde pino de acento, rojo de apoyo, más nieve */
-[data-navidad='2'] {
-  --accent: 74 222 128;            /* verde */
-  --accent-2: 239 68 68;           /* rojo */
-  --nebula-1: rgba(21, 128, 61, 0.30);
-  --nebula-2: rgba(15, 118, 110, 0.22);
-  --nebula-3: rgba(220, 38, 38, 0.14);
-}
-
-/* Navidad 3 · Dorada: mantiene el ámbar (dorado) con toques de rojo y verde */
-[data-navidad='3'] {
-  --accent: 251 191 36;            /* dorado */
+/* Modo navidad (lib/navidad.js): el ámbar se queda como dorado, con toques de rojo y verde */
+[data-navidad] {
   --accent-2: 239 68 68;           /* rojo */
   --nebula-1: rgba(153, 27, 27, 0.22);
   --nebula-2: rgba(22, 101, 52, 0.22);
