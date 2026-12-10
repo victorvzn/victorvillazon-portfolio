@@ -1,10 +1,10 @@
 ---
 title: 'Imágenes que cargan rápido: WebP, <img> bien escrito y next/image'
 description: 'Cómo optimizar imágenes desde el HTML básico hasta Next.js, con ejemplos que puedes probar.'
-date: 2026-11-24
+date: 2026-12-09
 series: html
 tags: [HTML, Rendimiento, WebP, Next.js]
-draft: true
+draft: false
 # youtube: ID_DEL_VIDEO
 ---
 

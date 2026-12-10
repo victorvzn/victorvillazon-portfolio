@@ -1,10 +1,10 @@
 ---
 title: 'Cómo centrar un div: todas las formas (y cuál usar)'
 description: 'El meme más famoso de CSS, resuelto de una vez. Centrar en horizontal, en vertical y en las dos direcciones.'
-date: 2026-11-25
+date: 2026-12-09
 series: css
 tags: [CSS, Layout]
-draft: true
+draft: false
 order: 18
 ---
 

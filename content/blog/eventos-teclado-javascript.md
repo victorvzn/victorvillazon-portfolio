@@ -1,10 +1,10 @@
 ---
 title: 'Eventos de teclado: detecta qué tecla pulsa el usuario'
 description: 'keydown, keyup, event.key y event.code explicados con tres mini proyectos: un detector de teclas, un contador de caracteres y atajos de teclado.'
-date: 2026-11-26
+date: 2026-12-09
 series: javascript
 tags: [JavaScript, DOM, Eventos]
-draft: true
+draft: false
 ---
 
 Ya sabes reaccionar a un clic. Pero muchas cosas pasan con el **teclado**: buscar mientras escribes, cerrar un modal con `Esc`, enviar con `Enter` o los atajos tipo `Ctrl + S`. Este post te enseña a escucharlo.

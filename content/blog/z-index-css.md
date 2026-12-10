@@ -1,10 +1,10 @@
 ---
 title: 'z-index y los contextos de apilamiento: por qué tu modal queda debajo'
 description: 'Cómo decide CSS qué elemento va encima, por qué z-index: 9999 a veces no funciona y qué es un contexto de apilamiento, con ejemplos que puedes romper y arreglar.'
-date: 2026-11-26
+date: 2026-12-09
 series: css
 tags: [CSS, Layout]
-draft: true
+draft: false
 ---
 
 Tu menú desplegable queda **debajo** de una tarjeta. Le pones `z-index: 10`. No funciona. `z-index: 100`. Nada. `z-index: 99999`. Sigue debajo. 😤

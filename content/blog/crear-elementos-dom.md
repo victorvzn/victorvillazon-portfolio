@@ -1,10 +1,10 @@
 ---
 title: 'Crear y borrar elementos con JavaScript: createElement, append y remove'
 description: 'Cómo añadir y quitar elementos de la página desde JavaScript, la diferencia entre textContent e innerHTML y cómo usar <template> para no escribir HTML en strings.'
-date: 2026-11-26
+date: 2026-12-09
 series: javascript
 tags: [JavaScript, DOM, Fundamentos]
-draft: true
+draft: false
 ---
 
 En el post del primer botón aprendiste a **cambiar** elementos que ya estaban en el HTML. Pero en una app real casi todo **aparece y desaparece**: un comentario nuevo, un producto que añades al carrito, una notificación que se cierra. Hoy vamos a crear y borrar elementos desde JavaScript.

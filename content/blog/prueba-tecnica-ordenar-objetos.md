@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: ordena una lista de productos por varios campos'
 description: 'Ordenar por precio, por nombre con tildes y por dos criterios a la vez. Un ejercicio muy de trabajo real para dominar sort, toSorted y localeCompare.'
-date: 2026-11-26
+date: 2026-12-09
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Arrays]
-draft: true
+draft: false
 ---
 
 Ordenar una tabla por precio, una lista de alumnos por apellido o unos resultados por fecha: lo vas a hacer en cualquier trabajo. Por eso es tan común en las pruebas técnicas, y tiene más trampas de las que parece.

@@ -1,10 +1,10 @@
 ---
 title: 'TypeScript avanzado: narrowing, uniones discriminadas y type guards'
 description: 'Cómo TypeScript reduce un tipo cuando lo compruebas, cómo modelar estados imposibles con uniones discriminadas, el truco de never para no olvidar casos y cómo escribir tus propios type guards.'
-date: 2026-11-27
+date: 2026-12-09
 series: typescript
 tags: [TypeScript, Narrowing, Avanzado]
-draft: true
+draft: false
 ---
 
 Mira este tipo para el estado de una petición. Parece razonable:

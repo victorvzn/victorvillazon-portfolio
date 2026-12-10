@@ -1,10 +1,10 @@
 ---
 title: 'classList y dataset: cambia estilos y guarda datos en el HTML desde JavaScript'
 description: 'Añade, quita y alterna clases con classList en vez de tocar el style, y usa los atributos data-* y dataset para que el HTML y el JavaScript se entiendan.'
-date: 2026-11-26
+date: 2026-12-09
 series: javascript
 tags: [JavaScript, DOM, CSS]
-draft: true
+draft: false
 ---
 
 Cuando empiezas con el DOM, es tentador cambiar los estilos así:
