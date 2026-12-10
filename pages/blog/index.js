@@ -12,7 +12,7 @@ import { AUTHOR, SITE_URL, localeUrl, ogImageUrl } from '../../lib/site'
 import { useLocale, useT } from '../../locales'
 
 // Claves de t.blog.series (locales/*.js) en el orden del índice; el frontmatter `series` usa estas mismas claves
-const SERIES = ['html', 'css', 'javascript', 'typescript', 'python', 'ejercicios', 'frameworks', 'testing', 'backend', 'devops', 'seguridad', 'carrera']
+const SERIES = ['html', 'css', 'javascript', 'typescript', 'python', 'ejercicios', 'frameworks', 'testing', 'backend', 'devops', 'seguridad', 'ingenieria', 'ia', 'carrera']
 
 // Color de cada serie: punto, números y círculos de los módulos
 const SERIES_COLORS = {
@@ -27,6 +27,8 @@ const SERIES_COLORS = {
   testing: { dot: 'bg-lime-400', text: 'text-lime-400', border: 'border-lime-400' },
   backend: { dot: 'bg-rose-400', text: 'text-rose-400', border: 'border-rose-400' },
   devops: { dot: 'bg-indigo-400', text: 'text-indigo-400', border: 'border-indigo-400' },
+  ingenieria: { dot: 'bg-teal-400', text: 'text-teal-400', border: 'border-teal-400' },
+  ia: { dot: 'bg-fuchsia-400', text: 'text-fuchsia-400', border: 'border-fuchsia-400' },
   carrera: { dot: 'bg-purple-400', text: 'text-purple-400', border: 'border-purple-400' },
   default: { dot: 'bg-zinc-400', text: 'text-zinc-400', border: 'border-zinc-400' }
 }

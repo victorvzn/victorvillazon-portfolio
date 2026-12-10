@@ -87,8 +87,10 @@ const en = {
       python: 'The most popular language to start with: from variables to OOP, decorators, asyncio and your own API with FastAPI.',
       seguridad: 'Encryption, web attacks and how to protect your frontend and your integrations, explained without fear.',
       testing: 'Automated tests with Vitest and Testing Library, and how to work with TDD.',
-      devops: 'From "works on my machine" to the internet: Docker containers and the AWS cloud.',
-      carrera: "A developer's everyday tools and how to publish your work for the world to see."
+      devops: 'From "works on my machine" to the internet: Docker containers, the AWS cloud and continuous delivery.',
+      ingenieria: 'Principles and architecture to write software that lasts: SOLID, patterns, technical debt and DDD.',
+      ia: 'How LLMs work, how to use them well and how to build your own AI features without losing your judgment.',
+      carrera: "Everyday tools, soft skills, interviews (also in English) and how to land and keep your first job."
     },
     series: {
       html: 'HTML',
@@ -102,6 +104,8 @@ const en = {
       seguridad: 'Security',
       testing: 'Testing',
       devops: 'DevOps',
+      ingenieria: 'Software engineering',
+      ia: 'AI for developers',
       carrera: 'Career'
     },
     empty: 'No articles in this series yet.',

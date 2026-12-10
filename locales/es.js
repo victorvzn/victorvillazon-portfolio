@@ -87,8 +87,10 @@ const es = {
       python: 'El lenguaje más popular para empezar: de las variables a la POO, los decoradores, asyncio y tu propia API con FastAPI.',
       seguridad: 'Cifrado, ataques web y cómo defender tu frontend y tus integraciones, explicado sin miedo.',
       testing: 'Pruebas automáticas con Vitest y Testing Library, y cómo trabajar con TDD.',
-      devops: 'Del "en mi máquina funciona" a internet: contenedores con Docker y la nube de AWS.',
-      carrera: 'Las herramientas del día a día de un desarrollador y cómo publicar tu trabajo para que el mundo lo vea.'
+      devops: 'Del "en mi máquina funciona" a internet: contenedores con Docker, la nube de AWS y la entrega continua.',
+      ingenieria: 'Principios y arquitectura para escribir software que dure: SOLID, patrones, deuda técnica y DDD.',
+      ia: 'Cómo funcionan los LLM, cómo usarlos bien y cómo construir tus propias funciones con IA sin perder el criterio.',
+      carrera: 'Herramientas del día a día, habilidades blandas, entrevistas (también en inglés) y cómo conseguir y mantener tu primer trabajo.'
     },
     series: {
       html: 'HTML',
@@ -102,6 +104,8 @@ const es = {
       seguridad: 'Seguridad',
       testing: 'Testing',
       devops: 'DevOps',
+      ingenieria: 'Ingeniería de software',
+      ia: 'IA para developers',
       carrera: 'Carrera'
     },
     empty: 'Todavía no hay artículos en esta serie.',
