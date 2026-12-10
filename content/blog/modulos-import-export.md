@@ -1,10 +1,10 @@
 ---
 title: 'Módulos en JavaScript: import y export para ordenar tu código'
 description: 'Cuando tu main.js pasa de 300 líneas, toca dividirlo. Cómo funcionan import y export, la diferencia entre export default y con nombre, y cómo usarlos en el navegador.'
-date: 2026-11-26
+date: 2026-12-10
 series: javascript
 tags: [JavaScript, ES6, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 Al principio todo cabe en un `main.js`. Pero el proyecto crece: funciones para la API, para pintar el DOM, para validar formularios, para formatear precios... y un día tienes un archivo de 600 líneas donde no encuentras nada.

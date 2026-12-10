@@ -1,10 +1,10 @@
 ---
 title: 'localStorage: que tu app recuerde cosas'
 description: 'Guarda datos en el navegador para que sobrevivan al recargar la página. Con una lista de tareas de ejemplo.'
-date: 2026-11-25
+date: 2026-12-10
 series: javascript
 tags: [JavaScript, Web APIs]
-draft: true
+draft: false
 order: 27
 ---
 
