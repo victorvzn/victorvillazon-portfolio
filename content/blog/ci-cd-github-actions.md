@@ -177,7 +177,7 @@ Los workflows programados sirven para tareas periódicas: revisar enlaces rotos,
 ## Para profundizar
 
 - En esta serie: **Staging vs producción** y **Docker desde cero**.
-- En este blog: **Vitest desde cero** y **Cómo hacer buenos commits y pull requests**.
+- En este blog: **Vitest desde cero** y **Cómo escribir buenos mensajes de commit y pull requests**.
 - [Documentación de GitHub Actions](https://docs.github.com/actions)
 
 En resumen: **CI** verifica automáticamente cada cambio y **CD** lo publica cuando pasa la verificación. Con **GitHub Actions** defines **workflows** en YAML (eventos, jobs y pasos), ejecutas **lint, tests y build** en cada pull request, guardas las claves en **secretos** y despliegas desde `main` solo si los tests pasan. Protege `main` para que el ❌ signifique algo.
