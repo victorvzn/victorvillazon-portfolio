@@ -1,10 +1,10 @@
 ---
 title: '¿Qué pasa cuando escribes una URL y pulsas Enter? Una petición HTTP de principio a fin'
 description: 'DNS, TCP, TLS, la petición HTTP, el servidor, la base de datos, la respuesta y el renderizado en el navegador: el viaje completo de una petición explicado paso a paso. Y una de las preguntas más clásicas de las entrevistas.'
-date: 2026-12-10
+date: 2026-12-11
 series: backend
 tags: [Backend, HTTP, Fundamentos]
-draft: true
+draft: false
 ---
 
 "¿Qué pasa cuando escribes `mitienda.com` en el navegador y pulsas Enter?" es una de las preguntas más clásicas de las entrevistas técnicas. Y no es casualidad: para responderla bien tienes que entender **cómo funciona la web**, desde la red hasta el servidor y de vuelta al navegador.

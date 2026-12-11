@@ -1,10 +1,10 @@
 ---
 title: 'Python: módulos, paquetes, pip y entornos virtuales'
 description: 'Cómo dividir tu código en módulos con import, la librería estándar, instalar paquetes con pip, por qué necesitas un entorno virtual (venv), requirements.txt, el truco if __name__ == "__main__" y una introducción a uv.'
-date: 2026-11-27
+date: 2026-12-11
 series: python
 tags: [Python, pip, venv, Intermedio]
-draft: true
+draft: false
 ---
 
 Tu programa ya tiene 300 líneas en un solo archivo. Además, quieres usar una librería que hace peticiones a APIs o lee Excel, y no sabes cómo instalarla. Y cuando lo consigues, otro proyecto tuyo deja de funcionar porque necesitaba otra versión de esa misma librería.

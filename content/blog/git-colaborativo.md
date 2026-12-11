@@ -1,10 +1,10 @@
 ---
 title: 'Git en equipo: ramas, pull requests y conflictos paso a paso'
 description: 'Cómo se trabaja con Git en un equipo real: crear una rama, subirla, abrir un pull request, revisar, hacer merge y resolver un conflicto. Corto y con comandos.'
-date: 2026-11-26
+date: 2026-12-11
 series: carrera
 tags: [Git, GitHub, Herramientas]
-draft: true
+draft: false
 ---
 
 En el post de Git desde cero trabajabas **solo**: `add`, `commit`, `push` directo a `main`. En una empresa eso casi nunca se hace. Cuando varias personas tocan el mismo proyecto, se trabaja con **ramas** y **pull requests**. Es lo primero que vas a hacer en tu primer trabajo, así que vamos a practicarlo de principio a fin.
