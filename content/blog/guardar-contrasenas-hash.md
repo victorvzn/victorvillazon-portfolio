@@ -1,10 +1,10 @@
 ---
 title: 'Cómo guardar contraseñas de forma segura: hash, sal y por qué nunca en texto plano'
 description: 'Las contraseñas no se guardan, ni se cifran: se hashean con algoritmos lentos como Argon2, bcrypt o scrypt. Qué es un hash, qué es la sal, por qué SHA-256 no sirve para esto y cómo hacerlo bien en Node.js paso a paso.'
-date: 2026-12-10
+date: 2026-12-11
 series: seguridad
 tags: [Seguridad, Backend, Node.js]
-draft: true
+draft: false
 ---
 
 Tarde o temprano vas a construir un registro de usuarios con contraseña. Y hay una pregunta que tienes que responder bien desde el primer día: **¿cómo la guardo en la base de datos?**

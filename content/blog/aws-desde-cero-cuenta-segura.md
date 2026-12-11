@@ -1,10 +1,10 @@
 ---
 title: 'AWS desde cero: qué es la nube y cómo crear tu cuenta sin sustos'
 description: 'Qué es la computación en la nube, los servicios de AWS que más vas a oír (EC2, S3, Lambda, RDS...), regiones, el modelo de pago por uso, y cómo crear tu cuenta de forma segura: MFA, un usuario que no sea root y alertas de gasto.'
-date: 2026-11-27
+date: 2026-12-11
 series: devops
 tags: [AWS, Cloud, DevOps, Fundamentos]
-draft: true
+draft: false
 ---
 
 "Lo tenemos en AWS." Lo vas a escuchar en casi cualquier empresa. **Amazon Web Services** es el proveedor de nube más grande del mundo, y una parte enorme de internet funciona sobre él. Para un perfil junior, saber moverse en lo básico de AWS es un punto a favor muy claro.

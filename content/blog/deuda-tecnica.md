@@ -1,10 +1,10 @@
 ---
 title: 'Deuda técnica: qué es, cómo se acumula y cómo explicársela a tu jefe'
 description: 'Los atajos de hoy son los intereses de mañana. Qué es la deuda técnica, los tipos que existen, cómo detectarla en un proyecto, cómo priorizar pagarla y cómo convencer a alguien no técnico de que vale la pena.'
-date: 2026-12-10
+date: 2026-12-11
 series: ingenieria
 tags: [Ingeniería de software, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 "Lo hacemos rápido ahora y lo arreglamos después." Esa frase, que se dice en todos los equipos, es el origen de la **deuda técnica**. Y como cualquier deuda, no es mala por sí misma: el problema es no saber que la tienes o no pagarla nunca.

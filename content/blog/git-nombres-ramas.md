@@ -1,10 +1,10 @@
 ---
 title: 'Cómo nombrar ramas en Git: prefijos, tickets y convenciones de equipo'
 description: 'feature/login, fix/menu-movil, chore/actualizar-deps... Las convenciones para nombrar ramas que se usan en equipos reales, qué caracteres evitar, cómo incluir el ticket y cómo hacer que el equipo las cumpla.'
-date: 2026-12-10
+date: 2026-12-11
 series: carrera
 tags: [Git, Herramientas, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 En **Git en equipo** vimos que cada tarea va en su propia rama, y que se suelen nombrar con un prefijo como `feature/` o `fix/`. Parece un detalle, pero cuando un repositorio tiene 40 ramas abiertas, la diferencia entre esto:

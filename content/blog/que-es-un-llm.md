@@ -1,10 +1,10 @@
 ---
 title: '¿Qué es un LLM? Cómo funciona la IA que escribe código, explicado sin matemáticas'
 description: 'ChatGPT, Claude, Gemini, Copilot... todos son LLM. Qué es un modelo de lenguaje, qué son los tokens y la ventana de contexto, por qué "alucinan" y qué significa todo esto para ti como developer.'
-date: 2026-12-10
+date: 2026-12-11
 series: ia
 tags: [IA, LLM, Fundamentos]
-draft: true
+draft: false
 ---
 
 Usas IA para programar casi a diario: le preguntas por un error, le pides un componente o te autocompleta funciones en el editor. Pero ¿qué hay detrás? Entenderlo, aunque sea por encima, te convierte en alguien que **usa mejor** estas herramientas y que sabe **cuándo no fiarse** de ellas.
