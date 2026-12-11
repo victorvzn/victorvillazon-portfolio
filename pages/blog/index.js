@@ -304,6 +304,10 @@ export default function Blog({ posts }) {
             </div>
           </div>
         )}
+
+        {t.blog.aiDisclaimer && (
+          <p className='mt-16 text-center text-xs text-zinc-600'>{t.blog.aiDisclaimer}</p>
+        )}
       </main>
     </>
   )
