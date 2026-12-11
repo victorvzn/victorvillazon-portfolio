@@ -119,7 +119,7 @@ const en = {
     noResults: (query) => `No articles found for “${query}”.`,
     noResultsHint: 'Try another word or check the other series. Articles are in Spanish.',
     spanishOnly: 'Articles are written in Spanish for now.',
-    aiDisclaimer: 'Articles drafted with AI assistance and reviewed by a person before publishing, so every explanation is clear and accurate.',
+    aiDisclaimer: 'AI writes the first draft; I do the code review. Nothing ships without my approval, so every explanation is clear and accurate.',
     minRead: 'min read',
     draft: 'Draft',
     new: 'New',

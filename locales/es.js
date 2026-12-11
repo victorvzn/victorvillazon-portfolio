@@ -119,7 +119,7 @@ const es = {
     noResults: (query) => `No encontré artículos sobre «${query}».`,
     noResultsHint: 'Prueba con otra palabra o revisa las otras series.',
     spanishOnly: null,
-    aiDisclaimer: 'Artículos redactados con apoyo de IA y revisados por una persona antes de publicarse, para que cada explicación sea clara y correcta.',
+    aiDisclaimer: 'La IA escribe el primer borrador; yo hago el code review. Nada se publica sin mi aprobado, para que cada explicación sea clara y correcta.',
     minRead: 'min de lectura',
     draft: 'Borrador',
     new: 'Nuevo',
