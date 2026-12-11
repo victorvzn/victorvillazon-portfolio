@@ -40,7 +40,7 @@ const Card = ({
             src={image}
             alt={`${t.card.screenshotOf} ${title}`}
             width={700}
-            height={467}
+            height={394}
           />
         : <div className='flex h-full w-full items-center justify-center p-6 text-center font-mono text-sm text-zinc-400'>{title}</div>
       }
@@ -67,9 +67,10 @@ const Card = ({
       }
     </div>
 
-  // Caja 3:2 fija para todas las cards (las capturas van de 1.35 a 1.72); overflow-hidden evita
-  // que una imagen más alta estire la caja. object-top conserva la parte superior de la captura.
-  const previewClass = 'relative block aspect-[3/2] overflow-hidden border-b border-line bg-raised'
+  // Caja 16:9 fija para todas las cards (las capturas van de 1.35 a 1.92). Con 3:2 las capturas
+  // anchas perdían los lados; con 16:9 las más altas solo se recortan abajo y object-top conserva
+  // la parte superior. overflow-hidden evita que una imagen más alta estire la caja.
+  const previewClass = 'relative block aspect-video overflow-hidden border-b border-line bg-raised'
 
   return (
     <article className='flex flex-col overflow-hidden rounded-2xl border border-line bg-surface transition duration-300 hover:-translate-y-1 hover:border-zinc-600'>

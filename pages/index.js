@@ -58,6 +58,43 @@ const cards = [
     isHidden: false
   },
   {
+    id: 14,
+    type: 'next.js',
+    image: '/images/lumus-residencial-pro.webp',
+    title: 'Lumus Residencial',
+    content: {
+      es: 'SaaS de gestión de condominios: cuotas, pagos, morosidad automática, junta directiva con permisos y comunicados en un solo lugar. Cada vecino ve cuánto debe y cómo pagar desde su celular, con aprobación de reportes «Ya pagué», importación desde Excel y auditoría de cada cobro.',
+      en: 'Condominium management SaaS: dues, payments, automatic delinquency tracking, a board with custom permissions and announcements in one place. Every resident sees what they owe and how to pay from their phone, with approval of "I paid" reports, Excel import and an audit trail for every payment.'
+    },
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+    links: {
+      live: 'https://lumus-residencial-pro.vercel.app/'
+    },
+    role: FULL_PRODUCT_ROLE,
+    isVip: true,
+    isLive: true,
+    isHidden: false
+  },
+  {
+    id: 2,
+    type: 'next.js',
+    image: '/images/api-box-app-2.webp',
+    title: 'Api box',
+    content: {
+      es: 'Crea APIs mock en segundos para practicar métodos HTTP sin montar un backend. Construí el backend que guarda y responde cada API, con validación de datos y persistencia en Turso. La comunidad ya ha creado más de 1 200 APIs.',
+      en: 'Create mock APIs in seconds to practice HTTP methods without setting up a backend. I built the backend that stores and serves every API, with data validation and persistence on Turso. The community has already created 1,200+ APIs.'
+    },
+    tags: ['Next.js', 'TypeScript', 'Drizzle', 'Turso', 'Zod', 'Vercel'],
+    links: {
+      live: 'https://apibox.vercel.app/'
+      // repository: pendiente hasta tener el repo público
+    },
+    role: FULL_PRODUCT_ROLE,
+    isVip: true,
+    isLive: true,
+    isHidden: false
+  },
+  {
     id: 1,
     type: 'next.js',
     image: '/images/fullstack-academy-pro.webp',
@@ -69,25 +106,6 @@ const cards = [
     tags: ['Next.js', 'TypeScript', 'Drizzle', 'Turso', 'Zod', 'Zustand', 'shadcn/ui', 'Vercel'],
     links: {
       live: 'https://fullstack-academy-pro.vercel.app/c/g99'
-      // repository: pendiente hasta tener el repo público
-    },
-    role: FULL_PRODUCT_ROLE,
-    isVip: true,
-    isLive: true,
-    isHidden: false
-  },
-  {
-    id: 2,
-    type: 'next.js',
-    image: '/images/api-box-app.webp',
-    title: 'Api box',
-    content: {
-      es: 'Crea APIs mock en segundos para practicar métodos HTTP sin montar un backend. Construí el backend que guarda y responde cada API, con validación de datos y persistencia en Turso. La comunidad ya ha creado más de 1 200 APIs.',
-      en: 'Create mock APIs in seconds to practice HTTP methods without setting up a backend. I built the backend that stores and serves every API, with data validation and persistence on Turso. The community has already created 1,200+ APIs.'
-    },
-    tags: ['Next.js', 'TypeScript', 'Drizzle', 'Turso', 'Zod', 'Vercel'],
-    links: {
-      live: 'https://apibox.vercel.app/'
       // repository: pendiente hasta tener el repo público
     },
     role: FULL_PRODUCT_ROLE,
