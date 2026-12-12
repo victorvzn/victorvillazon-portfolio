@@ -1,10 +1,10 @@
 ---
 title: 'async y defer: cómo cargar JavaScript sin bloquear la página'
 description: 'Dónde poner la etiqueta script y qué cambia con async, defer y type="module". Qué pasa cuando el navegador encuentra un script, en qué orden se ejecutan y cuál usar en cada caso, con un esquema visual.'
-date: 2026-12-10
+date: 2026-12-12
 series: html
 tags: [HTML, JavaScript, Rendimiento]
-draft: true
+draft: false
 ---
 
 Pones tu `<script src="app.js">` en el `<head>`, como el CSS, y al abrir la página la consola dice:

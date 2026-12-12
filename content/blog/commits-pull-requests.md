@@ -1,10 +1,10 @@
 ---
 title: 'Cómo escribir buenos mensajes de commit y pull requests'
 description: 'Adiós a "cambios" y "fix final 2". Cómo escribir mensajes de commit claros, qué es Conventional Commits, cuándo hacer un commit y cómo escribir la descripción de un pull request que se revisa rápido.'
-date: 2026-12-10
+date: 2026-12-12
 series: carrera
 tags: [Git, Herramientas, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 Abre el historial de casi cualquier proyecto personal y encontrarás algo así:

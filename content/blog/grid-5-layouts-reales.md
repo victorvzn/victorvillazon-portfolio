@@ -1,10 +1,10 @@
 ---
 title: 'CSS Grid: 5 layouts reales que puedes copiar'
 description: 'Una galería, una página con sidebar, un dashboard, la clásica estructura de página y un hero centrado. Todo con CSS Grid.'
-date: 2026-11-25
+date: 2026-12-12
 series: css
 tags: [CSS, Grid, Layout]
-draft: true
+draft: false
 order: 15
 ---
 

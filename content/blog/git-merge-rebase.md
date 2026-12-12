@@ -1,10 +1,10 @@
 ---
 title: 'Git merge vs git rebase: qué hace cada uno y cuándo usarlo'
 description: 'Dos formas de juntar ramas en Git con resultados distintos en el historial. Qué hace merge, qué hace rebase, la regla de oro para no romperle el trabajo a nadie y qué son squash y el rebase interactivo.'
-date: 2026-12-10
+date: 2026-12-12
 series: carrera
 tags: [Git, Herramientas]
-draft: true
+draft: false
 ---
 
 Estás trabajando en tu rama y, mientras tanto, tus compañeros han añadido commits a `main`. Necesitas traer esos cambios a tu rama. Hay dos formas de hacerlo:

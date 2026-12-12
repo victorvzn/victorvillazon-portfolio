@@ -1,10 +1,10 @@
 ---
 title: 'SOLID explicado con ejemplos en JavaScript'
 description: 'Los cinco principios SOLID (responsabilidad única, abierto/cerrado, Liskov, segregación de interfaces e inversión de dependencias) con ejemplos de código real en JavaScript, sin jerga innecesaria, y cuándo no obsesionarse con ellos.'
-date: 2026-12-10
+date: 2026-12-12
 series: ingenieria
 tags: [Ingeniería de software, JavaScript, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 **SOLID** son cinco principios de diseño que ayudan a escribir código **fácil de cambiar**. Los popularizó Robert C. Martin pensando en programación orientada a objetos, pero las ideas sirven igual para funciones, módulos y componentes.

@@ -1,10 +1,10 @@
 ---
 title: 'AWS S3: publica tu web estática paso a paso'
 description: 'Qué es S3, buckets y objetos, cómo subir una web de HTML o Vite y publicarla con el alojamiento de sitios estáticos, la política de bucket para hacerla pública, actualizarla con la AWS CLI y por qué añadir CloudFront para tener HTTPS.'
-date: 2026-11-27
+date: 2026-12-12
 series: devops
 tags: [AWS, S3, Despliegue, DevOps]
-draft: true
+draft: false
 ---
 
 En el post de publicar tu web gratis usaste servicios como GitHub Pages, Netlify o Vercel. Son fantásticos, y por debajo usan nubes como AWS. Hoy vas a hacer lo mismo **directamente en AWS**, con **S3**: entenderás qué hacen esos servicios por ti y tendrás tu primer despliegue en la nube que usan las empresas.

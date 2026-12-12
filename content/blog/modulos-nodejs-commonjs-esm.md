@@ -1,10 +1,10 @@
 ---
 title: 'require o import: CommonJS vs ES Modules en Node.js'
 description: 'Node.js tiene dos sistemas de módulos y por eso a veces import falla y otras veces require. Qué es cada uno, cómo decide Node cuál usar ("type": "module", .mjs, .cjs), las diferencias reales y cómo resolver los errores más típicos.'
-date: 2026-12-10
+date: 2026-12-12
 series: backend
 tags: [Node.js, JavaScript, Módulos]
-draft: true
+draft: false
 ---
 
 Copias un ejemplo de internet en tu proyecto de Node y te salta:

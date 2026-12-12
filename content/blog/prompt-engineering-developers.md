@@ -1,10 +1,10 @@
 ---
 title: 'Prompt engineering para developers: cómo pedirle código a la IA y que salga bien'
 description: 'La diferencia entre "hazme un login" y un prompt que da código útil a la primera. Contexto, restricciones, ejemplos, pedir un plan antes del código y cómo iterar, con prompts reales de antes y después.'
-date: 2026-12-10
+date: 2026-12-12
 series: ia
 tags: [IA, Prompts, Productividad]
-draft: true
+draft: false
 ---
 
 Dos personas usan la misma IA. Una dice que "genera código malo". La otra dice que "le ahorra horas". Muchas veces la diferencia no está en la herramienta, sino en **cómo le piden las cosas**.
