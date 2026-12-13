@@ -1,10 +1,10 @@
 ---
 title: 'Express vs Fastify: diferencias, rendimiento y cuál elegir'
 description: 'Express es el framework de Node.js más conocido; Fastify, la alternativa moderna centrada en el rendimiento y la validación con JSON Schema. La misma API escrita con los dos, comparación honesta y cuándo elegir cada uno.'
-date: 2026-12-10
+date: 2026-12-12
 series: backend
 tags: [Node.js, Express, Fastify, Backend]
-draft: true
+draft: false
 ---
 
 Si aprendes backend con Node.js, empiezas casi seguro con **Express**: es el framework más usado, el que aparece en todos los tutoriales y en la mayoría de ofertas. Pero tarde o temprano alguien te dirá: "¿Y por qué no usas **Fastify**? Es más rápido".

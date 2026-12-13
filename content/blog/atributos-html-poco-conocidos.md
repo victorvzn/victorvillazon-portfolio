@@ -1,10 +1,10 @@
 ---
 title: '10 atributos HTML poco conocidos que te ahorran JavaScript'
 description: 'inert, inputmode, enterkeyhint, download, translate, spellcheck, contenteditable, list, hidden="until-found" y fetchpriority: atributos de HTML que resuelven problemas reales sin una línea de JavaScript, con ejemplos para probar.'
-date: 2026-12-10
+date: 2026-12-12
 series: html
 tags: [HTML, Accesibilidad, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 HTML tiene muchos más atributos de los que solemos usar. Algunos resuelven en una palabra cosas que la gente programa con JavaScript, y otros mejoran mucho la experiencia en el móvil o la accesibilidad.

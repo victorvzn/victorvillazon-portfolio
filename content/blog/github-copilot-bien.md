@@ -1,10 +1,10 @@
 ---
 title: 'Cómo usar GitHub Copilot (y otros asistentes del editor) sin dejar de aprender'
 description: 'Autocompletado, chat y modo agente: qué hace cada uno, trucos para que las sugerencias sean buenas, cuándo aceptarlas y cuándo no, y cómo usarlo siendo junior sin que programe por ti.'
-date: 2026-12-10
+date: 2026-12-12
 series: ia
 tags: [IA, Herramientas, Productividad]
-draft: true
+draft: false
 ---
 
 **GitHub Copilot** es un asistente de IA que vive dentro de tu editor (VS Code, JetBrains y otros). Te sugiere código mientras escribes, responde preguntas sobre tu proyecto y, en su modo agente, puede hacer cambios en varios archivos. Hay otros parecidos (Cursor, Windsurf, Claude Code, Gemini Code Assist...), y casi todo lo que vas a leer aquí sirve para cualquiera de ellos.

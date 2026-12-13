@@ -1,10 +1,10 @@
 ---
 title: 'AWS Lambda: crea una API serverless con Node.js'
 description: 'Qué es serverless y cómo funciona Lambda, tu primera función con Node.js, el objeto event, publicarla con una Function URL, leer parámetros y el body, variables de entorno, logs en CloudWatch, CORS y cuándo conviene (y cuándo no).'
-date: 2026-11-27
+date: 2026-12-12
 series: devops
 tags: [AWS, Lambda, Serverless, Node.js, Avanzado]
-draft: true
+draft: false
 ---
 
 Para tener tu API de Express en internet necesitas un servidor **encendido 24 horas**, aunque solo reciba diez peticiones al día. Lo pagas, lo actualizas, lo vigilas.

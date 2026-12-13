@@ -1,10 +1,10 @@
 ---
 title: 'React: useEffect y pedir datos a una API con fetch'
 description: 'Para qué sirve useEffect, cómo cargar datos de una API al abrir un componente, mostrar estados de carga y error y por qué el array de dependencias importa tanto.'
-date: 2026-11-26
+date: 2026-12-12
 series: frameworks
 tags: [React, Frameworks, Fetch, APIs]
-draft: true
+draft: false
 ---
 
 Ya sabes pintar componentes con props y darles vida con `useState`. Pero en una app real los datos casi nunca están escritos en el código: **vienen de una API**. ¿Dónde pongo el `fetch` en un componente de React? La respuesta es **`useEffect`**.

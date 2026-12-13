@@ -1,10 +1,10 @@
 ---
 title: 'Git cherry-pick: copia un commit concreto a otra rama'
 description: 'Cuando necesitas un solo commit de otra rama (un arreglo urgente, un cambio que hiciste en la rama equivocada), git cherry-pick lo copia sin traerte todo lo demás. Cómo usarlo, conflictos y cuándo no usarlo.'
-date: 2026-12-10
+date: 2026-12-12
 series: carrera
 tags: [Git, Herramientas]
-draft: true
+draft: false
 ---
 
 A veces no quieres juntar **toda** una rama con otra, sino **un solo commit**. Dos situaciones típicas:

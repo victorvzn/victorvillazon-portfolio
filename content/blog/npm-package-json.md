@@ -1,10 +1,10 @@
 ---
 title: 'npm y package.json explicados: dependencias, scripts y node_modules'
 description: 'Qué es npm, qué significa cada parte del package.json, la diferencia entre dependencies y devDependencies, qué es el package-lock.json y por qué node_modules no se sube a Git.'
-date: 2026-11-26
+date: 2026-12-12
 series: carrera
 tags: [npm, Node.js, Herramientas]
-draft: true
+draft: false
 ---
 
 Clonas un proyecto de GitHub, intentas abrirlo y no funciona. Alguien te dice: "haz `npm install`". Lo haces, aparece una carpeta `node_modules` gigante, y de repente funciona. ¿Qué acaba de pasar?

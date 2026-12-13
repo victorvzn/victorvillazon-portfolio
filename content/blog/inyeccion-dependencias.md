@@ -1,10 +1,10 @@
 ---
 title: 'Inyección de dependencias explicada sin frameworks (con JavaScript)'
 description: 'Dependency Injection suena a algo de Java empresarial, pero es una idea sencillísima: pasar las cosas que una función necesita en lugar de crearlas dentro. Por qué hace el código más fácil de probar y de cambiar, con ejemplos en JavaScript y Express.'
-date: 2026-12-10
+date: 2026-12-12
 series: ingenieria
 tags: [Ingeniería de software, JavaScript, Testing]
-draft: true
+draft: false
 ---
 
 **Inyección de dependencias** (*Dependency Injection*, DI) es uno de esos términos que suenan complicadísimos y esconden una idea muy simple:
