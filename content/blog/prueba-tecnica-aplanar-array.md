@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: aplana un array sin usar .flat()'
 description: 'Convertir [1, [2, [3]]] en [1, 2, 3] sin .flat() es una pregunta típica para hablar de recursividad. Enunciado, pistas y solución oculta.'
-date: 2026-11-26
+date: 2026-12-13
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Arrays, Recursividad]
-draft: true
+draft: false
 ---
 
 JavaScript ya trae `.flat()`, así que ¿por qué te lo preguntan en una entrevista? Porque quieren ver si entiendes la **recursividad**: una función que se llama a sí misma.

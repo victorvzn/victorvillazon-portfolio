@@ -1,10 +1,10 @@
 ---
 title: 'Tablas en HTML bien hechas: una tabla de precios'
 description: 'thead, tbody, th, scope y caption: cómo armar una tabla accesible y con buen estilo, y cuándo no usar una tabla.'
-date: 2026-11-25
+date: 2026-12-13
 series: html
 tags: [HTML, CSS, Accesibilidad]
-draft: true
+draft: false
 order: 10
 ---
 

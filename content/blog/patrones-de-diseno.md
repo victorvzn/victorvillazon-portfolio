@@ -1,10 +1,10 @@
 ---
 title: 'Patrones de diseño: cuándo usarlos (y los 6 que más vas a ver en JavaScript)'
 description: 'Qué es un patrón de diseño, cuándo te ayuda y cuándo complica las cosas. Strategy, Observer, Factory, Adapter, Singleton y Decorator explicados con ejemplos que ya usas sin saberlo en JavaScript.'
-date: 2026-12-10
+date: 2026-12-13
 series: ingenieria
 tags: [Ingeniería de software, JavaScript]
-draft: true
+draft: false
 ---
 
 Un **patrón de diseño** es una **solución conocida a un problema que se repite** al diseñar software. No es código que copias, sino una idea con nombre: "aquí podemos usar un Observer".

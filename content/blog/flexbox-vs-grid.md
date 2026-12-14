@@ -1,10 +1,10 @@
 ---
 title: 'Flexbox vs Grid: cuándo usar cada uno (con una regla fácil de recordar)'
 description: 'Flexbox para una dimensión, Grid para dos... y por qué esa regla no lo explica todo. Comparación práctica con los mismos ejemplos hechos de las dos formas, una tabla para decidir y cómo combinarlos en un layout real.'
-date: 2026-12-10
+date: 2026-12-13
 series: css
 tags: [CSS, Flexbox, Grid, Layout]
-draft: true
+draft: false
 ---
 
 Ya sabes usar Flexbox y Grid por separado. Pero cuando te sientas a maquetar algo, aparece la duda: **¿esto lo hago con Flexbox o con Grid?**

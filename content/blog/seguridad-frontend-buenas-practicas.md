@@ -1,10 +1,10 @@
 ---
 title: 'Seguridad en el frontend: XSS, CSRF, tokens y buenas prácticas'
 description: 'Los ataques más comunes contra el frontend y cómo evitarlos: XSS e innerHTML, Content Security Policy, dónde guardar tokens (cookies HttpOnly frente a localStorage), CSRF y SameSite, clickjacking, secretos en el código, dependencias, enlaces externos y validación.'
-date: 2026-11-27
+date: 2026-12-13
 series: seguridad
 tags: [Seguridad, Frontend, XSS, CSRF, Intermedio]
-draft: true
+draft: false
 ---
 
 "La seguridad es cosa del backend." Es uno de los mitos más peligrosos. Es verdad que el servidor es la última línea de defensa, pero muchos de los ataques más comunes de la web **ocurren en el navegador**, y se cuelan por decisiones del frontend: un `innerHTML` mal puesto, un token guardado en el sitio equivocado, una clave de API en el código.

@@ -1,10 +1,10 @@
 ---
 title: '¿La IA reemplazará a los developers? Una respuesta honesta para quien empieza'
 description: 'Si estás aprendiendo a programar, seguro te lo has preguntado. Qué está cambiando de verdad, qué tareas automatiza la IA, qué habilidades valen más que nunca y qué hacer tú, en concreto, desde hoy.'
-date: 2026-12-10
+date: 2026-12-13
 series: ia
 tags: [IA, Carrera]
-draft: true
+draft: false
 ---
 
 Si estás aprendiendo a programar, es muy probable que te hayas preguntado: **"¿Vale la pena, si la IA ya programa?"**. Es una pregunta legítima, y responderla con un "tranquilo, no pasa nada" sería tan poco honesto como decir "la programación ha muerto".

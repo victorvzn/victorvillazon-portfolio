@@ -1,10 +1,10 @@
 ---
 title: 'Herramientas gratuitas que todo developer debería conocer'
 description: 'Una lista corta y útil, sin relleno: para probar APIs, diseñar, crear diagramas, publicar proyectos, bases de datos gratis, revisar accesibilidad y rendimiento, y aprender. Todas con plan gratuito.'
-date: 2026-12-10
+date: 2026-12-13
 series: carrera
 tags: [Carrera, Herramientas]
-draft: true
+draft: false
 ---
 
 Hay listas de "100 herramientas que debes conocer" que no sirven de nada. Esta es corta a propósito: herramientas **gratuitas** (o con un plan gratuito generoso) que de verdad se usan en el día a día, agrupadas por para qué sirven.

@@ -1,10 +1,10 @@
 ---
 title: 'Claude Code: cómo programar con un agente de IA en tu terminal (sin dejar de aprender)'
 description: 'Qué es Claude Code y en qué se diferencia de un chat, cómo instalarlo y empezar, el archivo CLAUDE.md, los permisos y el modo plan, mencionar archivos con @, comandos como /init, /clear y /compact, buenas prácticas para pedir tareas, revisar lo que hace y usarlo para aprender en vez de copiar.'
-date: 2026-11-27
+date: 2026-12-13
 series: carrera
 tags: [Claude Code, IA, Herramientas, Productividad]
-draft: true
+draft: false
 ---
 
 Hasta hace poco, usar IA para programar era copiar código de un chat y pegarlo en tu editor. Funcionaba, pero la IA **no veía tu proyecto**: no sabía qué archivos tenías, qué librerías usabas ni si su código encajaba con el tuyo.
