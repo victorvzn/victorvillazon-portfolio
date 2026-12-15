@@ -1,10 +1,10 @@
 ---
 title: 'Tres mini proyectos con eventos: contador, toggle y me gusta'
 description: 'Practica el DOM con tres componentes que vas a encontrar en cualquier app: un contador, un interruptor y un botón de me gusta.'
-date: 2026-11-25
+date: 2026-12-15
 series: javascript
 tags: [JavaScript, DOM, Proyectos]
-draft: true
+draft: false
 order: 25
 ---
 

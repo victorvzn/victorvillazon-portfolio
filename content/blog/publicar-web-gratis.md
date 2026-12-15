@@ -1,10 +1,10 @@
 ---
 title: 'Publica tu web gratis: GitHub Pages, Netlify y Vercel'
 description: 'Tu proyecto merece una URL que puedas compartir. Cómo publicar una web estática gratis con GitHub Pages, Netlify (incluso arrastrando una carpeta) y Vercel.'
-date: 2026-11-26
+date: 2026-12-15
 series: carrera
 tags: [Herramientas, Despliegue, Fundamentos]
-draft: true
+draft: false
 ---
 
 Un proyecto que solo existe en tu ordenador no lo puede ver nadie: ni tu familia, ni un reclutador, ni tus compañeros. **Publicarlo** (los programadores dicen *desplegar*, o *deploy*) significa ponerlo en un servidor de internet con una URL que puedas compartir.

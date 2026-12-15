@@ -1,10 +1,10 @@
 ---
 title: 'React: crea tus propios hooks (custom hooks)'
 description: 'Qué es un custom hook y cuándo crear uno, las reglas de los hooks, y cuatro hooks útiles paso a paso: useLocalStorage, useFetch, useDebounce y useMediaQuery, más cómo probarlos.'
-date: 2026-11-27
+date: 2026-12-15
 series: frameworks
 tags: [React, Hooks, Intermedio]
-draft: true
+draft: false
 ---
 
 Ya usas `useState` y `useEffect` con soltura. Pero empiezas a ver **el mismo patrón repetido**: en tres componentes cargas datos con `fetch` y gestionas carga y error; en dos guardas algo en `localStorage`. Copiar y pegar ese código es pedir bugs.

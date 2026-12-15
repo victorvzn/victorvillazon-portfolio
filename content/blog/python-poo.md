@@ -1,10 +1,10 @@
 ---
 title: 'Programación orientada a objetos en Python: clases, herencia y métodos especiales'
 description: 'Qué es la POO y sus cuatro pilares, cómo crear clases con __init__ y self, atributos de clase e instancia, encapsulamiento con propiedades, herencia y super, polimorfismo, métodos especiales como __str__ y __eq__, y composición frente a herencia.'
-date: 2026-11-27
+date: 2026-12-15
 series: python
 tags: [Python, POO, Clases, Intermedio]
-draft: true
+draft: false
 ---
 
 Imagina un programa de un banco. Tienes cuentas, y cada cuenta tiene un titular, un saldo y unas operaciones: depositar, retirar, consultar. Puedes guardar cada cuenta en un diccionario y escribir funciones sueltas que reciban ese diccionario... pero nada impide que alguien haga `cuenta["saldo"] = -1000000`.

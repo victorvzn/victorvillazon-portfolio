@@ -1,10 +1,10 @@
 ---
 title: 'Operadores lógicos en JavaScript: &&, ||, ! y el cortocircuito'
 description: 'Lo que pasa de verdad cuando escribes && o ||: devuelven valores, no solo true o false. Cortocircuito, precedencia, leyes de De Morgan, !! y los operadores ||=, &&= y ??=.'
-date: 2026-12-10
+date: 2026-12-15
 series: javascript
 tags: [JavaScript, Fundamentos]
-draft: true
+draft: false
 ---
 
 En el post de condicionales usamos `&&`, `||` y `!` para combinar condiciones dentro de un `if`. Con eso ya puedes programar mucho, pero tarde o temprano verás código como este y te preguntarás qué está pasando:

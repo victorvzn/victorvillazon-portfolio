@@ -1,10 +1,10 @@
 ---
 title: 'Comunicación en equipos remotos: la daily, los mensajes y cómo avisar de un bloqueo'
 description: 'En remoto, comunicar bien es la mitad del trabajo. Cómo dar una buena actualización en la daily, escribir mensajes que se entienden sin reunión, avisar de un bloqueo a tiempo y no desaparecer.'
-date: 2026-12-10
+date: 2026-12-15
 series: carrera
 tags: [Carrera, Habilidades blandas, Remoto]
-draft: true
+draft: false
 ---
 
 En una oficina, tu jefe ve que llevas toda la mañana peleándote con un bug. En remoto, **si no lo cuentas, no existe**. Puedes estar trabajando muchísimo y que el equipo piense que no avanzas, o estar bloqueado dos días sin que nadie lo sepa.

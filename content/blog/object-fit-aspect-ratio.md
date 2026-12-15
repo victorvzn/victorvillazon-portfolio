@@ -1,10 +1,10 @@
 ---
 title: 'Imágenes que no se deforman: object-fit y aspect-ratio'
 description: 'Cómo hacer que fotos de distintos tamaños encajen en tarjetas iguales sin estirarse, controlar la proporción de cualquier caja con aspect-ratio y elegir qué parte de la imagen se ve.'
-date: 2026-11-26
+date: 2026-12-15
 series: css
 tags: [CSS, Imágenes, Responsive]
-draft: true
+draft: false
 ---
 
 Tienes una galería de productos. Una foto es horizontal, otra vertical, otra cuadrada. Les pones a todas `width: 100%` y `height: 200px` para que las tarjetas queden iguales... y las fotos quedan **estiradas** o **aplastadas**. Las caras parecen de un espejo de feria.

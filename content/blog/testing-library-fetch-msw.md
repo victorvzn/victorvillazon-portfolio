@@ -1,10 +1,10 @@
 ---
 title: 'Testing Library avanzado: componentes que llaman a APIs, con MSW'
 description: 'Cómo probar un componente que hace fetch: findBy y waitFor para esperar, MSW para simular la API a nivel de red, probar los estados de carga, error y lista vacía, y un helper de render reutilizable.'
-date: 2026-11-27
+date: 2026-12-15
 series: testing
 tags: [Testing Library, MSW, React, Fetch, Avanzado]
-draft: true
+draft: false
 ---
 
 Casi todos los componentes de una app real **piden datos a una API**. Y son justo los más propensos a fallar: la API tarda, devuelve un error, viene vacía... Hoy aprendes a probar todos esos casos **sin llamar a ninguna API real**.
