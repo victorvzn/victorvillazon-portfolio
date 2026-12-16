@@ -1,10 +1,10 @@
 ---
 title: 'Clean Architecture explicada con una API de Node.js'
 description: 'Qué es Clean Architecture (y la arquitectura hexagonal), la regla de las dependencias, las capas de dominio, casos de uso y adaptadores, un ejemplo con Express y cuándo es demasiado para tu proyecto.'
-date: 2026-12-10
+date: 2026-12-16
 series: ingenieria
 tags: [Ingeniería de software, Arquitectura, Node.js]
-draft: true
+draft: false
 ---
 
 En un proyecto pequeño, poner toda la lógica dentro de las rutas de Express funciona. Pero cuando la aplicación crece, aparecen los problemas: la lógica de negocio está mezclada con SQL, con `req` y `res`, con llamadas a APIs externas... y cambiar cualquier cosa da miedo.

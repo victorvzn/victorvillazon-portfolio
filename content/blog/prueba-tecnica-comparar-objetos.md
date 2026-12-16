@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: comparar dos objetos en profundidad (deep equal)'
 description: 'Por qué {a: 1} === {a: 1} es false y cómo escribir tu propia función de igualdad profunda con recursión: primitivos, arrays, objetos anidados, NaN y los casos trampa que buscan los entrevistadores. Con solución oculta.'
-date: 2026-11-27
+date: 2026-12-16
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Recursión, Objetos]
-draft: true
+draft: false
 ---
 
 ```js

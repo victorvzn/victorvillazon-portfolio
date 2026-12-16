@@ -1,10 +1,10 @@
 ---
 title: 'UUID vs ID autoincremental: cómo identificar registros en tu base de datos'
 description: '¿id 1, 2, 3 o un UUID como 3f2c...? Ventajas y problemas de cada uno, por qué los ids consecutivos pueden ser un riesgo de seguridad, qué es UUID v4 y v7, cómo generarlos en JavaScript y alternativas como nanoid.'
-date: 2026-12-10
+date: 2026-12-16
 series: backend
 tags: [Backend, Bases de datos, Node.js]
-draft: true
+draft: false
 ---
 
 Cada registro de tu base de datos necesita un **identificador único**: el usuario `45`, el pedido `1032`. La forma más habitual al empezar es un **número autoincremental**: la base de datos asigna 1, 2, 3... automáticamente.

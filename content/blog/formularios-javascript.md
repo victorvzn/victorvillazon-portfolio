@@ -1,10 +1,10 @@
 ---
 title: 'Formularios con JavaScript: leer datos, validar y mostrar errores'
 description: 'Escucha el submit, lee todos los campos de una vez con FormData, añade validaciones propias con setCustomValidity y muestra los errores de forma accesible.'
-date: 2026-11-26
+date: 2026-12-16
 series: javascript
 tags: [JavaScript, DOM, Formularios]
-draft: true
+draft: false
 ---
 
 En el post de formularios con HTML vimos que el navegador valida muchas cosas solo: campos obligatorios, emails, longitudes mínimas. Pero tarde o temprano necesitarás JavaScript para **leer los datos**, comprobar cosas que HTML no sabe (que dos contraseñas coincidan) y **hacer algo** con ellos: enviarlos a una API o mostrarlos en pantalla.

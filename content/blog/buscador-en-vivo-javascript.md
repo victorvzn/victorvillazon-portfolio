@@ -1,10 +1,10 @@
 ---
 title: 'Un buscador en vivo: filtra una lista mientras escribes'
 description: 'Construye paso a paso un buscador de contactos que filtra los resultados con cada letra. Une el evento input, filter, includes y el DOM.'
-date: 2026-11-26
+date: 2026-12-16
 series: javascript
 tags: [JavaScript, DOM, Proyectos]
-draft: true
+draft: false
 ---
 
 Los buscadores que filtran mientras escribes están en todas partes: contactos del móvil, productos de una tienda, canciones de una playlist. Parecen complicados, pero son tres piezas que ya conoces:

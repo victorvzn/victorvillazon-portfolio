@@ -1,10 +1,10 @@
 ---
 title: 'AWS IAM para equipos: usuarios, roles y políticas sin miedo'
 description: 'Qué es IAM y por qué nadie del equipo usa la cuenta root: identidades, roles, políticas en JSON (Effect, Action, Resource, Condition), el principio de mínimo privilegio, IAM Identity Center para dar acceso al equipo y cómo depurar un AccessDenied.'
-date: 2026-12-15
+date: 2026-12-16
 series: devops
 tags: [AWS, IAM, Seguridad, DevOps, Intermedio]
-draft: true
+draft: false
 ---
 
 Tu primer día en un equipo que trabaja con AWS, alguien te dice: "Te he dado acceso a la cuenta de desarrollo con el rol de *developer*". Al rato intentas ver una tabla de la base de datos y aparece un mensaje rojo: **AccessDenied**.

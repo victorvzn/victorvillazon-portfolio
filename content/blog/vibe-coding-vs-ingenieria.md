@@ -1,10 +1,10 @@
 ---
 title: 'Vibe coding vs ingeniería de software: cuándo vale "dejar que la IA programe"'
 description: 'Vibe coding es programar describiendo lo que quieres y aceptando lo que genera la IA sin mirar mucho el código. Cuándo es una gran idea, cuándo es peligroso y cómo pasar de un prototipo así a algo que se pueda mantener.'
-date: 2026-12-10
+date: 2026-12-16
 series: ia
 tags: [IA, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 **Vibe coding** es un término que se popularizó en 2025 para describir una forma de programar: le dices a la IA lo que quieres en lenguaje natural, aceptas lo que genera **sin revisar mucho el código**, lo pruebas, y si algo falla le pegas el error y le pides que lo arregle. Te dejas llevar por las "vibras" en vez de entender cada línea.

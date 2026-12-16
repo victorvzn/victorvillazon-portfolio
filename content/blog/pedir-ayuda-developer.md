@@ -1,10 +1,10 @@
 ---
 title: 'Cómo pedir ayuda como developer (y cuándo): la regla de los 30 minutos'
 description: 'Preguntar demasiado pronto o demasiado tarde son dos errores típicos de quien empieza. Cuándo pedir ayuda, cómo preparar la pregunta para que te respondan rápido y cómo no depender siempre de los demás.'
-date: 2026-12-10
+date: 2026-12-16
 series: carrera
 tags: [Carrera, Habilidades blandas]
-draft: true
+draft: false
 ---
 
 En tu primer trabajo vas a atascarte mucho. Es normal y nadie espera lo contrario. Lo que marca la diferencia es **qué haces cuando te atascas**.
