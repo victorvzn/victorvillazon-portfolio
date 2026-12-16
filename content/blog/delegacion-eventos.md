@@ -1,10 +1,10 @@
 ---
 title: 'Delegación de eventos: un solo listener para 100 botones'
 description: 'En vez de poner un addEventListener a cada botón, escucha en el padre y pregunta quién fue. Menos código y funciona con elementos nuevos.'
-date: 2026-11-26
+date: 2026-12-16
 series: javascript
 tags: [JavaScript, DOM, Eventos]
-draft: true
+draft: false
 ---
 
 Imagina una lista de tareas con un botón "Borrar" en cada una. Lo primero que se nos ocurre es esto:

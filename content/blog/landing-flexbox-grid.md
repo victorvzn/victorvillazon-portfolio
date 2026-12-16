@@ -1,10 +1,10 @@
 ---
 title: 'Maqueta una landing completa con Flexbox y Grid, paso a paso'
 description: 'Juntamos todo lo aprendido de CSS en un proyecto real: cabecera, hero, tarjetas de características, testimonios y pie de página, responsive y mobile first.'
-date: 2026-11-26
+date: 2026-12-16
 series: css
 tags: [CSS, HTML, Flexbox, Grid, Responsive]
-draft: true
+draft: false
 ---
 
 Ya conoces Flexbox, Grid, las media queries y `clamp()` por separado. Pero cuando te enfrentas a un diseño completo surge la duda: **¿por dónde empiezo? ¿Uso Flexbox o Grid aquí?**

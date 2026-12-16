@@ -1,10 +1,10 @@
 ---
 title: 'Dar y recibir feedback en un code review sin dramas'
 description: 'Los comentarios en un pull request pueden doler si no sabes leerlos ni escribirlos. Cómo recibir una revisión sin tomártelo personal, cómo responder y cómo revisar el código de otros siendo junior.'
-date: 2026-12-10
+date: 2026-12-16
 series: carrera
 tags: [Carrera, Habilidades blandas, Git]
-draft: true
+draft: false
 ---
 
 Abres tu primer pull request en el trabajo y, a la hora, tiene **14 comentarios**. Se te cae el alma a los pies: "Lo hice fatal".

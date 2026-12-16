@@ -1,10 +1,10 @@
 ---
 title: 'AWS CLI en equipo: perfiles, SSO y varias cuentas sin liarte'
 description: 'Cómo instalar y configurar la AWS CLI con IAM Identity Center (aws configure sso), qué hay en ~/.aws/config, cómo trabajar con perfiles para desarrollo, staging y producción, AWS_PROFILE, --query y --output, y cómo no subir nunca credenciales a Git.'
-date: 2026-12-15
+date: 2026-12-16
 series: devops
 tags: [AWS, CLI, Terminal, DevOps, Intermedio]
-draft: true
+draft: false
 ---
 
 En un equipo casi nadie trabaja solo con la consola web de AWS. Los scripts de despliegue, las tareas de GitHub Actions y la mitad de los comandos que te pasarán por Slack empiezan por `aws`. Es la **AWS CLI**, la herramienta de terminal para manejar AWS.

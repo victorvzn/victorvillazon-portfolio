@@ -1,10 +1,10 @@
 ---
 title: 'Pintar una lista desde un array: estado y render con JavaScript puro'
 description: 'El patrón que usan todas las apps: guardas los datos en un array, una función render los pinta y cada cambio vuelve a pintar. La base para entender React o Vue.'
-date: 2026-11-26
+date: 2026-12-16
 series: javascript
 tags: [JavaScript, DOM, Arrays]
-draft: true
+draft: false
 ---
 
 Una tienda muestra productos. Un chat muestra mensajes. Una app de tareas muestra tareas. Todas hacen lo mismo: tienen **una lista de datos** y la **pintan** en la página. Y cuando los datos cambian, la página cambia.

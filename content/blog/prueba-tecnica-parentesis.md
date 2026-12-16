@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: ¿están bien cerrados los paréntesis?'
 description: 'Comprobar si (), [] y {} están balanceados es un clásico de entrevistas. Aprende a resolverlo con una pila, paso a paso y con solución oculta.'
-date: 2026-11-26
+date: 2026-12-16
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Lógica]
-draft: true
+draft: false
 ---
 
 Cuando tu editor marca en rojo un `}` que sobra, está resolviendo exactamente este ejercicio. Es una pregunta muy común en entrevistas porque tiene una solución elegante que usa una idea nueva: **la pila**.

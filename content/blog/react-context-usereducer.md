@@ -1,10 +1,10 @@
 ---
 title: 'React avanzado: estado global con Context y useReducer'
 description: 'El problema del prop drilling, cómo compartir datos con createContext y useContext, organizar lógica compleja con useReducer y acciones, combinarlos en un carrito global con un hook propio y cuándo pasar a una librería como Zustand.'
-date: 2026-11-27
+date: 2026-12-16
 series: frameworks
 tags: [React, Context, useReducer, Estado, Avanzado]
-draft: true
+draft: false
 ---
 
 Tu tienda tiene un **carrito**. El contador del icono está en el `Header`; el botón "Añadir" está en cada `TarjetaProducto`, dentro de `ListaProductos`, dentro de `PaginaTienda`; y el resumen está en `PaginaCarrito`. Todos necesitan **el mismo carrito**.

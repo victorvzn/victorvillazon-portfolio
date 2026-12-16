@@ -1,10 +1,10 @@
 ---
 title: 'Formularios que se validan solos (sin JavaScript)'
 description: 'required, type, minlength y pattern: el navegador revisa tus formularios antes de enviarlos. Y con CSS los pintas de rojo o verde.'
-date: 2026-11-25
+date: 2026-12-16
 series: html
 tags: [HTML, CSS, Formularios]
-draft: true
+draft: false
 order: 7
 ---
 
