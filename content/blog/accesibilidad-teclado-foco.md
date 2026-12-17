@@ -1,10 +1,10 @@
 ---
 title: 'Accesibilidad básica: que tu web se pueda usar con el teclado'
 description: 'Qué es la accesibilidad web, cómo navegar una página solo con el teclado, el orden del foco, tabindex, :focus-visible y el enlace "Saltar al contenido".'
-date: 2026-11-26
+date: 2026-12-17
 series: html
 tags: [HTML, CSS, Accesibilidad]
-draft: true
+draft: false
 ---
 
 Haz una prueba ahora mismo: **suelta el ratón** e intenta usar tu última web solo con el teclado. ¿Puedes llegar al menú? ¿Ves dónde estás? ¿Puedes abrir el modal y cerrarlo?

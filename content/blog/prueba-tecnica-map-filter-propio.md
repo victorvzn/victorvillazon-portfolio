@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: programa tu propio map, filter y reduce'
 description: 'Una pregunta muy común para comprobar si entiendes los métodos de array por dentro: implementar map, filter y reduce desde cero, sin usar los originales.'
-date: 2026-11-26
+date: 2026-12-17
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Arrays, Funciones]
-draft: true
+draft: false
 ---
 
 Usar `map`, `filter` y `reduce` es una cosa. Saber **cómo funcionan por dentro** es otra, y es justo lo que algunos entrevistadores quieren comprobar: "Muy bien, ahora escríbeme tú un `map` sin usar el `map` de JavaScript".

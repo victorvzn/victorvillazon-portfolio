@@ -1,10 +1,10 @@
 ---
 title: 'Decoradores en Python: qué son y cómo crear los tuyos'
 description: 'Funciones que reciben y devuelven funciones, closures, qué hace realmente la @, decoradores para medir tiempo, registrar llamadas, reintentar y cachear, functools.wraps, decoradores con parámetros y los que ya trae Python (lru_cache, property, staticmethod).'
-date: 2026-11-27
+date: 2026-12-17
 series: python
 tags: [Python, Decoradores, Avanzado]
-draft: true
+draft: false
 ---
 
 En el código de Python profesional verás líneas con `@` encima de las funciones:

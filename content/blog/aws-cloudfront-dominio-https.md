@@ -1,10 +1,10 @@
 ---
 title: 'AWS CloudFront: HTTPS, dominio propio y caché para tu web en S3'
 description: 'Qué es una CDN y cómo poner CloudFront delante de un bucket de S3 privado con Origin Access Control, certificado gratis con ACM, tu dominio con Route 53, rutas de una SPA, cabeceras de caché para Vite e invalidaciones al desplegar.'
-date: 2026-12-15
+date: 2026-12-17
 series: devops
 tags: [AWS, CloudFront, S3, Despliegue, DevOps, Intermedio]
-draft: true
+draft: false
 ---
 
 En el post de S3 publicaste tu web, pero quedaron dos problemas: la URL es `http://` (sin la **s** de seguro) y es un nombre larguísimo como `web-tunombre-2026.s3-website-us-east-1.amazonaws.com`. Además, el bucket tuvo que ser **público**.

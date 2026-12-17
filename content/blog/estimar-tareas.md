@@ -1,10 +1,10 @@
 ---
 title: 'Cómo estimar tareas cuando no tienes ni idea de cuánto vas a tardar'
 description: '"¿Cuánto te va a llevar?" es una pregunta que asusta al principio. Cómo dividir una tarea, estimar en rangos, qué son los story points, por qué siempre tardamos más de lo previsto y cómo avisar cuando una estimación falla.'
-date: 2026-12-10
+date: 2026-12-17
 series: carrera
 tags: [Carrera, Habilidades blandas]
-draft: true
+draft: false
 ---
 
 Tu jefe te asigna una tarea y pregunta: **"¿Cuánto crees que te va a llevar?"**. Tú no tienes ni idea. Dices "un día" para quedar bien... y tardas cuatro.

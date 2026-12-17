@@ -1,10 +1,10 @@
 ---
 title: 'IntersectionObserver: anima elementos al aparecer y carga contenido al hacer scroll'
 description: 'Detecta cuándo un elemento entra en la pantalla sin escuchar el scroll. Animaciones al aparecer, scroll infinito y un índice que marca la sección actual.'
-date: 2026-11-26
+date: 2026-12-17
 series: javascript
 tags: [JavaScript, DOM, Rendimiento]
-draft: true
+draft: false
 ---
 
 Las tarjetas que aparecen con una animación suave al bajar por la página. La lista de productos que carga más al llegar al final. El índice lateral que resalta la sección que estás leyendo. Todo eso necesita saber **cuándo un elemento entra en la pantalla**.

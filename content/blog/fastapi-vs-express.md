@@ -1,10 +1,10 @@
 ---
 title: 'FastAPI vs Express: Python o Node.js para tu API'
 description: 'La misma API REST con FastAPI (Python) y con Express (Node.js), lado a lado. Validación, documentación automática, rendimiento, ecosistema y empleo: una comparación práctica para elegir con criterio.'
-date: 2026-12-10
+date: 2026-12-17
 series: backend
 tags: [Backend, Python, Node.js, FastAPI, Express]
-draft: true
+draft: false
 ---
 
 Quieres construir una API y dudas entre dos de las opciones más populares: **Express** (JavaScript, Node.js) y **FastAPI** (Python). Las dos son excelentes. La elección depende más de **tu contexto** que de cuál es "mejor".

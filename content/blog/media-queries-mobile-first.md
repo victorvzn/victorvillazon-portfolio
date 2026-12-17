@@ -1,10 +1,10 @@
 ---
 title: 'Media queries y mobile first: tu web en cualquier pantalla'
 description: 'Qué son las media queries, cómo se escriben, por qué conviene empezar por el móvil y qué puntos de corte usar. Con un layout real paso a paso.'
-date: 2026-11-26
+date: 2026-12-17
 series: css
 tags: [CSS, Responsive, Fundamentos]
-draft: true
+draft: false
 ---
 
 Más de la mitad de las visitas a una web llegan desde un móvil. Una web **responsive** es la que se adapta a cualquier pantalla: una columna en el teléfono, dos en la tablet, tres en el ordenador. La herramienta clásica para conseguirlo son las **media queries**.
