@@ -1,10 +1,10 @@
 ---
 title: 'TDD: escribe el test primero (rojo, verde, refactor)'
 description: 'Qué es el desarrollo guiado por pruebas, el ciclo rojo-verde-refactor paso a paso con un ejemplo real (validar una contraseña), las tres leyes del TDD y cuándo conviene y cuándo no.'
-date: 2026-11-27
+date: 2026-12-18
 series: testing
 tags: [TDD, Testing, Vitest]
-draft: true
+draft: false
 ---
 
 Hasta ahora has escrito los tests **después** del código: primero la función, luego compruebas que funciona. **TDD** (*Test-Driven Development*, desarrollo guiado por pruebas) le da la vuelta: **primero escribes un test que falla, y luego el código mínimo para que pase**.

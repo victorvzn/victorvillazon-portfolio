@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: implementa un debounce para un buscador'
 description: 'Un buscador que llama a la API con cada tecla es lento y caro. Implementa tu propia función debounce: enunciado, pistas y solución oculta.'
-date: 2026-11-26
+date: 2026-12-18
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Eventos, Closures]
-draft: true
+draft: false
 ---
 
 Esta es una pregunta muy frecuente en entrevistas de **frontend**, porque mezcla tres cosas que se usan a diario: eventos, temporizadores (`setTimeout`) y closures.

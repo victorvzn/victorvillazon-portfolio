@@ -1,10 +1,10 @@
 ---
 title: 'Explicar decisiones técnicas a personas no técnicas'
 description: 'Tu jefe de producto no necesita saber qué es un índice de base de datos, pero sí por qué la tarea tardará más. Cómo traducir lo técnico a impacto, usar analogías, presentar opciones y escribir un resumen que se entienda.'
-date: 2026-12-10
+date: 2026-12-18
 series: carrera
 tags: [Carrera, Habilidades blandas]
-draft: true
+draft: false
 ---
 
 En algún momento vas a tener que explicarle algo técnico a alguien que no programa: tu jefe de producto, una diseñadora, el cliente, alguien de ventas. Y lo que en tu cabeza es clarísimo ("hay que migrar el estado a Context porque hay prop drilling") a esa persona no le dice **absolutamente nada**.

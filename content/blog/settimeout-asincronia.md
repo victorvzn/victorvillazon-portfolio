@@ -1,10 +1,10 @@
 ---
 title: 'setTimeout, setInterval y la asincronía explicada desde cero'
 description: '¿Por qué el código dentro de un setTimeout se ejecuta al final? Qué es la asincronía, cómo funcionan los temporizadores y qué es un callback, con una cuenta regresiva.'
-date: 2026-11-26
+date: 2026-12-18
 series: javascript
 tags: [JavaScript, Asincronía, Fundamentos]
-draft: true
+draft: false
 ---
 
 Mira este código y adivina en qué orden salen los mensajes:

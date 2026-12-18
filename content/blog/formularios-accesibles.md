@@ -1,10 +1,10 @@
 ---
 title: 'Formularios accesibles: labels, grupos, ayudas y mensajes de error'
 description: 'Cómo hacer un formulario que cualquiera pueda rellenar: label en cada campo, fieldset y legend para agrupar, textos de ayuda con aria-describedby y errores que se anuncian.'
-date: 2026-11-26
+date: 2026-12-18
 series: html
 tags: [HTML, Formularios, Accesibilidad]
-draft: true
+draft: false
 ---
 
 Un formulario es donde tu web **le pide algo al usuario**: registrarse, comprar, contactar. Si una persona no puede rellenarlo, no puede hacer lo más importante de tu web. Y los formularios son, con diferencia, donde más fallos de accesibilidad hay.

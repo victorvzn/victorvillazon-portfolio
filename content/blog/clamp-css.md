@@ -1,10 +1,10 @@
 ---
 title: 'clamp(): la línea de CSS que reemplaza tus media queries'
 description: 'Títulos, espacios y tarjetas que se adaptan solos a cualquier pantalla con clamp(), min() y max(). Sin saltos y sin media queries.'
-date: 2026-11-25
+date: 2026-12-18
 series: css
 tags: [CSS, Responsive]
-draft: true
+draft: false
 # youtube: ID_DEL_VIDEO
 ---
 

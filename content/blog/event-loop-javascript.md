@@ -1,10 +1,10 @@
 ---
 title: 'El event loop explicado con dibujos: cómo JavaScript hace varias cosas a la vez'
 description: 'La pila de llamadas, las APIs del navegador, la cola de tareas y las microtareas. Por qué un setTimeout de 0 ms no se ejecuta al instante y por qué tu página se congela.'
-date: 2026-11-26
+date: 2026-12-18
 series: javascript
 tags: [JavaScript, Asincronía, Event loop]
-draft: true
+draft: false
 ---
 
 JavaScript tiene una característica que sorprende: **solo puede hacer una cosa a la vez**. Y sin embargo, mientras espera la respuesta de un `fetch`, puedes seguir haciendo clic en botones, y las animaciones siguen funcionando. ¿Cómo es posible?

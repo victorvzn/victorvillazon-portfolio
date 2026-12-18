@@ -1,10 +1,10 @@
 ---
 title: 'CI/CD con GitHub Actions: tests y deploy automáticos en cada push'
 description: 'Qué es la integración continua y el despliegue continuo, cómo se escribe un workflow de GitHub Actions paso a paso, cómo ejecutar los tests en cada pull request, usar secretos y desplegar automáticamente.'
-date: 2026-12-10
+date: 2026-12-18
 series: devops
 tags: [DevOps, GitHub Actions, CI/CD]
-draft: true
+draft: false
 ---
 
 Imagina que cada vez que alguien abre un pull request, **un robot** descarga el código, instala las dependencias, ejecuta el linter y los tests, y te dice con un ✅ o un ❌ si todo está bien. Y que cuando se fusiona a `main`, **el mismo robot** lo publica en producción.
