@@ -1,10 +1,10 @@
 ---
 title: '¿Qué son los webhooks? Recibe avisos de otros servicios en tu API'
 description: 'Qué es un webhook y en qué se diferencia de consultar una API cada pocos segundos (polling), ejemplos reales con pagos y GitHub, cómo crear un endpoint que recibe webhooks con Express, probarlo en local, responder rápido, reintentos e idempotencia.'
-date: 2026-11-27
+date: 2026-12-19
 series: backend
 tags: [Webhooks, Express, APIs, Backend, Intermedio]
-draft: true
+draft: false
 ---
 
 Tu tienda online cobra con un servicio de pagos como Stripe o Mercado Pago. El cliente paga en la página del servicio y vuelve a tu web. Pero ¿cómo se entera **tu servidor** de que el pago se completó, para marcar el pedido como pagado y enviar el email de confirmación?

@@ -1,10 +1,10 @@
 ---
 title: 'Cómo leer y entender código ajeno (sin agobiarte)'
 description: 'En tu primer trabajo vas a leer mucho más código del que escribes. Por dónde empezar en un proyecto grande, cómo seguir el camino de una funcionalidad, herramientas del editor y Git que ayudan y cómo tomar notas.'
-date: 2026-12-10
+date: 2026-12-19
 series: carrera
 tags: [Carrera, Habilidades blandas, Herramientas]
-draft: true
+draft: false
 ---
 
 Hasta ahora has escrito casi todo el código que has leído. En tu primer trabajo pasa al revés: te dan acceso a un proyecto con **cientos de archivos** escritos durante años por personas que quizá ya no están, y te piden "arreglar un bug en el checkout".

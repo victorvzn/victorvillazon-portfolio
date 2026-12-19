@@ -1,10 +1,10 @@
 ---
 title: 'ARIA: cuándo usarlo y, sobre todo, cuándo no'
 description: 'Qué es ARIA, la primera regla de ARIA, los atributos que sí vas a usar (aria-label, aria-expanded, aria-hidden, aria-live) y los errores que empeoran la accesibilidad.'
-date: 2026-11-26
+date: 2026-12-19
 series: html
 tags: [HTML, Accesibilidad, ARIA]
-draft: true
+draft: false
 ---
 
 Cuando empiezas a preocuparte por la accesibilidad, descubres **ARIA**: unos atributos que empiezan por `aria-` y `role`. Parecen la solución mágica para todo, y es fácil acabar llenando el HTML de ellos.

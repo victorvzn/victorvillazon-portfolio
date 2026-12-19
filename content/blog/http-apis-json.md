@@ -1,10 +1,10 @@
 ---
 title: 'APIs, HTTP y JSON explicados con un restaurante'
 description: 'Antes de usar fetch, entiende qué pasa por debajo: qué es una API, los verbos GET, POST, PUT y DELETE, los códigos de estado y el formato JSON.'
-date: 2026-11-26
+date: 2026-12-19
 series: javascript
 tags: [JavaScript, APIs, Fundamentos]
-draft: true
+draft: false
 ---
 
 Casi todas las webs que usas hablan con un **servidor**: tu feed de noticias, el carrito de una tienda o el clima de hoy. Para pedir y enviar esos datos se usan **APIs**, **HTTP** y **JSON**. Estas tres palabras asustan, pero con un restaurante se entienden en cinco minutos.

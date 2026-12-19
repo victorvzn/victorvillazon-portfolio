@@ -1,10 +1,10 @@
 ---
 title: 'Responsive sin media queries: clamp(), min() y auto-fit'
 description: 'Títulos que crecen solos, contenedores que nunca se salen y grids que se reacomodan. Diseño responsive con muy poco código.'
-date: 2026-11-25
+date: 2026-12-19
 series: css
 tags: [CSS, Responsive]
-draft: true
+draft: false
 order: 17
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: 'Desarrollo, staging y producción: para qué sirve cada entorno'
 description: 'Por qué no se prueba directamente en producción, qué es un entorno de staging, cómo se configuran los entornos con variables de entorno y qué son las preview deployments y los feature flags.'
-date: 2026-12-10
+date: 2026-12-19
 series: devops
 tags: [DevOps, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 En tu primer trabajo vas a oír frases como "eso ya está en staging", "no lo subas a prod todavía" o "en local funciona, pero en staging no". Son nombres de **entornos**: copias de la misma aplicación que se usan para cosas distintas.

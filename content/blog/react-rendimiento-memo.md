@@ -1,10 +1,10 @@
 ---
 title: 'Rendimiento en React: memo, useMemo, useCallback y React Compiler'
 description: 'Cuándo y por qué se vuelve a pintar un componente, cómo medir con el Profiler, memo, useMemo y useCallback bien usados, useDeferredValue para listas lentas, lazy y Suspense para cargar menos JavaScript, y qué cambia con React Compiler.'
-date: 2026-11-27
+date: 2026-12-19
 series: frameworks
 tags: [React, Rendimiento, Avanzado]
-draft: true
+draft: false
 ---
 
 Tu app va lenta. Escribes en el buscador y las letras aparecen con retraso; abres el carrito y todo tiembla. Lo primero que te dirán es "ponle `useMemo`". Pero si no sabes **por qué** va lenta, llenarás el código de `useMemo` y seguirá igual (o peor).

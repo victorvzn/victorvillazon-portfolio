@@ -1,10 +1,10 @@
 ---
 title: 'Zod desde cero: valida datos de verdad (y saca los tipos gratis)'
 description: 'Por qué TypeScript no protege tu app de los datos que llegan de fuera, qué es Zod, cómo crear esquemas, validar con parse y safeParse, y obtener el tipo con z.infer.'
-date: 2026-11-27
+date: 2026-12-19
 series: typescript
 tags: [Zod, TypeScript, Validación]
-draft: true
+draft: false
 ---
 
 Recuerda la advertencia de los posts anteriores: **los tipos de TypeScript desaparecen al compilar**. Si escribes esto:
