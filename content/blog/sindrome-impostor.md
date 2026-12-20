@@ -1,10 +1,10 @@
 ---
 title: 'Síndrome del impostor en tu primer trabajo de developer'
 description: '"Todos saben más que yo y pronto se darán cuenta." Qué es el síndrome del impostor, por qué es tan común en tecnología y qué cosas concretas ayudan a que deje de mandar.'
-date: 2026-12-10
+date: 2026-12-20
 series: carrera
 tags: [Carrera, Habilidades blandas]
-draft: true
+draft: false
 ---
 
 Empiezas en tu primer trabajo. En la primera reunión se habla de cosas que no entiendes. Tus compañeros resuelven en diez minutos lo que a ti te lleva una tarde. Y aparece el pensamiento:

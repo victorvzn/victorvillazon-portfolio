@@ -1,10 +1,10 @@
 ---
 title: 'Logs en producción: qué registrar, cómo y qué nunca escribir'
 description: 'console.log sirve en tu ordenador, pero en producción necesitas logs útiles. Niveles de log, logs estructurados en JSON, ids de petición, qué datos nunca registrar y herramientas como pino, con ejemplos en Node.js.'
-date: 2026-12-10
+date: 2026-12-20
 series: devops
 tags: [DevOps, Node.js, Backend]
-draft: true
+draft: false
 ---
 
 Un usuario escribe: "No puedo pagar". Son las 11 de la noche, la aplicación está en un servidor al que no tienes acceso directo y no puedes poner un `console.log` y volver a probar. ¿Qué pasó?

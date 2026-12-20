@@ -1,10 +1,10 @@
 ---
 title: 'fetch: trae datos de una API real (con Pokémon)'
 description: 'Tu primera petición a una API con fetch y async/await: pide datos, muéstralos en la página y maneja los errores.'
-date: 2026-11-25
+date: 2026-12-20
 series: javascript
 tags: [JavaScript, APIs, Asincronía]
-draft: true
+draft: false
 order: 29
 ---
 

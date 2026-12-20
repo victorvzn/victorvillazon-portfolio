@@ -1,10 +1,10 @@
 ---
 title: 'Promesas y async/await explicados con un pedido de delivery'
 description: 'Qué es una promesa, cómo usar then y catch, y cómo async/await hace que el código asíncrono se lea como una receta.'
-date: 2026-11-25
+date: 2026-12-20
 series: javascript
 tags: [JavaScript, ES6, Asincronía]
-draft: true
+draft: false
 order: 28
 ---
 

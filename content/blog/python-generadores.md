@@ -1,10 +1,10 @@
 ---
 title: 'Generadores en Python: yield, expresiones generadoras y cómo procesar datos sin llenar la memoria'
 description: 'Un generador produce valores de uno en uno, solo cuando se los pides. Qué hace yield, la diferencia con return, expresiones generadoras, pipelines para archivos enormes y cuándo usarlos, con ejemplos que puedes ejecutar.'
-date: 2026-12-10
+date: 2026-12-20
 series: python
 tags: [Python, Generadores, Rendimiento]
-draft: true
+draft: false
 ---
 
 Imagina que tienes un archivo de registros de 5 GB y quieres contar cuántas líneas contienen la palabra `ERROR`. Si lo cargas entero en una lista, tu programa necesita 5 GB de memoria (o más). Si lo procesas **línea a línea**, necesitas la memoria de **una sola línea**.

@@ -1,10 +1,10 @@
 ---
 title: 'Botones que se sienten bien: hover, focus-visible y transition'
 description: 'Microinteracciones con puro CSS: cómo hacer que un botón responda al mouse, al teclado y al clic.'
-date: 2026-11-25
+date: 2026-12-20
 series: css
 tags: [CSS, Accesibilidad, UX]
-draft: true
+draft: false
 order: 16
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: 'Domain-Driven Design (DDD) explicado para juniors'
 description: 'DDD es diseñar el software alrededor del negocio, no de la base de datos. Lenguaje ubicuo, contextos delimitados, entidades, objetos de valor y agregados explicados con una tienda online, y cuándo vale la pena.'
-date: 2026-12-10
+date: 2026-12-20
 series: ingenieria
 tags: [Ingeniería de software, Arquitectura]
-draft: true
+draft: false
 ---
 
 En muchos proyectos, el diseño empieza por la base de datos: "tenemos una tabla `usuarios`, una tabla `pedidos`..." y el código se organiza alrededor de esas tablas. **Domain-Driven Design** (DDD, diseño guiado por el dominio) propone empezar por otro lado: **por entender el negocio**.

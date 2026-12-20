@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: implementa un throttle para el scroll'
 description: 'El hermano del debounce: limitar cuántas veces se ejecuta una función por segundo. Enunciado, diferencia con debounce, casos de prueba y solución oculta.'
-date: 2026-11-26
+date: 2026-12-20
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Eventos, Closures]
-draft: true
+draft: false
 ---
 
 Si hiciste la prueba técnica del **debounce**, esta es su pareja natural, y en las entrevistas suelen preguntarlas juntas: "¿Qué diferencia hay entre debounce y throttle? Implementa el throttle".
