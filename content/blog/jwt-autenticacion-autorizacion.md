@@ -1,10 +1,10 @@
 ---
 title: 'JWT explicado: autenticación vs autorización, y cómo usar tokens sin meter la pata'
 description: 'Autenticación es saber quién eres; autorización, qué puedes hacer. Qué es un JWT, sus tres partes, cómo se firma y se verifica, un ejemplo con Express, dónde guardarlo en el frontend y los errores de seguridad más habituales.'
-date: 2026-12-10
+date: 2026-12-21
 series: seguridad
 tags: [Seguridad, Backend, JWT, Node.js]
-draft: true
+draft: false
 ---
 
 Dos palabras que suenan casi igual y se confunden muchísimo (también en entrevistas):

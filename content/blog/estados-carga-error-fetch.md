@@ -1,10 +1,10 @@
 ---
 title: 'Cargando, error y vacío: los estados que toda interfaz con fetch necesita'
 description: 'Una petición no solo "funciona": tarda, falla o devuelve una lista vacía. Cómo mostrar cada estado con JavaScript puro, con botón de reintentar y accesible.'
-date: 2026-11-26
+date: 2026-12-21
 series: javascript
 tags: [JavaScript, Fetch, APIs, UX]
-draft: true
+draft: false
 ---
 
 Cuando haces tu primer `fetch` y los datos aparecen en pantalla, parece que ya está. Pero en la vida real:

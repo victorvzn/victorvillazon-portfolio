@@ -1,10 +1,10 @@
 ---
 title: 'Cómo integrar una API de IA en Node.js: de tu primera llamada a un endpoint con streaming'
 description: 'Paso a paso con la API de Claude y su SDK oficial: tu primera petición, el system prompt, conversaciones con historial, respuestas en streaming con Express y cómo proteger tu clave y tu factura.'
-date: 2026-12-10
+date: 2026-12-21
 series: ia
 tags: [IA, Node.js, APIs]
-draft: true
+draft: false
 ---
 
 Usar una IA desde el chat es una cosa. **Meterla dentro de tu propia aplicación** es otra: un resumen automático de reseñas, un asistente en tu web, una clasificación de tickets de soporte... Todo eso se hace llamando a la **API** de un modelo desde tu backend.

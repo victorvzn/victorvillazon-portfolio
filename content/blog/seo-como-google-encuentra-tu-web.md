@@ -1,10 +1,10 @@
 ---
 title: 'SEO desde cero: cómo Google encuentra, entiende y muestra tu web'
 description: 'Qué es el SEO, las tres fases de un buscador (rastrear, indexar y posicionar) y las cosas que dependen de ti como desarrollador frontend: HTML semántico, títulos, velocidad y enlaces.'
-date: 2026-11-26
+date: 2026-12-21
 series: html
 tags: [HTML, SEO, Fundamentos]
-draft: true
+draft: false
 ---
 
 Publicas tu portafolio, lo buscas en Google con tu nombre... y no aparece. O aparece en la página 5. Es normal: que una web exista no significa que Google la conozca, ni que la muestre.

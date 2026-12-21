@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: implementa memoize para no repetir cálculos'
 description: 'Guarda los resultados de una función para no volver a calcularlos con los mismos argumentos. Closures, Map y caché en un ejercicio de entrevista clásico, con Fibonacci de bonus.'
-date: 2026-11-26
+date: 2026-12-21
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Closures, Rendimiento]
-draft: true
+draft: false
 ---
 
 Imagina una función que tarda mucho: un cálculo pesado, una conversión de precios con muchas reglas, una petición a una API que no cambia. Si la llamas diez veces **con los mismos datos**, haces el mismo trabajo diez veces.

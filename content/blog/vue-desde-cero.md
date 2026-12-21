@@ -1,10 +1,10 @@
 ---
 title: 'Vue desde cero: componentes, reactividad y directivas'
 description: 'Crea tu primer proyecto de Vue con Vite y aprende lo esencial: componentes de un solo archivo, ref y computed, v-if, v-for, v-model, eventos y props, con una lista de la compra.'
-date: 2026-11-26
+date: 2026-12-21
 series: frameworks
 tags: [Vue, Frameworks, JavaScript]
-draft: true
+draft: false
 ---
 
 En el post "¿Por qué un framework?" vimos el mismo carrito en React y en **Vue**. Vue tiene fama de ser el framework más **amable para empezar**: su sintaxis se parece mucho al HTML que ya conoces, y lo usan muchísimas empresas y agencias.

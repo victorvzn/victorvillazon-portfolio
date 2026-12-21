@@ -1,10 +1,10 @@
 ---
 title: 'Tus primeros 90 días como developer: qué hacer en cada etapa'
 description: 'Conseguiste tu primer trabajo. ¿Y ahora? Una guía práctica para el primer día, el primer mes y los primeros tres meses: configurar el entorno, tu primer PR, entender el producto, crear relaciones y demostrar que creces.'
-date: 2026-12-10
+date: 2026-12-21
 series: carrera
 tags: [Carrera, Habilidades blandas, Empleo]
-draft: true
+draft: false
 ---
 
 ¡Lo conseguiste! Primer trabajo como developer. Después de la emoción llegan las dudas: ¿qué se espera de mí?, ¿cuándo se supone que tengo que "rendir"?, ¿cómo no meter la pata?

@@ -1,10 +1,10 @@
 ---
 title: 'Infraestructura como código: qué es Terraform (y por qué no crear servidores a mano)'
 description: 'Crear servidores, bases de datos y buckets haciendo clics en una consola no escala. Qué es la infraestructura como código, cómo funciona Terraform (init, plan, apply), un ejemplo con AWS S3 y las alternativas.'
-date: 2026-12-10
+date: 2026-12-21
 series: devops
 tags: [DevOps, AWS, Terraform]
-draft: true
+draft: false
 ---
 
 Para publicar tu web en AWS entraste a la consola, creaste un bucket de S3, configuraste los permisos, creaste una distribución de CloudFront, un certificado... unos 40 clics. Funciona.
