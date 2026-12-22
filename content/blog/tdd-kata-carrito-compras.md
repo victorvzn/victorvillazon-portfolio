@@ -1,10 +1,10 @@
 ---
 title: 'Kata de TDD: un carrito de compras paso a paso'
 description: 'Practica TDD con un ejercicio completo: la lista de tests, empezar por el caso más simple, triangular, refactorizar con red de seguridad y añadir requisitos nuevos (descuentos y envío) sin romper nada.'
-date: 2026-11-27
+date: 2026-12-22
 series: testing
 tags: [TDD, Testing, Vitest, Ejercicio]
-draft: true
+draft: false
 ---
 
 Una **kata** es un ejercicio pequeño que se repite para practicar una técnica, como en las artes marciales. Hoy vas a construir la lógica de un **carrito de compras** con TDD, desde cero, aplicando las técnicas que usan los equipos en el día a día.

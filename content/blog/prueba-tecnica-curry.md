@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: implementa curry en JavaScript'
 description: 'Qué es el currying, para qué sirve en la vida real (funciones configurables y reutilizables) y cómo implementar tu propia función curry con closures, length y recursión. Una pregunta clásica de entrevistas, con solución oculta.'
-date: 2026-11-27
+date: 2026-12-22
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Closures, Funciones]
-draft: true
+draft: false
 ---
 
 En una entrevista te preguntan: "¿qué es el *currying*?". Y luego: "impleméntalo". Es una de esas preguntas que parecen de teoría pura pero que, en realidad, comprueban si entiendes de verdad los **closures** y las **funciones de orden superior** (los dos tienen su propio post).

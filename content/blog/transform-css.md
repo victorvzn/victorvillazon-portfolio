@@ -1,10 +1,10 @@
 ---
 title: 'Transform en CSS: mover, escalar y rotar elementos sin romper el layout'
 description: 'translate, scale y rotate a fondo, el origen de la transformación, por qué animar transform es más fluido que animar top o width y efectos reales para botones y tarjetas.'
-date: 2026-11-26
+date: 2026-12-22
 series: css
 tags: [CSS, Animación]
-draft: true
+draft: false
 ---
 
 El botón que "crece" un poco al pasar el ratón. La tarjeta que se eleva. El icono de la flecha que gira al abrir un acordeón. El menú que entra deslizándose desde un lado. Todo eso se hace con **transformaciones**.

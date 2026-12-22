@@ -1,10 +1,10 @@
 ---
 title: 'Rendimiento en Node.js: el event loop y por qué no debes bloquearlo'
 description: 'Cómo atiende Node.js miles de peticiones con un solo hilo, las fases del event loop, el pool de libuv, qué operaciones bloquean (JSON enorme, bucles, regex, versiones Sync), cómo detectarlo midiendo el retraso del event loop y cómo dividir el trabajo con setImmediate.'
-date: 2026-11-27
+date: 2026-12-22
 series: backend
 tags: [Node.js, Rendimiento, Event loop, Avanzado]
-draft: true
+draft: false
 ---
 
 Node.js tiene fama de ser **muy rápido** para APIs. Y lo es: un solo proceso puede atender miles de conexiones a la vez. Pero también tiene una debilidad que, si no la conoces, puede tumbar tu servidor con **una sola petición**.

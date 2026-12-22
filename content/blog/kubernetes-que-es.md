@@ -1,10 +1,10 @@
 ---
 title: 'Qué es Kubernetes, explicado para quien ya conoce Docker'
 description: 'Docker ejecuta contenedores; Kubernetes los gestiona a escala. Pods, deployments, services e ingress explicados sin humo, un ejemplo de YAML, cómo probarlo en local y por qué probablemente no lo necesitas (todavía).'
-date: 2026-12-10
+date: 2026-12-22
 series: devops
 tags: [DevOps, Kubernetes, Docker]
-draft: true
+draft: false
 ---
 
 Ya sabes empaquetar tu API en una imagen de Docker y levantarla con `docker run`. Ahora imagina que necesitas:

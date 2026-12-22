@@ -1,10 +1,10 @@
 ---
 title: 'Varias peticiones a la vez: Promise.all, allSettled, race y any'
 description: 'Cómo lanzar varias promesas en paralelo en vez de una detrás de otra, qué pasa si una falla y cómo poner un tiempo máximo a una petición.'
-date: 2026-11-26
+date: 2026-12-22
 series: javascript
 tags: [JavaScript, Promesas, Asincronía, Fetch]
-draft: true
+draft: false
 ---
 
 Tu página de perfil necesita tres cosas de la API: los datos del usuario, sus pedidos y sus favoritos. Con lo que sabes de `async`/`await`, lo natural es escribir:

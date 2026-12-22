@@ -1,10 +1,10 @@
 ---
 title: 'Cómo preparar una prueba técnica y una entrevista de frontend junior'
 description: 'Los tipos de pruebas técnicas que te vas a encontrar, cómo resolverlas en voz alta, qué preguntas teóricas suelen hacer y qué hacer antes, durante y después.'
-date: 2026-11-26
+date: 2026-12-22
 series: carrera
 tags: [Carrera, Entrevistas, Pruebas técnicas]
-draft: true
+draft: false
 ---
 
 Te llaman para una entrevista de tu primer trabajo como frontend. Ilusión... y nervios. ¿Qué te van a preguntar? ¿Y si te quedas en blanco programando?

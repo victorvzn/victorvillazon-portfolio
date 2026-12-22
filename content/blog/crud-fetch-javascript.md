@@ -1,10 +1,10 @@
 ---
 title: 'CRUD con fetch: crea, lee, edita y borra datos de una API'
 description: 'fetch no solo sirve para leer. Aprende a enviar datos con POST, editarlos con PUT y borrarlos con DELETE, y a organizarlo todo en funciones reutilizables.'
-date: 2026-11-26
+date: 2026-12-22
 series: javascript
 tags: [JavaScript, APIs, Asincronía]
-draft: true
+draft: false
 ---
 
 En el post de `fetch` aprendimos a **leer** datos de una API. Pero una aplicación real también **crea**, **edita** y **borra**: añadir una tarea, marcarla como hecha, eliminarla. A esas cuatro operaciones se les llama **CRUD**.
