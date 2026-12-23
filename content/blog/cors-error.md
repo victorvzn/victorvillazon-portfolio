@@ -1,10 +1,10 @@
 ---
 title: 'El error de CORS: qué significa y cómo se soluciona de verdad'
 description: '"Blocked by CORS policy" es el error más confuso de fetch. Qué es el mismo origen, por qué el navegador bloquea la respuesta y por qué la solución casi siempre está en el servidor.'
-date: 2026-11-26
+date: 2026-12-23
 series: javascript
 tags: [JavaScript, Fetch, APIs, HTTP]
-draft: true
+draft: false
 ---
 
 Haces un `fetch` a una API, abres la consola y aparece esto en rojo:

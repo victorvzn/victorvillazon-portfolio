@@ -1,10 +1,10 @@
 ---
 title: 'Cancelar peticiones con AbortController (y poner un tiempo máximo a fetch)'
 description: 'Cómo cancelar un fetch que ya no necesitas, evitar que una respuesta vieja pise a la nueva en un buscador y abortar una petición que tarda demasiado con AbortSignal.timeout.'
-date: 2026-11-26
+date: 2026-12-23
 series: javascript
 tags: [JavaScript, Fetch, Asincronía]
-draft: true
+draft: false
 ---
 
 Escribes en un buscador: `t`, `te`, `tec`, `tecl`, `tecla`. Cada letra lanza una petición. Pero las respuestas no siempre llegan en orden: si la de `te` tarda más que la de `tecla`, llega **después** y **pisa** los resultados buenos. El usuario ve resultados de "te" con "tecla" escrito en el buscador.

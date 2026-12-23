@@ -1,10 +1,10 @@
 ---
 title: 'Entrevista para trainee o junior: las preguntas que te harán y cómo responderlas'
 description: 'Una entrevista simulada completa para un puesto trainee o junior: RR. HH., teoría, tus proyectos y preguntas incómodas como "no tienes experiencia". Con respuestas de ejemplo y qué evalúan en cada una.'
-date: 2026-12-10
+date: 2026-12-23
 series: carrera
 tags: [Carrera, Entrevistas]
-draft: true
+draft: false
 ---
 
 En el post **Cómo preparar una prueba técnica y una entrevista de frontend junior** vimos las fases del proceso y cómo resolver ejercicios en vivo. Aquí vamos a lo concreto: **una entrevista simulada de principio a fin** para un puesto trainee o junior, con respuestas de ejemplo y lo que el entrevistador está evaluando en cada pregunta.

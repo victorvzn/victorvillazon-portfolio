@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: crea tu propio EventEmitter (on, off, emit, once)'
 description: 'Implementa un sistema de eventos como el de Node.js o el de addEventListener: suscribirse con on, emitir con datos, darse de baja con off y escuchar una sola vez con once. El patrón publicador-suscriptor explicado, con solución oculta.'
-date: 2026-11-27
+date: 2026-12-23
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Clases, Eventos]
-draft: true
+draft: false
 ---
 
 Cada vez que escribes `boton.addEventListener('click', ...)` usas un **sistema de eventos**: algo avisa ("¡me han hecho clic!") y todas las funciones que estaban escuchando se ejecutan. Node.js tiene el suyo, el **`EventEmitter`** (lo viste en el post de fugas de memoria), y Vue lo usa con `emit` para que los componentes avisen a sus padres.

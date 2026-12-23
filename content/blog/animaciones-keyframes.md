@@ -1,10 +1,10 @@
 ---
 title: 'Animaciones con @keyframes: un loader, un skeleton y un botón que late'
 description: 'Aprende a crear animaciones con CSS puro: define los pasos con @keyframes y aplícalos con animation.'
-date: 2026-11-25
+date: 2026-12-23
 series: css
 tags: [CSS, Animaciones]
-draft: true
+draft: false
 order: 19
 ---
 

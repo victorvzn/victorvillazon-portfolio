@@ -1,10 +1,10 @@
 ---
 title: 'Vue: computed, watch, ciclo de vida y pedir datos a una API'
 description: 'Cuándo usar computed y cuándo watch, watchEffect, las opciones immediate y deep, limpiar peticiones con onWatcherCleanup, los hooks de ciclo de vida como onMounted, referencias al DOM con useTemplateRef y cargar datos con estados de carga y error.'
-date: 2026-11-27
+date: 2026-12-23
 series: frameworks
 tags: [Vue, Reactividad, Fetch, Intermedio]
-draft: true
+draft: false
 ---
 
 En Vue desde cero viste que con `ref` la página se actualiza sola, y que **`computed`** calcula valores a partir de otros. Pero ¿qué pasa cuando, al cambiar un dato, no quieres *calcular* algo sino *hacer* algo: pedir datos a una API, guardar en `localStorage`, enfocar un input? Para eso está **`watch`**. Y para lo que pasa al **aparecer** un componente, los hooks del **ciclo de vida**.

@@ -1,10 +1,10 @@
 ---
 title: 'API Gateway + Lambda + DynamoDB: un CRUD serverless completo'
 description: 'Cómo crear una API REST serverless de verdad: una tabla de DynamoDB (claves de partición y ordenación, por qué no es SQL), una Lambda con el SDK v3 y DynamoDBDocumentClient, permisos mínimos en su rol y rutas con API Gateway HTTP API.'
-date: 2026-12-15
+date: 2026-12-23
 series: devops
 tags: [AWS, API Gateway, DynamoDB, Lambda, Serverless, Avanzado]
-draft: true
+draft: false
 ---
 
 En el post de Lambda creaste una mini API de tareas, pero tenía dos problemas: **perdía los datos** (los guardaba en una variable) y la URL era pública sin ningún control. Hoy montas la versión que usaría un equipo, con la combinación serverless más típica de AWS:

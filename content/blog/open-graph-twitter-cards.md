@@ -1,10 +1,10 @@
 ---
 title: 'Open Graph y Twitter Cards: cómo se ve tu enlace al compartirlo'
 description: 'Las meta tags que deciden el título, el texto y la imagen de la tarjeta que aparece al compartir tu web en WhatsApp, LinkedIn o X. Tamaños, cómo probarlas y por qué no se actualizan.'
-date: 2026-11-26
+date: 2026-12-23
 series: html
 tags: [HTML, SEO, Open Graph]
-draft: true
+draft: false
 ---
 
 Compartes el enlace de tu proyecto en LinkedIn o en un grupo de WhatsApp y aparece... un texto azul feo, sin imagen. O una imagen cualquiera de la página, cortada. En cambio, otros enlaces aparecen como una **tarjeta** bonita con imagen grande, título y descripción.
