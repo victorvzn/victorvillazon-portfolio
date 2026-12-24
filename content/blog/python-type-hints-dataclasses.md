@@ -1,10 +1,10 @@
 ---
 title: 'Python moderno: type hints, dataclasses y Pydantic'
 description: 'Cómo añadir tipos a tu código de Python, comprobarlos con mypy, tipos para listas, diccionarios, opcionales y uniones, dataclasses para clases de datos, Enum y Literal, y validar datos de verdad con Pydantic.'
-date: 2026-11-27
+date: 2026-12-24
 series: python
 tags: [Python, Type hints, Dataclasses, Pydantic, Avanzado]
-draft: true
+draft: false
 ---
 
 Python es un lenguaje **dinámico**: una variable puede ser un número ahora y un texto después, y nadie se queja hasta que el programa falla. En proyectos pequeños está bien. En proyectos grandes, con un equipo, es una fuente constante de bugs del tipo `'NoneType' object has no attribute 'nombre'`.

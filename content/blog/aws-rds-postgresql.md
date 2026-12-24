@@ -1,10 +1,10 @@
 ---
 title: 'AWS RDS: tu base de datos PostgreSQL gestionada (y bien protegida)'
 description: 'Qué es RDS y qué hace por ti, cómo crear una base de datos PostgreSQL, por qué no debe ser pública, VPC y grupos de seguridad explicados, conectarte desde tu código con pg y SSL, copias de seguridad, Multi-AZ y cómo no pagar de más.'
-date: 2026-12-15
+date: 2026-12-24
 series: devops
 tags: [AWS, RDS, PostgreSQL, Bases de datos, Intermedio]
-draft: true
+draft: false
 ---
 
 La mayoría de las apps que vas a encontrar en un equipo guardan sus datos en una base de datos **SQL**: PostgreSQL o MySQL. Y en AWS, esa base de datos suele vivir en **RDS** (*Relational Database Service*).

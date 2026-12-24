@@ -1,10 +1,10 @@
 ---
 title: 'Un CV de developer que pase los filtros (y que alguien quiera leer)'
 description: 'Qué es un ATS, cómo estructurar tu CV de developer en una página, cómo escribir logros en lugar de tareas y qué hacer si no tienes experiencia. Con ejemplos de antes y después.'
-date: 2026-12-10
+date: 2026-12-24
 series: carrera
 tags: [Carrera, CV, Empleo]
-draft: true
+draft: false
 ---
 
 Envías CV a 50 ofertas y no te responde nadie. Muchas veces el problema no eres tú: es que **tu CV no llegó a leerlo una persona**. Antes lo filtró un programa, y luego alguien de RR. HH. le dedicó unos segundos.

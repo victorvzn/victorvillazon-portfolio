@@ -1,10 +1,10 @@
 ---
 title: 'Streams en Node.js: procesa archivos gigantes sin quedarte sin memoria'
 description: 'Por qué leer un archivo entero en memoria es un problema, qué es un stream, los cuatro tipos (readable, writable, transform, duplex), pipeline, backpressure, comprimir con zlib, leer un CSV línea a línea con readline y enviar archivos y respuestas grandes desde una API.'
-date: 2026-11-27
+date: 2026-12-24
 series: backend
 tags: [Node.js, Streams, Rendimiento, Avanzado]
-draft: true
+draft: false
 ---
 
 Tienes que procesar un archivo de logs de **4 GB**. Haces lo de siempre:

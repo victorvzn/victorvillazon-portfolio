@@ -1,10 +1,10 @@
 ---
 title: 'Closures explicados con una mochila'
 description: 'Un closure es una función que recuerda las variables del lugar donde nació. Lo vas a usar a diario y te lo van a preguntar en entrevistas.'
-date: 2026-11-26
+date: 2026-12-24
 series: javascript
 tags: [JavaScript, Funciones, Fundamentos]
-draft: true
+draft: false
 ---
 
 "¿Qué es un closure?" es una de las preguntas más típicas en entrevistas para junior. La definición oficial suena complicada, pero la idea es sencilla:

@@ -1,10 +1,10 @@
 ---
 title: 'Scroll snap: un carrusel que encaja solo, sin JavaScript'
 description: 'Con scroll-snap-type y scroll-snap-align el scroll se detiene exactamente en cada elemento. Cómo hacer un carrusel horizontal, una galería a pantalla completa y secciones que encajan, solo con CSS y con buena accesibilidad.'
-date: 2026-12-10
+date: 2026-12-24
 series: css
 tags: [CSS, Scroll, Componentes]
-draft: true
+draft: false
 ---
 
 Los carruseles de imágenes suelen hacerse con librerías de JavaScript de decenas de kilobytes. Pero hay una parte que CSS ya resuelve solo: que al deslizar, **el scroll se detenga exactamente en cada elemento**, en lugar de quedarse a medias entre dos fotos.

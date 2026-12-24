@@ -1,10 +1,10 @@
 ---
 title: 'robots.txt y sitemap.xml: dile a Google qué rastrear y qué páginas tienes'
 description: 'Qué es el robots.txt, cómo se escriben sus reglas y en qué se diferencia de noindex. Qué es un sitemap, cómo crearlo a mano o generarlo y cómo avisar a Google.'
-date: 2026-11-26
+date: 2026-12-24
 series: html
 tags: [SEO, HTML, Herramientas]
-draft: true
+draft: false
 ---
 
 En el post de cómo funciona Google vimos que los buscadores **rastrean** la web siguiendo enlaces. Hay dos archivos que te ayudan a guiar ese rastreo:

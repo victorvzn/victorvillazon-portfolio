@@ -1,10 +1,10 @@
 ---
 title: 'Vue: componentes flexibles con slots, defineModel y provide/inject'
 description: 'Cómo crear componentes reutilizables de verdad en Vue: slots por defecto, con nombre y con datos, v-model en tus propios componentes con defineModel, props con validación y provide/inject para pasar datos a toda una rama.'
-date: 2026-11-27
+date: 2026-12-24
 series: frameworks
 tags: [Vue, Componentes, Intermedio]
-draft: true
+draft: false
 ---
 
 En Vue desde cero aprendiste que **los datos bajan por las props** y **los avisos suben con `emit`**. Con eso puedes crear un `ItemProducto`. Pero cuando intentas crear componentes **de verdad reutilizables** (una tarjeta, un modal, un campo de formulario, una tabla) te encuentras con preguntas como:
