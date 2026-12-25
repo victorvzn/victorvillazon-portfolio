@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica: implementa tu propio Promise.all'
 description: 'Una de las preguntas de asincronía más pedidas: escribir Promise.all desde cero. Ejecutar promesas en paralelo, mantener el orden de los resultados, rechazar con el primer error y aceptar valores que no son promesas. Con solución oculta y Promise.allSettled de seguimiento.'
-date: 2026-11-27
+date: 2026-12-25
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Promesas, Asincronía]
-draft: true
+draft: false
 ---
 
 En el post de `Promise.all`, `allSettled` y `race` aprendiste a **usarlos**. En una entrevista de nivel medio, la pregunta va un paso más allá: "**impleméntalo tú**, sin usar `Promise.all`".

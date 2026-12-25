@@ -1,10 +1,10 @@
 ---
 title: 'URL canónica y redirecciones: una sola dirección para cada página'
 description: 'Por qué con www, sin www, http y https son páginas distintas para Google, qué es la etiqueta canonical, cuándo usar una redirección 301, 308 o 302 y cómo configurarlo en Vercel o Netlify.'
-date: 2026-11-26
+date: 2026-12-25
 series: html
 tags: [SEO, HTML, HTTP]
-draft: true
+draft: false
 ---
 
 Para ti, estas cuatro direcciones son "tu web":

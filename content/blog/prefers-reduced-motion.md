@@ -1,10 +1,10 @@
 ---
 title: 'prefers-reduced-motion: animaciones que respetan a quien se marea'
 description: 'Algunas personas se marean con las animaciones. Cómo detectar la preferencia de movimiento reducido del sistema con CSS y JavaScript y adaptar tus animaciones sin quitarlas todas.'
-date: 2026-11-26
+date: 2026-12-25
 series: css
 tags: [CSS, Accesibilidad, Animación]
-draft: true
+draft: false
 ---
 
 Una tarjeta que entra girando. Un fondo que se mueve al hacer scroll (*parallax*). Una página que hace zoom al cambiar de sección. A ti te parecen bonitos. A otras personas les producen **mareos, náuseas o dolor de cabeza**.

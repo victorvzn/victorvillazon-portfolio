@@ -1,10 +1,10 @@
 ---
 title: 'Funciones de orden superior en JavaScript: qué son, las más usadas y por qué importan'
 description: 'Qué es una función de orden superior (HOF), funciones que reciben funciones y funciones que devuelven funciones, las HOF más usadas de JavaScript (map, filter, reduce, sort, forEach, find, addEventListener, setTimeout...) y cómo crear las tuyas.'
-date: 2026-11-27
+date: 2026-12-25
 series: javascript
 tags: [JavaScript, Funciones, Programación funcional, Intermedio]
-draft: true
+draft: false
 ---
 
 Llevas tiempo usándolas sin saber su nombre. Cada vez que escribes `boton.addEventListener('click', ...)`, `productos.map(...)` o `setTimeout(...)`, estás usando una **función de orden superior** (*higher-order function*, **HOF**). Es una de las ideas más importantes de JavaScript, y entenderla de verdad cambia cómo escribes código.

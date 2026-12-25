@@ -1,10 +1,10 @@
 ---
 title: 'TDD avanzado: construye una API con Express, Vitest y Supertest'
 description: 'Aplica TDD a un backend: separar app y servidor, probar endpoints con Supertest, códigos de estado y validación, aislar la base de datos con un repositorio en memoria y tests de integración rápidos.'
-date: 2026-11-27
+date: 2026-12-25
 series: testing
 tags: [TDD, Express, Supertest, Backend, Avanzado]
-draft: true
+draft: false
 ---
 
 Ya hiciste TDD con funciones y con un carrito. Ahora el siguiente nivel: una **API** de verdad. Probar un backend tiene sus propios retos: peticiones HTTP, códigos de estado, validación y, sobre todo, la **base de datos**. Hoy construyes una API de tareas con Express **empezando siempre por el test**.

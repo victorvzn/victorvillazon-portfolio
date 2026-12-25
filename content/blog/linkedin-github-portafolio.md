@@ -1,10 +1,10 @@
 ---
 title: 'LinkedIn y GitHub como portafolio: que te encuentren y quieran hablar contigo'
 description: 'Cómo optimizar tu perfil de LinkedIn para que te encuentren los reclutadores y cómo dejar tu GitHub listo para que alguien técnico lo revise: titular, fotos, README de perfil, repos fijados y READMEs de proyecto.'
-date: 2026-12-10
+date: 2026-12-25
 series: carrera
 tags: [Carrera, Empleo, GitHub]
-draft: true
+draft: false
 ---
 
 Cuando envías un CV, lo primero que suele hacer quien lo recibe es **abrir tu LinkedIn y tu GitHub**. Y muchas ofertas ni siquiera se publican: los reclutadores **buscan** perfiles en LinkedIn y escriben directamente.

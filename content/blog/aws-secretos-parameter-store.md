@@ -1,10 +1,10 @@
 ---
 title: 'Secretos en AWS: Parameter Store vs Secrets Manager (adiós al .env en producción)'
 description: 'Dónde guardar contraseñas, tokens y configuración en AWS: Parameter Store y SecureString, Secrets Manager y la rotación automática, cuándo usar cada uno, cómo leerlos desde Node.js con el SDK v3 y caché, permisos mínimos y una convención de nombres por entorno.'
-date: 2026-12-15
+date: 2026-12-25
 series: devops
 tags: [AWS, Seguridad, Secretos, Node.js, Intermedio]
-draft: true
+draft: false
 ---
 
 En tu ordenador, los secretos de la app (la contraseña de la base de datos, la clave de la API de pagos, el token de un servicio de email) viven en un archivo `.env` que nunca se sube a Git. Pero en producción, ¿dónde va ese `.env`?

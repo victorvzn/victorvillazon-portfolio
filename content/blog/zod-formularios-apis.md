@@ -1,10 +1,10 @@
 ---
 title: 'Zod en el mundo real: formularios, coerción y errores por campo'
 description: 'Cómo validar un formulario HTML con Zod, convertir textos a números con z.coerce, comprobar que dos contraseñas coinciden con refine y mostrar cada error junto a su campo.'
-date: 2026-11-27
+date: 2026-12-25
 series: typescript
 tags: [Zod, Formularios, Validación, Intermedio]
-draft: true
+draft: false
 ---
 
 Ya sabes crear esquemas y validar con `safeParse`. Ahora el caso más común del día a día: **un formulario**. Y aquí aparecen dos problemas que no tenías con las APIs:
