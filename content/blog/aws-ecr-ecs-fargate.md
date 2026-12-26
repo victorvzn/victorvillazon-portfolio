@@ -1,10 +1,10 @@
 ---
 title: 'De Docker a producción en AWS: ECR y ECS Fargate paso a paso'
 description: 'Cómo llevar tu imagen de Docker a AWS: subirla a ECR, qué son el clúster, la definición de tarea y el servicio de ECS, Fargate sin servidores, el rol de ejecución vs el rol de tarea, logs, secretos, un balanceador de carga con health check y cómo desplegar una versión nueva.'
-date: 2026-12-15
+date: 2026-12-26
 series: devops
 tags: [AWS, ECS, Docker, Contenedores, DevOps, Avanzado]
-draft: true
+draft: false
 ---
 
 En la serie de Docker empaquetaste tu API de Node.js en una **imagen**: funciona igual en tu ordenador que en el de tus compañeros. La pregunta natural es: ¿cómo la pongo en producción?

@@ -1,10 +1,10 @@
 ---
 title: 'Arquitectura basada en eventos: qué es y cuándo usarla'
 description: 'En vez de que un servicio llame a otros cinco, publica "pasó esto" y quien quiera reacciona. Eventos, productores, consumidores, colas y brokers explicados con una tienda online, con un ejemplo en Node.js y los problemas que trae.'
-date: 2026-12-10
+date: 2026-12-26
 series: ingenieria
 tags: [Ingeniería de software, Arquitectura, Backend]
-draft: true
+draft: false
 ---
 
 Cuando un cliente hace un pedido en una tienda online, pasan muchas cosas: hay que cobrar, reservar el stock, enviar un correo de confirmación, avisar al almacén, sumar puntos de fidelidad, actualizar las estadísticas...

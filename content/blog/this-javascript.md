@@ -1,10 +1,10 @@
 ---
 title: '"this" en JavaScript explicado sin dolor'
 description: 'Qué vale this en un método, en una función suelta, en una arrow function y en un evento. Por qué se "pierde" al pasar un método como callback y cómo arreglarlo.'
-date: 2026-11-26
+date: 2026-12-26
 series: javascript
 tags: [JavaScript, Objetos, Funciones]
-draft: true
+draft: false
 ---
 
 `this` es probablemente la palabra más confusa de JavaScript. En otros lenguajes siempre significa "este objeto", pero en JavaScript **cambia según cómo llames a la función**. La buena noticia: con cuatro reglas lo tienes dominado.

@@ -1,10 +1,10 @@
 ---
 title: 'Vue avanzado: composables y estado global con Pinia'
 description: 'Cómo reutilizar lógica con composables (useFetch, useLocalStorage), cuándo necesitas estado global, crear un store de Pinia con state, getters y actions en estilo setup, storeToRefs, persistir el carrito y probar un store con Vitest.'
-date: 2026-11-27
+date: 2026-12-26
 series: frameworks
 tags: [Vue, Pinia, Composables, Estado, Avanzado]
-draft: true
+draft: false
 ---
 
 Tu app de Vue crece. Tres componentes piden datos a una API con el mismo patrón de carga y error. El carrito se usa en la cabecera, en cada producto y en la página de pago. Copiar la lógica en cada componente, o pasarla por props y `provide`, ya no escala.

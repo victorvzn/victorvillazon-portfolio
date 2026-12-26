@@ -1,10 +1,10 @@
 ---
 title: ':has(): por fin un "selector padre" en CSS'
 description: 'Con :has() un elemento cambia de estilo según lo que tiene dentro. Tarjetas, formularios y menús sin una sola línea de JavaScript.'
-date: 2026-11-26
+date: 2026-12-26
 series: css
 tags: [CSS, Selectores]
-draft: true
+draft: false
 ---
 
 Durante años CSS solo pudo mirar **hacia abajo**: "pinta los `p` que están dentro de un `article`". Nunca al revés: "pinta el `article` que **tiene** un `p` dentro". Para eso había que usar JavaScript y añadir clases a mano.

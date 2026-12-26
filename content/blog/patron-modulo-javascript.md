@@ -1,10 +1,10 @@
 ---
 title: 'El patrón módulo en JavaScript: de la IIFE a import y export'
 description: 'Qué problema resolvía el patrón módulo (variables globales que chocan), qué es una IIFE, cómo crear un módulo con datos privados, el patrón módulo revelador, en qué se diferencia de una fábrica y por qué hoy los módulos ES hacen lo mismo con import y export.'
-date: 2026-12-15
+date: 2026-12-26
 series: javascript
 tags: [JavaScript, Patrones, Closures, Módulos, Intermedio]
-draft: true
+draft: false
 ---
 
 Abre el código de una web con unos años encima o el de un plugin de jQuery, y tarde o temprano verás algo así:

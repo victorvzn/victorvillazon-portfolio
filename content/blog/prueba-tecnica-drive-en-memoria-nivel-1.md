@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica por niveles: un Drive en memoria (nivel 1)'
 description: 'Un formato de prueba técnica cada vez más común: un sistema que procesa una lista de comandos y crece por niveles. Nivel 1: crear, copiar, consultar y borrar archivos.'
-date: 2026-11-26
+date: 2026-12-26
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Lógica]
-draft: true
+draft: false
 ---
 
 Algunas empresas usan un formato de prueba técnica distinto a los ejercicios sueltos: te piden construir **un pequeño sistema** que va creciendo por **niveles**. Solo puedes pasar al nivel 2 cuando tu código supera todas las pruebas del nivel 1, y cada nivel nuevo añade funciones que tienen que convivir con las anteriores.

@@ -1,10 +1,10 @@
 ---
 title: 'Trabajar en remoto para empresas de fuera desde Latinoamérica'
 description: 'Cómo es trabajar como developer para empresas de EE. UU. o Europa desde Latinoamérica: tipos de contrato, cómo te pagan, impuestos, zonas horarias, dónde buscar y qué cambia en el día a día.'
-date: 2026-12-10
+date: 2026-12-26
 series: carrera
 tags: [Carrera, Empleo, Remoto]
-draft: true
+draft: false
 ---
 
 Trabajar desde tu ciudad para una empresa de Estados Unidos o Europa es una de las grandes ventajas de esta profesión. Pero cuando llega la primera oferta aparecen muchas dudas: ¿qué contrato firmo?, ¿cómo me pagan?, ¿qué pasa con los impuestos?, ¿y si tengo reuniones a las 7 de la mañana?
