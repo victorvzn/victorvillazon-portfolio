@@ -1,10 +1,10 @@
 ---
 title: 'Programación asíncrona en Python con asyncio y async/await'
 description: 'Qué es la asincronía y cuándo ayuda, corrutinas con async def y await, el event loop de asyncio, ejecutar tareas en paralelo con gather y TaskGroup, límites de tiempo, semáforos y peticiones HTTP concurrentes con httpx.'
-date: 2026-11-27
+date: 2026-12-27
 series: python
 tags: [Python, asyncio, Asincronía, Avanzado]
-draft: true
+draft: false
 ---
 
 Tienes que descargar los datos de 50 productos de una API. Cada petición tarda medio segundo. Con un bucle normal, tu programa pide uno, **espera** medio segundo sin hacer nada, pide el siguiente, espera... En total, **25 segundos**, y el 99% del tiempo el programa está esperando a la red.

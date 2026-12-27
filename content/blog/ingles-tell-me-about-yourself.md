@@ -1,10 +1,10 @@
 ---
 title: '"Tell me about yourself": cómo presentarte en una entrevista en inglés'
 description: 'La primera pregunta de casi toda entrevista en inglés. Una plantilla en tres partes (presente, pasado, futuro), ejemplos para trainee, junior y quien cambia de carrera, y los errores que delatan nervios.'
-date: 2026-12-10
+date: 2026-12-27
 series: carrera
 tags: [Carrera, Entrevistas, Inglés]
-draft: true
+draft: false
 ---
 
 Casi todas las entrevistas en inglés empiezan igual: *"So, tell me about yourself."* Parece una pregunta fácil, pero es la que más se improvisa... y se nota. La buena noticia: es la única pregunta que **sabes seguro** que te van a hacer, así que puedes llevarla preparada.

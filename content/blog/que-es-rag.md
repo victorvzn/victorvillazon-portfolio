@@ -1,10 +1,10 @@
 ---
 title: '¿Qué es RAG? Cómo hacer que una IA responda con tus propios documentos'
 description: 'RAG (Retrieval-Augmented Generation) es la técnica detrás de los chatbots que "conocen" la documentación de una empresa. Qué problema resuelve, cómo funciona paso a paso, qué son los embeddings y un ejemplo mínimo en JavaScript.'
-date: 2026-12-10
+date: 2026-12-27
 series: ia
 tags: [IA, LLM, RAG]
-draft: true
+draft: false
 ---
 
 Quieres un asistente que responda preguntas sobre **la documentación de tu empresa**: las políticas de devoluciones, el manual del producto, las preguntas frecuentes. Pero el modelo de IA **no conoce esos documentos**: no estaban en su entrenamiento.

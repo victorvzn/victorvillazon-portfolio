@@ -1,10 +1,10 @@
 ---
 title: 'Funciones puras e inmutabilidad: código que no te da sorpresas'
 description: 'Qué es una función pura, qué son los efectos secundarios y por qué no modificar los datos hace tu código más fácil de probar, de depurar y de usar en React.'
-date: 2026-11-26
+date: 2026-12-27
 series: javascript
 tags: [JavaScript, Funciones, Buenas prácticas]
-draft: true
+draft: false
 ---
 
 ¿Alguna vez una función te ha devuelto un resultado distinto con los mismos datos? ¿O has llamado a una función para calcular algo y, de paso, te ha cambiado un array que usabas en otro sitio? Son dos de los bugs más difíciles de encontrar, y los dos se evitan con dos ideas: **funciones puras** e **inmutabilidad**.

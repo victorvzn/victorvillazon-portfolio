@@ -1,10 +1,10 @@
 ---
 title: 'Medir el rendimiento en Node.js: benchmarks, profiling y pruebas de carga'
 description: 'Cómo encontrar lo que hace lenta tu app de Node antes de optimizar: medir con performance.now y console.time, pruebas de carga con autocannon, perfilar la CPU con --cpu-prof y las DevTools de Chrome, leer un flame graph y métricas como latencia p99 y throughput.'
-date: 2026-11-27
+date: 2026-12-27
 series: backend
 tags: [Node.js, Rendimiento, Profiling, Avanzado]
-draft: true
+draft: false
 ---
 
 "La API va lenta." ¿Qué ruta? ¿Lenta cuánto? ¿Siempre o con mucho tráfico? ¿Es el código, la base de datos o la red? Sin datos, optimizar es **adivinar**: cambias cosas al azar, a veces empeoras otras, y no sabes si sirvió de algo.

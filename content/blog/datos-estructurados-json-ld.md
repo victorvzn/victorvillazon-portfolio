@@ -1,10 +1,10 @@
 ---
 title: 'Datos estructurados con JSON-LD: resultados enriquecidos en Google'
 description: 'Cómo explicarle a Google con un bloque de JSON que tu página es un artículo, una receta, un producto o una persona, para optar a resultados con estrellas, fechas e imágenes.'
-date: 2026-11-26
+date: 2026-12-27
 series: html
 tags: [SEO, HTML, JSON]
-draft: true
+draft: false
 ---
 
 Busca una receta en Google: algunos resultados muestran **estrellas, el tiempo de preparación y una foto**. Busca un producto: aparecen el **precio** y si hay **stock**. Busca una noticia: la **fecha** y el medio. A esos resultados se les llama **resultados enriquecidos** (*rich results*), y destacan muchísimo más que un enlace azul.

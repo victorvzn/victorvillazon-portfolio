@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica por niveles: un Drive en memoria (nivel 2)'
 description: 'Segundo nivel del Drive en memoria: buscar archivos por carpeta y extensión, ordenarlos por tamaño y calcular el espacio ocupado, sin romper lo que ya funcionaba.'
-date: 2026-11-26
+date: 2026-12-27
 series: ejercicios
 tags: [JavaScript, Pruebas técnicas, Lógica]
-draft: true
+draft: false
 ---
 
 ¿Superaste el **nivel 1**? Entonces tu Drive ya sabe crear, copiar, consultar y borrar archivos. En este tipo de prueba, el siguiente nivel **añade operaciones nuevas** que tienen que convivir con las anteriores. Aquí se ve si tu código del nivel 1 estaba preparado para crecer.

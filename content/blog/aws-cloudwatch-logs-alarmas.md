@@ -1,10 +1,10 @@
 ---
 title: 'CloudWatch: logs, métricas y alarmas para saber qué pasa en producción'
 description: 'Cómo depurar en AWS con CloudWatch: grupos y flujos de logs, logs en JSON desde Node.js, consultas con Logs Insights, aws logs tail, las métricas de Lambda, alarmas que te avisan por email con SNS y cuánto tiempo guardar los logs.'
-date: 2026-12-15
+date: 2026-12-27
 series: devops
 tags: [AWS, CloudWatch, Observabilidad, Logs, Intermedio]
-draft: true
+draft: false
 ---
 
 Son las 10 de la mañana y alguien escribe en el canal del equipo: "la API está fallando". En tu ordenador todo funciona. ¿Por dónde empiezas?
