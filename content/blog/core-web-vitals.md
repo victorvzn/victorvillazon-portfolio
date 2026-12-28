@@ -1,10 +1,10 @@
 ---
 title: 'Core Web Vitals: LCP, INP y CLS explicados para frontend'
 description: 'Las tres métricas con las que Google mide si tu web es rápida y estable: qué significan, cómo medirlas con Lighthouse y PageSpeed Insights y los arreglos que más mejoran cada una.'
-date: 2026-11-26
+date: 2026-12-28
 series: html
 tags: [SEO, Rendimiento, Herramientas]
-draft: true
+draft: false
 ---
 
 "Mi web va rápida." ¿Rápida cómo? ¿En tu ordenador con fibra, o en un móvil de gama media con 4G? Para no depender de impresiones, Google mide la experiencia de carga con tres números: las **Core Web Vitals** (métricas web esenciales).

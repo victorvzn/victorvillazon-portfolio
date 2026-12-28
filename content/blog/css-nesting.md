@@ -1,10 +1,10 @@
 ---
 title: 'CSS nesting nativo: anida selectores sin Sass'
 description: 'Escribe los estilos de un componente agrupados, con & para los estados y las media queries dentro. Cómo funciona el anidamiento nativo de CSS y qué no conviene hacer.'
-date: 2026-11-26
+date: 2026-12-28
 series: css
 tags: [CSS, CSS moderno]
-draft: true
+draft: false
 ---
 
 Durante años, una de las razones para usar **Sass** (un lenguaje que se convierte en CSS) era poder **anidar selectores**: escribir los estilos de un componente "unos dentro de otros". Hoy, **el CSS normal lo hace solo**, en todos los navegadores modernos.

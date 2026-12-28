@@ -1,10 +1,10 @@
 ---
 title: 'WeakMap y WeakSet en JavaScript: colecciones que no impiden limpiar la memoria'
 description: 'Cómo funciona la recolección de basura, por qué un Map puede causar fugas de memoria, qué son WeakMap y WeakSet, sus limitaciones y casos reales: datos asociados a elementos del DOM, caché por objeto y marcar objetos ya procesados. Con un vistazo a WeakRef.'
-date: 2026-11-27
+date: 2026-12-28
 series: javascript
 tags: [JavaScript, WeakMap, WeakSet, Memoria, Avanzado]
-draft: true
+draft: false
 ---
 
 En el post de `Map` y `Set` viste dos colecciones muy útiles. JavaScript tiene dos "primas" con nombres raros: **`WeakMap`** y **`WeakSet`**. Casi nunca aparecen en tutoriales, pero resuelven un problema real que tarde o temprano tendrás: **una app que consume cada vez más memoria** hasta que la pestaña va lenta o se cuelga.

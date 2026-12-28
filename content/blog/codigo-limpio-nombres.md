@@ -1,10 +1,10 @@
 ---
 title: 'Código limpio para juniors: nombres, funciones pequeñas y menos anidación'
 description: 'Las prácticas que más se notan en una revisión de código: nombres que se explican solos, funciones que hacen una cosa, retornos tempranos y sin números mágicos.'
-date: 2026-11-26
+date: 2026-12-28
 series: javascript
 tags: [JavaScript, Buenas prácticas, Carrera]
-draft: true
+draft: false
 ---
 
 El código se escribe una vez, pero **se lee muchísimas veces**: tú mismo dentro de un mes, tus compañeros en una revisión, el entrevistador de una prueba técnica. Por eso, que el código funcione es solo la mitad del trabajo. La otra mitad es que **se entienda**.

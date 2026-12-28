@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica de maquetación: una tarjeta de producto'
 description: 'Una prueba técnica de HTML y CSS como las de las entrevistas: maqueta una tarjeta de producto accesible y responsive. Con solución oculta.'
-date: 2026-11-26
+date: 2026-12-28
 series: ejercicios
 tags: [HTML, CSS, Pruebas técnicas, Accesibilidad]
-draft: true
+draft: false
 ---
 
 No todas las pruebas técnicas son de algoritmos. Para puestos de frontend junior es muy común que te den un diseño y te pidan **maquetarlo** con HTML y CSS. Ahí se ve si usas HTML semántico, si sabes Flexbox o Grid y si piensas en el móvil.

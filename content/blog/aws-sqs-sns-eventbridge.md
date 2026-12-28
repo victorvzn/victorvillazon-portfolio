@@ -1,10 +1,10 @@
 ---
 title: 'Colas y eventos en AWS: SQS, SNS y EventBridge explicados con un ejemplo'
 description: 'Por qué no hacerlo todo dentro de la petición HTTP: colas con SQS (visibilidad, reintentos y cola de mensajes fallidos), Lambda procesando lotes con batchItemFailures, notificaciones con SNS, eventos con EventBridge y tareas programadas con EventBridge Scheduler.'
-date: 2026-12-15
+date: 2026-12-28
 series: devops
 tags: [AWS, SQS, SNS, EventBridge, Arquitectura, Avanzado]
-draft: true
+draft: false
 ---
 
 Un usuario hace un pedido en tu tienda. Tu API tiene que: guardarlo en la base de datos, cobrar, enviar un email de confirmación, generar la factura en PDF, avisar al almacén y actualizar las estadísticas.

@@ -1,10 +1,10 @@
 ---
 title: 'SEO en apps de React: por qué una SPA le cuesta a Google y cómo arreglarlo'
 description: 'La diferencia entre renderizar en el navegador (CSR), en el servidor (SSR) y al construir (SSG), qué ve Google y las redes sociales en cada caso y qué elegir para tu proyecto.'
-date: 2026-11-26
+date: 2026-12-28
 series: frameworks
 tags: [React, Next.js, SEO, Rendimiento]
-draft: true
+draft: false
 ---
 
 Has hecho tu portafolio con React y Vite. Funciona genial. Pero lo compartes en LinkedIn y la tarjeta sale vacía, y Google tarda semanas en mostrar tus proyectos. Abres el código fuente de tu página (`Ctrl + U`) y descubres por qué:

@@ -1,10 +1,10 @@
 ---
 title: 'Preguntas de comportamiento en inglés: el método STAR con conversaciones reales'
 description: '"Tell me about a time when..." es la pregunta que más bloquea en una entrevista en inglés. Aprende el método STAR y practica con 6 preguntas típicas y respuestas de ejemplo.'
-date: 2026-12-10
+date: 2026-12-28
 series: carrera
 tags: [Carrera, Entrevistas, Inglés, Habilidades blandas]
-draft: true
+draft: false
 ---
 
 Hay un tipo de pregunta que aparece en casi todas las entrevistas, sobre todo en empresas de EE. UU. y Europa: las **preguntas de comportamiento** (*behavioral questions*). Las reconoces porque empiezan así:
