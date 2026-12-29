@@ -1,10 +1,10 @@
 ---
 title: 'Container queries: componentes que se adaptan a su contenedor, no a la pantalla'
 description: 'Las media queries miran la pantalla; las container queries miran el espacio que tiene el componente. Cómo usar container-type, @container y las unidades cqi con una tarjeta real.'
-date: 2026-11-26
+date: 2026-12-29
 series: css
 tags: [CSS, CSS moderno, Responsive]
-draft: true
+draft: false
 ---
 
 Tienes una tarjeta de producto. En el listado principal, con mucho espacio, quieres la imagen **a la izquierda** y el texto a la derecha. En la barra lateral, estrecha, quieres la imagen **arriba**. Pero la pantalla es la misma: una media query no sabe distinguirlas.

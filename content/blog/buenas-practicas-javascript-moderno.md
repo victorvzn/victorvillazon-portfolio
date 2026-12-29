@@ -1,10 +1,10 @@
 ---
 title: 'Buenas prácticas de JavaScript moderno: 12 reglas que te pedirán en el code review'
 description: 'Las buenas prácticas de JavaScript que más se comentan en una revisión de código: const antes que let, === siempre, nada de globales, no mutar, ?? en vez de ||, objetos de opciones, async/await bien usado, errores de verdad, métodos de array, y ESLint y Prettier para que lo revise una herramienta.'
-date: 2026-12-15
+date: 2026-12-29
 series: javascript
 tags: [JavaScript, Buenas prácticas, ES6, Código limpio, Intermedio]
-draft: true
+draft: false
 ---
 
 Tu primer pull request en un equipo vuelve con quince comentarios: "usa `const`", "esto muta el array original", "falta el `await`", "¿por qué `||` y no `??`?". Nada está **roto**, pero el código podría ser más claro, más seguro y más fácil de mantener.

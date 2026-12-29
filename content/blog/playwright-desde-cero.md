@@ -1,10 +1,10 @@
 ---
 title: 'Playwright desde cero: tests end-to-end en un navegador de verdad'
 description: 'Qué es un test end-to-end y cuándo merece la pena, instalar Playwright, tu primer test, localizadores como getByRole, aserciones que esperan solas, probar un formulario y un flujo completo, el modo UI, codegen para grabar tests y el visor de trazas.'
-date: 2026-11-27
+date: 2026-12-29
 series: testing
 tags: [Playwright, Testing, E2E]
-draft: true
+draft: false
 ---
 
 Tus tests de Vitest y Testing Library pasan en verde. Despliegas... y el botón de "Comprar" no funciona en Safari. O el login falla porque el CSS tapa el botón. O la API de producción responde distinto a tu mock. Los tests unitarios y de integración no se enteraron, porque **nunca abrieron un navegador de verdad**.

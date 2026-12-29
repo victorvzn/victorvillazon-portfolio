@@ -1,10 +1,10 @@
 ---
 title: 'Node.js en varios núcleos: worker threads, cluster y PM2'
 description: 'Cómo usar todos los núcleos de la CPU con Node.js: worker threads para sacar cálculos pesados del hilo principal, comunicarse con postMessage, un pool de workers, el módulo cluster para tener varios procesos de tu servidor, PM2 en producción y cuándo usar cada uno.'
-date: 2026-11-27
+date: 2026-12-29
 series: backend
 tags: [Node.js, Rendimiento, Worker threads, Cluster, Avanzado]
-draft: true
+draft: false
 ---
 
 Tu ordenador probablemente tiene 8, 12 o 16 núcleos. Tu servidor en la nube, quizá 4. Pero un proceso de Node ejecuta tu JavaScript en **un solo hilo**, así que, por defecto, **usa un solo núcleo**: los demás miran.

@@ -1,10 +1,10 @@
 ---
 title: 'Desplegar en AWS desde GitHub Actions con OIDC (sin access keys en el repo)'
 description: 'Por qué no guardar access keys de AWS en los secretos de GitHub y cómo usar OIDC en su lugar: el proveedor de identidad, un rol con política de confianza limitada a tu repo y rama, el workflow con configure-aws-credentials y un despliegue completo a S3 y CloudFront.'
-date: 2026-12-15
+date: 2026-12-29
 series: devops
 tags: [AWS, GitHub Actions, CI/CD, Seguridad, Avanzado]
-draft: true
+draft: false
 ---
 
 En el post de CI/CD con GitHub Actions automatizaste las pruebas y el build. El paso lógico es que, al hacer `push` a `main`, tu web o tu API **se despliegue sola** en AWS.

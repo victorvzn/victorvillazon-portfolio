@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica de maquetación: un menú de navegación responsive'
 description: 'El ejercicio de maquetación más pedido: un navbar que en el móvil se convierte en un menú hamburguesa accesible. Enunciado, pistas y solución oculta.'
-date: 2026-11-26
+date: 2026-12-29
 series: ejercicios
 tags: [HTML, CSS, JavaScript, Pruebas técnicas, Accesibilidad]
-draft: true
+draft: false
 ---
 
 Casi todas las webs tienen un menú de navegación que en el escritorio muestra los enlaces en línea y en el móvil los esconde detrás de un botón "hamburguesa" (☰). Es el ejercicio de maquetación más pedido en las pruebas para frontend junior, porque mezcla HTML semántico, Flexbox, media queries, un poco de JavaScript y accesibilidad.

@@ -1,10 +1,10 @@
 ---
 title: 'ESNext: cómo enterarte de lo nuevo de JavaScript (y saber si ya puedes usarlo)'
 description: 'Cada año JavaScript estrena funciones nuevas. Qué es ESNext, quién decide las novedades y cómo comprobar si puedes usarlas en tu proyecto.'
-date: 2026-11-26
+date: 2026-12-29
 series: javascript
 tags: [JavaScript, ESNext]
-draft: true
+draft: false
 ---
 
 Seguramente has visto nombres como **ES6**, **ES2023** o **ESNext** y no sabes muy bien qué significan. Este post lo explica y abre una serie sobre novedades de JavaScript que **sí vas a usar en un trabajo**, no solo en demos.

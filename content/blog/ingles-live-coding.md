@@ -1,10 +1,10 @@
 ---
 title: 'Live coding en inglés: frases para pensar en voz alta (sin quedarte en blanco)'
 description: 'En una prueba de código en vivo en inglés, lo difícil no es el código: es explicarlo mientras programas. Una conversación completa de ejemplo y las frases que necesitas para cada momento.'
-date: 2026-12-10
+date: 2026-12-29
 series: carrera
 tags: [Carrera, Entrevistas, Inglés, Pruebas técnicas]
-draft: true
+draft: false
 ---
 
 En un *live coding* resuelves un ejercicio compartiendo pantalla mientras el entrevistador te observa. En español ya impone. En inglés, muchas personas que saben programar perfectamente se quedan calladas porque **no les salen las palabras** mientras piensan en el código.
