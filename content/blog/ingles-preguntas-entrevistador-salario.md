@@ -1,10 +1,10 @@
 ---
 title: 'Qué preguntarle al entrevistador y cómo hablar de salario en inglés'
 description: 'El final de la entrevista también cuenta. Las preguntas que dejan buena impresión, cómo responder a "What are your salary expectations?" sin regalarte y cómo cerrar bien la conversación.'
-date: 2026-12-10
+date: 2026-12-30
 series: carrera
 tags: [Carrera, Entrevistas, Inglés]
-draft: true
+draft: false
 ---
 
 Casi al final de cualquier entrevista llegan dos momentos que mucha gente improvisa:

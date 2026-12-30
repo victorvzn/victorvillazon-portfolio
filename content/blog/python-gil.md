@@ -1,10 +1,10 @@
 ---
 title: 'El GIL de Python explicado: por qué tus hilos no van más rápido (y qué hacer)'
 description: 'El Global Interpreter Lock hace que, en Python, solo un hilo ejecute código a la vez. Qué es, por qué existe, cuándo importa y cuándo no, y cómo elegir entre threading, multiprocessing y asyncio. Incluye el Python sin GIL que está llegando.'
-date: 2026-12-10
+date: 2026-12-30
 series: python
 tags: [Python, Concurrencia, Rendimiento]
-draft: true
+draft: false
 ---
 
 Tienes un cálculo pesado en Python. Tu ordenador tiene 8 núcleos, así que lo divides en 4 **hilos** (*threads*) esperando que vaya 4 veces más rápido. Lo ejecutas... y tarda **lo mismo**. O más.

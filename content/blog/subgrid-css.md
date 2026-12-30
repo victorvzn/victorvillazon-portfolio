@@ -1,10 +1,10 @@
 ---
 title: 'CSS subgrid: alinea el contenido de tarjetas distintas'
 description: 'El problema de las tarjetas con títulos de distinta longitud, qué es subgrid, cómo hacer que los hijos de un elemento usen las filas o columnas de la cuadrícula padre, un formulario alineado y cuándo usarlo frente a otras soluciones.'
-date: 2026-11-27
+date: 2026-12-30
 series: css
 tags: [CSS, Grid, Subgrid, Avanzado]
-draft: true
+draft: false
 ---
 
 Tienes una fila de tarjetas de producto con Grid (lo viste en Grid: 5 layouts reales). Pero uno de los productos tiene un título largo que ocupa dos líneas, y su descripción, su precio y su botón quedan **más abajo** que los de las tarjetas de al lado. Los botones no están alineados y todo se ve desordenado.

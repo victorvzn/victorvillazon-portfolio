@@ -1,10 +1,10 @@
 ---
 title: 'Seguridad de webhooks: firmas HMAC, ataques de repetición y buenas prácticas'
 description: 'Por qué cualquiera puede enviar un webhook falso a tu API, cómo verificar firmas HMAC-SHA256 con Node.js usando el cuerpo sin procesar, comparar en tiempo constante, rechazar eventos viejos con timestamps, secretos rotativos y otras defensas.'
-date: 2026-11-27
+date: 2026-12-30
 series: seguridad
 tags: [Seguridad, Webhooks, HMAC, Node.js, Avanzado]
-draft: true
+draft: false
 ---
 
 En el post de qué son los webhooks creaste un endpoint que recibe "pago completado" y marca el pedido como pagado. Ahora piensa como un atacante: la URL `https://tu-api.com/webhooks/pagos` no es secreta (está en tu código, en logs, se puede adivinar). ¿Qué le impide hacer esto?

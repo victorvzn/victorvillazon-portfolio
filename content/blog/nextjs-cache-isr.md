@@ -1,10 +1,10 @@
 ---
 title: 'Caché e ISR en Next.js: revalidate, revalidatePath, revalidateTag y cómo cachea fetch'
 description: 'El modelo de caché que usan casi todos los proyectos con App Router: páginas estáticas, dinámicas e ISR, qué hace que una ruta sea dinámica, cómo cachea fetch (force-cache, no-store, next.revalidate, next.tags), export const revalidate, y cuándo usar revalidatePath o revalidateTag.'
-date: 2026-12-23
+date: 2026-12-30
 series: frameworks
 tags: [Next.js, React, Frameworks, Caché]
-draft: true
+draft: false
 ---
 
 En el post de **Next.js avanzado** viste el modelo nuevo de Next.js 16: `'use cache'`, `cacheLife` y `cacheTag`. Pero si entras a trabajar en un proyecto que ya existe, lo más probable es que esté hecho con **Next.js 13, 14 o 15** y que su código se parezca más a esto:

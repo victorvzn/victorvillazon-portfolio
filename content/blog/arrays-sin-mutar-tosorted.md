@@ -1,10 +1,10 @@
 ---
 title: 'toSorted, with y compañía: ordena arrays sin romper nada'
 description: 'sort() y reverse() modifican el array original y causan bugs difíciles de encontrar. ES2023 trae versiones que devuelven una copia.'
-date: 2026-11-26
+date: 2026-12-30
 series: javascript
 tags: [JavaScript, ESNext, Arrays]
-draft: true
+draft: false
 ---
 
 Este bug aparece en casi todos los proyectos, y suele aparecer en tu primera semana de trabajo:

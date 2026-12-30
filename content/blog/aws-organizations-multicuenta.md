@@ -1,10 +1,10 @@
 ---
 title: 'Varias cuentas de AWS: por qué los equipos separan dev, staging y producción'
 description: 'Por qué un equipo no lo mete todo en una sola cuenta de AWS: AWS Organizations, la cuenta de administración, unidades organizativas, facturación consolidada, políticas de control de servicios (SCP) y acceso del equipo con IAM Identity Center.'
-date: 2026-12-15
+date: 2026-12-30
 series: devops
 tags: [AWS, Organizations, Seguridad, Arquitectura, Avanzado]
-draft: true
+draft: false
 ---
 
 Cuando empiezas con AWS, tienes **una** cuenta y lo creas todo ahí. Pero en tu primer equipo verás algo distinto: te darán acceso a la cuenta **"dev"**, quizá a **"staging"**, y casi nunca a **"prod"**. Son **cuentas de AWS distintas**, cada una con sus recursos, sus permisos y su factura.

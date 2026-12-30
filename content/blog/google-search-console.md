@@ -1,10 +1,10 @@
 ---
 title: 'Google Search Console: da de alta tu web y descubre cómo te encuentran'
 description: 'La herramienta gratuita de Google para ver tu web como la ve el buscador: verificar el dominio, enviar el sitemap, pedir que indexe una página y entender con qué búsquedas te encuentran.'
-date: 2026-11-26
+date: 2026-12-30
 series: html
 tags: [SEO, Herramientas]
-draft: true
+draft: false
 ---
 
 Has hecho todo lo de los posts anteriores: títulos, Open Graph, sitemap, canónicas. Pero ¿cómo sabes si Google ya conoce tu web? ¿Qué páginas tiene? ¿Con qué búsquedas apareces? ¿Hay algún error?
