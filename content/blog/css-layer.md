@@ -1,10 +1,10 @@
 ---
 title: '@layer en CSS: ordena la cascada y acaba con las guerras de especificidad'
 description: 'Las capas de cascada te dejan decidir qué grupo de estilos gana (reset, librerías, componentes, utilidades) sin pelearte con la especificidad ni con !important.'
-date: 2026-11-26
+date: 2026-12-31
 series: css
 tags: [CSS, CSS moderno, Cascada]
-draft: true
+draft: false
 ---
 
 Instalas una librería de componentes y quieres cambiar el color de sus botones. Escribes `.boton { background: green }` y no funciona, porque la librería usa un selector más específico. Pruebas `.contenedor .boton`. Tampoco. Acabas con un `!important`. Y dentro de un mes, alguien necesitará otro `!important` para ganarle al tuyo.

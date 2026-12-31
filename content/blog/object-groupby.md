@@ -1,10 +1,10 @@
 ---
 title: 'Object.groupBy: agrupa los datos de una API en una línea'
 description: 'Agrupar pedidos por estado, tareas por responsable o ventas por mes ya no necesita un reduce. Object.groupBy llegó en ES2024.'
-date: 2026-11-26
+date: 2026-12-31
 series: javascript
 tags: [JavaScript, ESNext, Arrays]
-draft: true
+draft: false
 ---
 
 Tu jefe te pide un tablero tipo Kanban: tres columnas con los pedidos **pendientes**, **enviados** y **entregados**. La API te devuelve una lista plana:

@@ -1,10 +1,10 @@
 ---
 title: 'Los nuevos métodos de Set: permisos, filtros y selecciones sin bucles'
 description: 'union, intersection, difference e isSubsetOf llegaron a Set en ES2025. Casos reales: comprobar permisos, combinar filtros y saber qué cambió.'
-date: 2026-11-26
+date: 2026-12-31
 series: javascript
 tags: [JavaScript, ESNext, Set]
-draft: true
+draft: false
 ---
 
 Un `Set` es una colección de valores **sin repetidos**. Hasta ahora lo usábamos casi solo para quitar duplicados (`[...new Set(lista)]`). Pero en ES2025 recibió los métodos de las operaciones de conjuntos que estudiaste en el colegio: unión, intersección y diferencia.

@@ -1,10 +1,10 @@
 ---
 title: 'API más rápida en Node.js: caché, compresión y peticiones en paralelo'
 description: 'Las optimizaciones que más impacto tienen en una API de Node: hacer en paralelo lo que no depende entre sí, evitar consultas N+1, caché en memoria con caducidad, caché HTTP con Cache-Control y ETag, Redis para varios servidores, compresión, keep-alive y paginación.'
-date: 2026-11-27
+date: 2026-12-31
 series: backend
 tags: [Node.js, Rendimiento, Caché, Express, Avanzado]
-draft: true
+draft: false
 ---
 
 En los posts anteriores del módulo viste cómo **no bloquear** el event loop, cómo **medir** y cómo usar **varios núcleos**. Pero en la mayoría de APIs reales, el tiempo no se va en cálculos: se va en **esperar** a la base de datos y a otras APIs. Y ahí es donde están las mejoras más grandes, a menudo con muy poco código.

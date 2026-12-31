@@ -1,10 +1,10 @@
 ---
 title: 'Entrevista técnica de frontend en inglés: 12 preguntas con respuestas de ejemplo'
 description: 'Las preguntas de HTML, CSS, JavaScript, accesibilidad y rendimiento que más se repiten en entrevistas de frontend en inglés, con respuestas modelo cortas y el vocabulario para darlas.'
-date: 2026-12-10
+date: 2026-12-31
 series: carrera
 tags: [Carrera, Entrevistas, Inglés, Frontend]
-draft: true
+draft: false
 ---
 
 En una entrevista técnica en inglés no te van a pedir discursos. Lo que funciona es una respuesta **corta y clara**: una definición en una frase, un ejemplo y, si puedes, **cuándo lo usarías**. Esa estructura te salva incluso si el inglés no te sale perfecto.

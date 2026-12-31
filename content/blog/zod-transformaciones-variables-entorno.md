@@ -1,10 +1,10 @@
 ---
 title: 'Zod avanzado: transform, pipe, uniones discriminadas y variables de entorno'
 description: 'Transformar datos mientras los validas, encadenar esquemas con pipe, reutilizar esquemas con extend, pick y omit, uniones discriminadas, la diferencia entre input y output y validar el .env al arrancar.'
-date: 2026-11-27
+date: 2026-12-31
 series: typescript
 tags: [Zod, TypeScript, Avanzado]
-draft: true
+draft: false
 ---
 
 Hasta ahora Zod te ha servido para decir "sí" o "no" a unos datos. Pero Zod también puede **transformarlos**: convertir una API fea en los objetos limpios que usa tu app. Y hay un sitio donde casi nadie valida y debería: **las variables de entorno**.

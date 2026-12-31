@@ -1,10 +1,10 @@
 ---
 title: 'Webs en varios idiomas: hreflang, URLs por idioma y redirecciones'
 description: 'Cómo organizar una web en español e inglés para que Google muestre a cada persona su versión: una URL por idioma, las etiquetas hreflang, x-default y por qué no redirigir a los bots.'
-date: 2026-11-26
+date: 2026-12-31
 series: html
 tags: [SEO, HTML, Internacionalización]
-draft: true
+draft: false
 ---
 
 Tu portafolio está en español, pero quieres optar a trabajos en el extranjero, así que haces una versión en inglés. Muy bien. Ahora, ¿cómo consigues que alguien que busca en inglés vea la versión en inglés, y alguien de Lima, la española? ¿Y que Google no las trate como páginas duplicadas?

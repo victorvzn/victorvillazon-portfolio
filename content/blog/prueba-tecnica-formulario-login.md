@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica de maquetación: un formulario de inicio de sesión'
 description: 'Maqueta un login accesible y responsive como los de las entrevistas: labels, mostrar contraseña, errores claros y un diseño centrado. Con solución oculta.'
-date: 2026-11-26
+date: 2026-12-31
 series: ejercicios
 tags: [HTML, CSS, JavaScript, Pruebas técnicas, Formularios, Accesibilidad]
-draft: true
+draft: false
 ---
 
 El formulario de inicio de sesión es **la pantalla más vista** de cualquier aplicación, y una prueba de maquetación clásica. Parece sencillo (dos campos y un botón), pero es donde más se nota si conoces los detalles: labels, tipos de campo, autocompletado, foco, errores.
