@@ -1,10 +1,10 @@
 ---
 title: 'Entrevista técnica de React en inglés: preguntas, respuestas y un ejercicio en vivo'
 description: 'Las preguntas de React que más salen en entrevistas en inglés (estado, props, useEffect, keys, rendimiento) con respuestas modelo y una conversación de live coding con un componente real.'
-date: 2026-12-10
+date: 2027-01-01
 series: carrera
 tags: [Carrera, Entrevistas, Inglés, React]
-draft: true
+draft: false
 ---
 
 Si la oferta dice React, la entrevista técnica en inglés va a tener una parte de **teoría de React** y, muchas veces, un pequeño **ejercicio en vivo**: construir o arreglar un componente mientras hablas. En este post practicamos las dos.

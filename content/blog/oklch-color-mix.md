@@ -1,10 +1,10 @@
 ---
 title: 'Colores modernos en CSS: oklch(), color-mix() y colores relativos'
 description: 'Crea paletas coherentes con oklch, genera tonos más claros y oscuros con color-mix y modifica un color base sin calcular nada a mano. Ideal para temas y modo oscuro.'
-date: 2026-11-26
+date: 2027-01-01
 series: css
 tags: [CSS, CSS moderno, Colores]
-draft: true
+draft: false
 ---
 
 En el post de colores vimos `#hex`, `rgb()` y `hsl()`. Funcionan perfectamente, pero tienen un problema cuando construyes una **paleta**: si coges un azul y un amarillo con la misma "luminosidad" en `hsl`, el amarillo **se ve muchísimo más claro**. Y si necesitas "este color, pero un poco más oscuro para el hover", tienes que buscar otro código a mano.

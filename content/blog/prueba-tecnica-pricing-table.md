@@ -1,10 +1,10 @@
 ---
 title: 'Prueba técnica de maquetación: una tabla de precios con plan destacado'
 description: 'Maqueta tres planes de precios con un plan "Más popular" destacado, listas de ventajas de distinta longitud y botones alineados abajo, con un selector mensual / anual.'
-date: 2026-11-26
+date: 2027-01-01
 series: ejercicios
 tags: [HTML, CSS, JavaScript, Pruebas técnicas, Grid]
-draft: true
+draft: false
 ---
 
 La sección de **precios** (*pricing*) aparece en casi todas las webs de productos digitales, y es una prueba de maquetación muy habitual porque esconde varios retos: tarjetas de **distinta altura** que deben verse alineadas, un plan **destacado** que sobresale y un selector que **cambia los precios**.

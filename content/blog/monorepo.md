@@ -1,10 +1,10 @@
 ---
 title: 'Monorepo vs multirepo: qué es un monorepo y cuándo vale la pena'
 description: 'Un monorepo guarda varios proyectos en un solo repositorio de Git. Ventajas, desventajas, cómo montar uno con npm workspaces y qué aportan herramientas como Turborepo o Nx.'
-date: 2026-12-10
+date: 2027-01-01
 series: ingenieria
 tags: [Ingeniería de software, Herramientas, Node.js]
-draft: true
+draft: false
 ---
 
 Tu empresa tiene una web en Next.js, una app de administración en React, una API en Express y una librería de componentes compartida. ¿Cada proyecto en su propio repositorio, o todos juntos en uno?

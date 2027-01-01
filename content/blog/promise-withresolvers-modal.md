@@ -1,10 +1,10 @@
 ---
 title: 'Promise.withResolvers: un modal de confirmación que se usa con await'
 description: 'Escribe const ok = await confirmar("¿Borrar?") con tu propio modal. Promise.withResolvers (ES2024) lo hace sencillo, y Promise.try viene de regalo.'
-date: 2026-11-26
+date: 2027-01-01
 series: javascript
 tags: [JavaScript, ESNext, Asincronía]
-draft: true
+draft: false
 ---
 
 El `confirm()` del navegador es muy cómodo de usar:

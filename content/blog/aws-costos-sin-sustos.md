@@ -1,10 +1,10 @@
 ---
 title: 'Costos en AWS: cómo no recibir una factura sorpresa'
 description: 'Cómo cobra AWS y qué servicios dan más sustos (NAT Gateway, balanceadores, IPv4 públicas, RDS olvidadas, logs sin caducidad), y las herramientas para controlarlo: Budgets, Cost Explorer, detección de anomalías, etiquetas de costos y una rutina de limpieza.'
-date: 2026-12-15
+date: 2027-01-01
 series: devops
 tags: [AWS, Costos, FinOps, DevOps, Intermedio]
-draft: true
+draft: false
 ---
 
 "Me llegó una factura de AWS de 300 dólares y no sé de qué." Es una de las historias más repetidas en los foros de desarrollo. Y casi nunca es culpa de usar mucho AWS, sino de **algo que se quedó encendido** o de **no entender cómo cobra un servicio**.

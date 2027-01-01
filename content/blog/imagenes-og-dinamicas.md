@@ -1,10 +1,10 @@
 ---
 title: 'Imágenes para compartir generadas con código: Open Graph dinámico con Next.js'
 description: 'Cómo generar automáticamente la imagen de 1200x630 de cada post o página con su propio título, usando ImageResponse de Next.js, JSX y estilos en línea. Con el ejemplo real de este blog.'
-date: 2026-11-26
+date: 2027-01-01
 series: frameworks
 tags: [Next.js, SEO, Open Graph]
-draft: true
+draft: false
 ---
 
 En el post de Open Graph vimos que la imagen de 1200 × 630 es lo que más llama la atención cuando compartes un enlace. Para una web de cinco páginas, puedes diseñarlas a mano en Figma. Pero ¿y para un blog con 150 posts? ¿Vas a diseñar 150 imágenes, y otra más cada vez que publiques?

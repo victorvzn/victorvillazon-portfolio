@@ -1,10 +1,10 @@
 ---
 title: 'Cómo construir un chatbot con Python (en la terminal, con memoria y streaming)'
 description: 'Un chatbot de verdad en menos de 50 líneas de Python con la API de Claude: historial de conversación, personalidad con el system prompt, respuestas que aparecen mientras se escriben y manejo de errores.'
-date: 2026-12-10
+date: 2027-01-01
 series: ia
 tags: [IA, Python, APIs]
-draft: true
+draft: false
 ---
 
 Vamos a construir un **chatbot en la terminal** con Python: escribes, responde, recuerda lo que hablasteis y las respuestas aparecen a medida que se generan, como en los chats de IA. Todo en menos de 50 líneas.
